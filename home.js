@@ -1,7 +1,7 @@
 // סרטונים רגילים למסך הבית
 window.HOME = [
  {
-  "file": "long1.mp4",
+  "file": "TÄMÄ ON PARAS VR-PELI! (Beat Saber).mp4",
   "title": "TÄMÄ ON PARAS VR-PELI! (Beat Saber)",
   "segments": [
    {

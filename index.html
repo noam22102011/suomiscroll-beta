@@ -856,16 +856,49 @@ function actions(item,video,getLast,card){
   const tr=act('tr',ICON.tr,'Translate',()=>{document.getElementById('toggle').click();toast(document.body.classList.contains('hide-he')?'Translation off':'Translation on')});
   const name=chName(item);
   const chan=el('button',{type:'button',className:'act chan',ariaLabel:'Open channel '+name,onclick:()=>goChannel(name)},
-    el('div',{className:'chav',textContent:name.slice(0,1).toLocaleUpperCase()}),el('span',{textContent:name}));
+    withPic(el('div',{className:'chav',textContent:name.slice(0,1).toLocaleUpperCase()}),name),el('span',{textContent:name}));
   const box=el('div',{className:'acts'},chan,like.b,cm.b,talk.b,save.b,tr.b);
   box.sync=()=>{like.b.classList.toggle('on',!!likes[f]);like.t.textContent='';save.b.classList.toggle('on',!!favs[f])};
   return {box,setLike};
 }
 let selectedFolderFiles=new Map();
-function chName(item){return item.channelName||item.channel||'Lakkokanava'}
+/* channel names come from YouTube (by video id) and are remembered between visits */
+let ytChannels={};
+try{ytChannels=JSON.parse(localStorage.getItem('fiYtChannels'))||{}}catch{}
+/* profile pictures: by the channel's YouTube handle; the first letter stays if a picture does not load */
+let ytHandles={};
+try{ytHandles=JSON.parse(localStorage.getItem('fiYtHandles'))||{}}catch{}
+/* each picture is downloaded once, shrunk and kept in the browser: the picture service has a small daily limit */
+let ytPics={};
+try{ytPics=JSON.parse(localStorage.getItem('fiYtPics'))||{}}catch{}
+const picJobs={};
+function loadPic(handle){
+  if(ytPics[handle])return Promise.resolve(ytPics[handle]);
+  return picJobs[handle]||=(async()=>{
+    const url='https://unavatar.io/youtube/'+handle+'?fallback=false';
+    try{
+      const r=await fetch(url);
+      if(!r.ok)return null;
+      const bmp=await createImageBitmap(await r.blob()),c=document.createElement('canvas');
+      c.width=c.height=128;c.getContext('2d').drawImage(bmp,0,0,128,128);
+      ytPics[handle]=c.toDataURL('image/jpeg',.85);
+      try{localStorage.setItem('fiYtPics',JSON.stringify(ytPics))}catch{}
+      return ytPics[handle];
+    }catch{return url} // the browser blocked the download: show the picture straight from the service
+  })();
+}
+function withPic(node,name){
+  const handle=ytHandles[name];
+  if(!handle)return node;
+  const show=src=>{node.style.background='url("'+src+'") center/cover';node.textContent=''};
+  if(ytPics[handle])show(ytPics[handle]);
+  else loadPic(handle).then(src=>{if(!src)return;const img=new Image();img.onload=()=>show(src);img.src=src});
+  return node;
+}
+function chName(item){return ytChannels[window.ytId?.(item.file)]||item.channelName||item.channel||'Unknown channel'}
 function goChannel(name){show('channels');openChannel(channelIdFromName(name))}
 function chAvatar(name){
-  return el('button',{type:'button',className:'chav',textContent:name.slice(0,1).toLocaleUpperCase(),ariaLabel:'Open channel '+name,onclick:e=>{e.stopPropagation();goChannel(name)}});
+  return withPic(el('button',{type:'button',className:'chav',textContent:name.slice(0,1).toLocaleUpperCase(),ariaLabel:'Open channel '+name,onclick:e=>{e.stopPropagation();goChannel(name)}}),name);
 }
 function chLink(name){
   return el('button',{type:'button',className:'chlink',onclick:e=>{e.stopPropagation();goChannel(name)}},el('bdi',{textContent:name}));
@@ -895,7 +928,7 @@ const parseFolderVideoName=file=>{
   // shorts: V1-channel name.mp4
   const shortMatch=base.match(/^V(\d+)(?:\s*\(\d+\))?-(.+)$/i);
   const bareShort=base.match(/^V(\d+)(?:\s*\(\d+\))?$/i);
-  if(bareShort)return {kind:'short',number:String(Number(bareShort[1])),videoId:'V'+String(Number(bareShort[1])),channelName:'Lakkokanava'};
+  if(bareShort)return {kind:'short',number:String(Number(bareShort[1])),videoId:'V'+String(Number(bareShort[1])),channelName:''};
   if(shortMatch)return {kind:'short',number:String(Number(shortMatch[1])),videoId:'V'+String(Number(shortMatch[1])),channelName:shortMatch[2].trim()};
   // long videos: video title-channel name.mp4 — the last hyphen separates the title from the channel.
   const longMatch=base.match(/^(.+)-([^()]+)$/);
@@ -1248,7 +1281,7 @@ const defOf=l=>l.kind==='topic'?TOPICS.find(t=>t.id===l.key):l.kind==='saved'?SA
 const normT=t=>String(t||'').toLocaleLowerCase().replace(/\s+/g,' ').trim();
 const allItems=()=>{
   const originals=[...(window.VIDEOS||[]).map(v=>({...v,isLong:false})),...(window.HOME||[]).map(v=>({...v,isLong:true}))].filter(v=>v.file)
-    .map(v=>({...v,videoId:v.videoId||v.id||videoIdFromFile(v.file),channelName:v.channel||v.channelName||'Lakkokanava',segments:Array.isArray(v.segments)?v.segments:[]}));
+    .map(v=>({...v,videoId:v.videoId||v.id||videoIdFromFile(v.file),channelName:v.channel||v.channelName||'',segments:Array.isArray(v.segments)?v.segments:[]}));
   if(!selectedFolderFiles.size)return originals;
   const chosenByNumber=new Map(),longChosen=new Map();
   for(const chosen of selectedFolderFiles.values()){
@@ -1282,23 +1315,21 @@ const channelIdFromName=name=>name.trim().toLocaleLowerCase()==='lakkokanava'?'l
 const buildChannels=()=>{
   const names=new Map();
   for(const item of allItems()){
-    const name=item.channelName||'Lakkokanava';
+    const name=chName(item);
     const id=channelIdFromName(name);
     if(!names.has(id))names.set(id,{id,name,description:'Videos and shorts from the channel',avatar:name.slice(0,1).toLocaleUpperCase()});
   }
-  if(!names.has(channelIdFromName('Lakkokanava')))
-    names.set(channelIdFromName('Lakkokanava'),{id:channelIdFromName('Lakkokanava'),name:'Lakkokanava',description:'Videos and shorts from Finland',avatar:'L'});
   return [...names.values()].sort((a,b)=>a.name.localeCompare(b.name));
 };
 let CHANNELS=buildChannels();
 const videoIdFor=item=>item.videoId||videoIdFromFile(item.file);
-const channelFor=item=>channelIdFromName(item.channelName||'Lakkokanava');
+const channelFor=item=>channelIdFromName(chName(item));
 let subscriptions=load('fiChannelSubs');
 const saveSubscriptions=()=>put('fiChannelSubs',subscriptions);
 const channelById=id=>CHANNELS.find(c=>c.id===id);
 let activeChannelId=null,channelTab='home';
 const channelCount=id=>allItems().filter(v=>channelFor(v)===id).length;
-function channelAvatar(c,large=false){return el('div',{className:'avatar',textContent:c.avatar||c.name.slice(0,1),onclick:()=>openChannel(c.id),'aria-label':'Open channel '+c.name});}
+function channelAvatar(c,large=false){return withPic(el('div',{className:'avatar',textContent:c.avatar||c.name.slice(0,1),onclick:()=>openChannel(c.id),'aria-label':'Open channel '+c.name}),c.name);}
 function subscribeButton(c){
   const on=!!subscriptions[c.id];
   return el('button',{className:'channel-btn'+(on?' subscribed':''),textContent:on?'Subscribed':'Subscribe',onclick:e=>{
@@ -1342,7 +1373,7 @@ function renderSideChannels(){
   box.replaceChildren(...shown.map(c=>{
     const b=el('button',{type:'button',className:'sb sbch'+(inChannels&&activeChannelId===c.id?' on':''),title:c.name,
       onclick:()=>{show('channels');openChannel(c.id);if(innerWidth<900)sideSet(false)}},
-      el('span',{className:'sbav',textContent:c.avatar||c.name.slice(0,1)}),
+      withPic(el('span',{className:'sbav',textContent:c.avatar||c.name.slice(0,1)}),c.name),
       el('span',{className:'sbname'},el('bdi',{textContent:c.name})));
     return b;
   }));
@@ -1779,6 +1810,33 @@ async function autoFolder(){
   selectedFolderFiles=next;applyFolder();
 }
 autoFolder();
+/* ---------- channel of every video, checked on YouTube ---------- */
+async function loadYtChannels(){
+  const ids=[...new Set(allItems().map(i=>window.ytId?.(i.file)).filter(id=>id&&!(ytChannels[id]&&ytHandles[ytChannels[id]])))];
+  let found=0;
+  await Promise.all(ids.map(async id=>{
+    const url=encodeURIComponent('https://www.youtube.com/watch?v='+id);
+    // YouTube first; noembed.com is a backup in case the browser blocks the direct request
+    for(const api of ['https://www.youtube.com/oembed?format=json&url=','https://noembed.com/embed?url=']){
+      try{
+        const r=await fetch(api+url);
+        const data=r.ok?await r.json():{},name=data.author_name;
+        if(name){
+          ytChannels[id]=name;found++;
+          const handle=String(data.author_url||'').match(/youtube\.com\/(?:@|channel\/|user\/)([^/?#]+)/)?.[1];
+          if(handle)ytHandles[name]=handle;
+          return;
+        }
+      }catch{}
+    }
+  }));
+  if(!found)return;
+  try{localStorage.setItem('fiYtChannels',JSON.stringify(ytChannels));localStorage.setItem('fiYtHandles',JSON.stringify(ytHandles))}catch{}
+  CHANNELS=buildChannels();renderSideChannels();renderHome();
+  if(feed.hidden)buildFeed();
+  if(!channelsv.hidden){if(activeChannelId)openChannel(activeChannelId);else renderChannels()}
+}
+loadYtChannels();
 </script>
 <script>
 /* ---------- account and sync (Supabase) ---------- */
