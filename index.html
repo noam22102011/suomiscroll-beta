@@ -602,6 +602,35 @@ body:has(#stage.full) #logo,body:has(#stage:fullscreen) #logo{display:none}
 #fsb{z-index:3!important;width:44px!important;height:44px!important}
 #stage:fullscreen #wsubs,#stage.full #wsubs{bottom:calc(84px + var(--so,0px))!important}
 </style>
+<style>
+/* optional layout: nothing is drawn on top of the YouTube player (off by default) */
+.subs-out #stage:not(.full):not(:fullscreen){aspect-ratio:auto;height:auto;max-height:none;overflow:visible}
+.subs-out #stage{display:flex;flex-wrap:wrap;justify-content:center;align-content:flex-start;gap:8px}
+.subs-out #stage>#wv{flex:0 0 100%;width:100%;height:auto;aspect-ratio:16/9;max-height:75vh}
+.subs-out #stage.full>#wv,.subs-out #stage:fullscreen>#wv{flex:0 0 calc(100% - 210px);min-height:0;aspect-ratio:auto}
+.subs-out #wsubs{position:static;order:1;flex:0 0 100%;min-height:5.5em;padding:0 8px}
+.subs-out #fsb,.subs-out #lnav,.subs-out #speed{position:static;order:2;transform:none;margin-bottom:8px}
+.subs-out #stage #sheet{position:fixed;max-height:45vh;overflow:auto}
+.subs-out #stage.paused::after,.subs-out #feed .card.paused::after{display:none}
+.subs-out #feed .card{--below:230px;background:#000}
+.subs-out #feed .card>video{position:absolute;top:0;left:0;width:100%;height:calc(100% - var(--below))}
+.subs-out #feed .subs{bottom:70px!important;left:8px;right:8px!important;height:calc(var(--below) - 82px);overflow:auto}
+.subs-out #feed .acts{flex-direction:row;left:0;right:0;bottom:8px;justify-content:center;gap:6px;padding:0;background:none}
+.subs-out #feed .bar{top:auto;bottom:calc(var(--below) - 4px)}
+@media(min-width:900px){
+.subs-out #feed .card{--below:220px}
+.subs-out #feed .card>video{left:var(--edge);width:var(--w)}
+.subs-out #feed .subs{bottom:14px!important;left:calc(var(--edge) + 8px);right:calc(var(--edge) + 8px)!important;height:calc(var(--below) - 26px)}
+.subs-out #feed .acts{flex-direction:column;left:auto;right:calc(50% + var(--w)/2 + 12px);gap:14px}
+.subs-out #feed .bar{left:calc(var(--edge) + 12px);right:calc(var(--edge) + 12px)}
+}
+</style>
+<style>
+@media(min-width:900px){#homev #grid.mixed{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.hshorts{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;min-width:0}
+.hshorts .short{max-width:none}
+@media(max-width:899px){.hshorts{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}}
+</style>
 </head>
 <body>
 <main id="homev" class="view">
@@ -632,6 +661,7 @@ body:has(#stage.full) #logo,body:has(#stage:fullscreen) #logo{display:none}
 <div class="set"><label for="sbt">Background opacity</label><output id="outBt"></output><input type="range" id="sbt" min="0" max="100" step="5"></div>
 <div class="set"><label for="spos">Subtitle height from the bottom</label><output id="outPos"></output><input type="range" id="spos" min="0" max="100" step="5"></div>
 <div class="set"><label>Text outline and shadow</label><div class="seg" id="shSeg"><button data-s="none">None</button><button data-s="normal">Normal</button><button data-s="strong">Strong</button></div></div>
+<div class="set"><label for="sout">Subtitles and buttons outside the video</label><input type="checkbox" id="sout"></div>
 <div class="set"><label for="shi">Show Hebrew translation below subtitles</label><input type="checkbox" id="shi"></div>
 <button id="sreset">Reset subtitle settings</button></div>
 <h2>Playback</h2>
@@ -1201,6 +1231,8 @@ const endHold=()=>{clearTimeout(holdTimer);if(fast){setFast(false);suppressUntil
 wv.addEventListener('pause',()=>{if(Date.now()<suppressUntil&&!wv.ended){suppressUntil=0;wv.play().catch(()=>{})}});
 wv.addEventListener('contextmenu',e=>e.preventDefault());
 document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&!stage.classList.contains('full'))document.body.append(sheet,toastEl)});
+const phoneHome=matchMedia('(max-width:899px)');
+phoneHome.addEventListener('change',()=>renderHome());
 function renderHome(){
   const prog=load('fiProg'),all=allItems(),q=(hq.dataset.q||'').toLocaleLowerCase();
   const hit=v=>!q||((v.title||v.file.replace(/\.[^.]+$/,''))+' '+chName(v)).toLocaleLowerCase().includes(q);
@@ -1234,9 +1266,24 @@ function renderHome(){
   if(f)row.previousElementSibling.hidden=f!=='short';
   if(f==='channels'&&!names.length)schan.append(el('p',{className:'sub',textContent:'No channels match your search.'}));
   if(f==='short'&&!shorts.length)schan.hidden=false,schan.replaceChildren(el('p',{className:'sub',textContent:'No Shorts match your search.'}));
-  [...shorts].sort((a,b)=>(!!watched[a.file]-!!watched[b.file])||rankOf(a.file)-rankOf(b.file)).slice(0,q?shorts.length:n).forEach(item=>row.append(el('div',{className:'short',onclick:()=>{
+  const sorted=[...shorts].sort((a,b)=>(!!watched[a.file]-!!watched[b.file])||rankOf(a.file)-rankOf(b.file));
+  const shortCard=item=>el('div',{className:'short',onclick:()=>{
     openShorts(item.file);
-  }},thumb(item.file,false),el('p',{className:'he',textContent:item.segments[0]?.he||''}),chLink(chName(item)))));
+  }},thumb(item.file,false),el('p',{className:'he',textContent:item.segments[0]?.he||''}),chLink(chName(item)));
+  /* without a search: 3 long videos, then a row of 5 shorts, and so on */
+  const mixed=!q&&longs.length>0;
+  grid.classList.toggle('mixed',mixed);
+  if(mixed){
+    const blocks=[],longCards=[...grid.children];
+    const [nl,ns]=phoneHome.matches?[1,3]:[3,5]; /* long videos, then shorts, in every group */
+    for(let i=0;i<longs.length;i+=nl){
+      blocks.push(...longCards.slice(i,i+nl));
+      const group=sorted.slice(i/nl*ns,i/nl*ns+ns);
+      if(group.length)blocks.push(el('div',{className:'hshorts'},...group.map(shortCard)));
+    }
+    grid.replaceChildren(...blocks);
+    row.hidden=row.previousElementSibling.hidden=true;
+  }else sorted.slice(0,q?shorts.length:n).forEach(item=>row.append(shortCard(item)));
 }
 hstat.onclick=()=>mine.click();
 let lastSave=0;
@@ -1810,6 +1857,12 @@ async function autoFolder(){
   selectedFolderFiles=next;applyFolder();
 }
 autoFolder();
+/* subtitles inside the video (default) or outside it */
+{const box=document.getElementById('sout');
+try{box.checked=localStorage.getItem('fiSubsOutside')==='1'}catch{}
+const apply=()=>document.documentElement.classList.toggle('subs-out',box.checked);
+box.onchange=()=>{try{localStorage.setItem('fiSubsOutside',box.checked?'1':'0')}catch{}apply()};
+apply()}
 /* ---------- channel of every video, checked on YouTube ---------- */
 async function loadYtChannels(){
   const ids=[...new Set(allItems().map(i=>window.ytId?.(i.file)).filter(id=>id&&!(ytChannels[id]&&ytHandles[ytChannels[id]])))];
