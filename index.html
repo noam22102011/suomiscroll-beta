@@ -1231,6 +1231,37 @@ const endHold=()=>{clearTimeout(holdTimer);if(fast){setFast(false);suppressUntil
 wv.addEventListener('pause',()=>{if(Date.now()<suppressUntil&&!wv.ended){suppressUntil=0;wv.play().catch(()=>{})}});
 wv.addEventListener('contextmenu',e=>e.preventDefault());
 document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement&&!stage.classList.contains('full'))document.body.append(sheet,toastEl)});
+/* gives one row of videos at a time: never the same video twice in a row, and no combination
+   comes back until all of them were used */
+function rowMaker(files,size){
+  const mix=list=>{const a=[...list];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+  const k=Math.min(size,files.length);
+  if(!k)return ()=>[];
+  let total=1;for(let i=1;i<=k;i++)total=total*(files.length-k+i)/i;
+  if(total<=3000){ /* few combinations: list them all and go through them in random order */
+    const all=[];
+    (function build(from,row){if(row.length===k){all.push(row);return}for(let i=from;i<files.length;i++)build(i+1,[...row,files[i]])})(0,[]);
+    let queue=[];
+    return ()=>{if(!queue.length)queue=mix(all);return mix(queue.pop())};
+  }
+  const used=new Set();let deck=[];
+  return ()=>{ /* many combinations: deal from a shuffled deck, so every video gets its turn */
+    for(;;){
+      const row=[];
+      while(row.length<k){
+        let i=deck.findIndex(f=>!row.includes(f));
+        if(i<0){deck.push(...mix(files));continue}
+        row.push(...deck.splice(i,1));
+      }
+      const id=[...row].sort().join('|');
+      if(used.size>=total)used.clear();
+      if(!used.has(id)){used.add(id);return row}
+      deck=mix(files);
+    }
+  };
+}
+let homeFeed=null,feedWatcher=null;
+const feedEnd=document.createElement('div');feedEnd.style.height='1px';
 const phoneHome=matchMedia('(max-width:899px)');
 phoneHome.addEventListener('change',()=>renderHome());
 function renderHome(){
@@ -1270,18 +1301,27 @@ function renderHome(){
   const shortCard=item=>el('div',{className:'short',onclick:()=>{
     openShorts(item.file);
   }},thumb(item.file,false),el('p',{className:'he',textContent:item.segments[0]?.he||''}),chLink(chName(item)));
-  /* without a search: 3 long videos, then a row of 5 shorts, and so on */
+  /* without a search: an endless feed of long videos and Shorts, in a new random order on every visit */
   const mixed=!q&&longs.length>0;
   grid.classList.toggle('mixed',mixed);
+  feedWatcher?.disconnect();feedEnd.remove();
   if(mixed){
-    const blocks=[],longCards=[...grid.children];
-    const [nl,ns]=phoneHome.matches?[1,3]:[3,5]; /* long videos, then shorts, in every group */
-    for(let i=0;i<longs.length;i+=nl){
-      blocks.push(...longCards.slice(i,i+nl));
-      const group=sorted.slice(i/nl*ns,i/nl*ns+ns);
-      if(group.length)blocks.push(el('div',{className:'hshorts'},...group.map(shortCard)));
-    }
-    grid.replaceChildren(...blocks);
+    const [perRow,perShorts]=phoneHome.matches?[1,3]:[3,5];
+    const key=perRow+':'+[...longs,...shorts].map(v=>v.file).sort().join('|');
+    if(homeFeed?.key!==key)homeFeed={key,rows:[],longRow:rowMaker(longs.map(v=>v.file),perRow),shortRow:rowMaker(shorts.map(v=>v.file),perShorts)};
+    const byFile=new Map([...longs,...shorts].map(v=>[v.file,v])),state=homeFeed;
+    const draw=([long,short])=>grid.append(...long.map(f=>card(byFile.get(f))),...(short.length?[el('div',{className:'hshorts'},...short.map(f=>shortCard(byFile.get(f))))]:[]));
+    const more=()=>{for(let i=0;i<4;i++){const next=[state.longRow(),state.shortRow()];state.rows.push(next);draw(next)}};
+    grid.replaceChildren();
+    if(state.rows.length)state.rows.forEach(draw);else more();
+    grid.after(feedEnd);
+    const root=/auto|scroll/.test(getComputedStyle(homev).overflowY)?homev:null;
+    feedWatcher=new IntersectionObserver(entries=>{
+      if(!entries.some(e=>e.isIntersecting))return;
+      more();
+      feedWatcher.unobserve(feedEnd);feedWatcher.observe(feedEnd); /* check again in case the screen is still not full */
+    },{root,rootMargin:'800px'});
+    feedWatcher.observe(feedEnd);
     row.hidden=row.previousElementSibling.hidden=true;
   }else sorted.slice(0,q?shorts.length:n).forEach(item=>row.append(shortCard(item)));
 }
