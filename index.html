@@ -697,7 +697,8 @@ body:has(#stage.full) #logo,body:has(#stage:fullscreen) #logo{display:none}
 <div id="sheet" hidden></div>
 <div id="toast" hidden></div>
 <script src="videos.js"></script>
-<script src="comments.js"></script>
+<script src="bot_comments.js"></script>
+<script src="bots.js"></script>
 <script src="home.js"></script>
 <script>
 const demo=[{file:null,segments:[{he:"אני ממש עייף היום.",std:"Minä olen tänään todella väsynyt.",words:[
@@ -788,7 +789,7 @@ function commentNodes(item,video,back){
   return list.map(c=>{
     const line=el('p',{className:'fi'});
     for(const w of c.words) line.append(el('button',{textContent:w.w,onclick:()=>{const t=sheet.scrollTop;video?.pause?.();showWord(w,c,back&&(()=>back(t)))}}),w.p||'',' ');
-    return el('div',{className:'cmt'},el('div',{className:'cu'},el('span',{className:'cav',textContent:c.u[0].toUpperCase()}),el('b',{textContent:c.u})),line,el('p',{className:'he',textContent:c.he}));
+    return el('div',{className:'cmt'},el('div',{className:'cu'},el('span',{className:'cav',textContent:c.pic?'':c.u[0].toUpperCase(),style:c.pic?'background:url("'+c.pic+'") center/cover':''}),el('b',{dir:'ltr',textContent:c.u+'_learning_robot'})),line,el('p',{className:'he',textContent:c.he}));
   });
 }
 /* suggestions next to a long video: all channels, or only the channel being watched */
@@ -1311,7 +1312,11 @@ function renderHome(){
     if(homeFeed?.key!==key)homeFeed={key,rows:[],longRow:rowMaker(longs.map(v=>v.file),perRow),shortRow:rowMaker(shorts.map(v=>v.file),perShorts)};
     const byFile=new Map([...longs,...shorts].map(v=>[v.file,v])),state=homeFeed;
     const draw=([long,short])=>grid.append(...long.map(f=>card(byFile.get(f))),...(short.length?[el('div',{className:'hshorts'},...short.map(f=>shortCard(byFile.get(f))))]:[]));
-    const more=()=>{for(let i=0;i<4;i++){const next=[state.longRow(),state.shortRow()];state.rows.push(next);draw(next)}};
+    const more=()=>{for(let i=0;i<4;i++){const next=[state.longRow(),state.shortRow()];
+      /* the Short added last to videos.js opens the feed, so it is easy to find */
+      const newest=window.VIDEOS?.at(-1)?.file;
+      if(!state.rows.length&&byFile.has(newest))next[1]=[newest,...next[1].filter(f=>f!==newest)].slice(0,perShorts);
+      state.rows.push(next);draw(next)}};
     grid.replaceChildren();
     if(state.rows.length)state.rows.forEach(draw);else more();
     grid.after(feedEnd);
@@ -2068,6 +2073,7 @@ function renderAccount(){
   }
   if(user){
     box.replaceChildren(el('p',{},'Logged in: ',ltr(user.email)),el('p',{className:'sub state',textContent:status}),
+      window.fiNameBox?.(sb,user)||'',
       el('div',{className:'row'},
         btn('Sync now',sync),
         btn('Log out',async()=>{
@@ -2085,12 +2091,14 @@ function renderAccount(){
   const mail=el('input',{type:'email',placeholder:'Email',autocomplete:'email'});
   const pw=el('input',{type:'password',placeholder:'Password (at least 6 characters)',autocomplete:'current-password'});
   const creds=()=>{const email=mail.value.trim();if(!email||!pw.value){say('Enter an email and a password');return null}return {email,password:pw.value}};
-  box.replaceChildren(el('p',{className:'sub',textContent:'With an account, your words and progress are also saved in the cloud and move between devices. You can also use the app without one.'}),mail,pw,
+  const uname=el('input',{placeholder:'Username (for Sign up)',maxLength:20,autocomplete:'nickname'});
+  box.replaceChildren(el('p',{className:'sub',textContent:'With an account, your words and progress are also saved in the cloud and move between devices. You can also use the app without one.'}),mail,pw,uname,el('p',{className:'sub',textContent:'The username is shown on your comments. You can change it later in Settings.'}),
     el('div',{className:'row'},
       btn('Log in',async()=>{const c=creds();if(!c)return;const {error}=await sb.auth.signInWithPassword(c);if(error)throw error},'chip'),
       btn('Sign up',async()=>{
         const c=creds();if(!c)return;
-        const {data,error}=await sb.auth.signUp({...c,options:{emailRedirectTo:here()}});if(error)throw error;
+        const username=await window.fiCheckName(sb,uname.value);
+        const {data,error}=await sb.auth.signUp({...c,options:{emailRedirectTo:here(),data:{username}}});if(error)throw error;
         if(!data.session)say('We sent a confirmation email. Click the link, then log in.');
       }),
       btn('Forgot password',async()=>{
@@ -2117,6 +2125,7 @@ function onUser(next){
   if(user&&changed){setStatus('Syncing…');sync()}
 }
 
+window.fiAccount=()=>({sb,user});
 function start(){
   sb=window.supabase.createClient(SB_URL,SB_KEY);
   sb.auth.onAuthStateChange((event,session)=>setTimeout(()=>{
@@ -2256,5 +2265,6 @@ stage.addEventListener('touchend',e=>{if(Date.now()-tapDone<80)e.preventDefault(
 r.value=40;try{r.value=localStorage.getItem('shortSubs')??40}catch{}
 apply();r.oninput=()=>{apply();try{localStorage.setItem('shortSubs',r.value)}catch{}}; }
 </script>
+<script src="community.js"></script>
 </body>
 </html>

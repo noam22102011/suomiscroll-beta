@@ -56690,5 +56690,27314 @@ window.HOME = [
    }
   ],
   "title": "DRAW_MY_LIFE_-_500K_SPECIAL"
+ },
+ {
+  "file": "Meid__n_aikamme_HUONOIN_peli_!_(GTA_6_osa_2).mp3",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 1.0,
+    "fi": "Ja jopa nää!",
+    "he": "And even these!",
+    "std": "Ja jopa nämä!",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "jopa",
+      "p": "",
+      "base": "jopa",
+      "he": "even"
+     },
+     {
+      "w": "nää",
+      "p": "!",
+      "base": "tämä",
+      "he": "these (colloquial plural)"
+     }
+    ]
+   },
+   {
+    "start": 1.86,
+    "end": 2.38,
+    "fi": "EI!",
+    "he": "NO!",
+    "std": "EI!",
+    "words": [
+     {
+      "w": "EI",
+      "p": "!",
+      "base": "ei",
+      "he": "no"
+     }
+    ]
+   },
+   {
+    "start": 3.36,
+    "end": 5.44,
+    "fi": "Dorothy! Mun maitokäärme!",
+    "he": "Dorothy! My milk snake!",
+    "std": "Dorothy! Mun maitokäärme!",
+    "words": [
+     {
+      "w": "Dorothy",
+      "p": "!",
+      "base": "Dorothy",
+      "he": "Dorothy"
+     },
+     {
+      "w": "Mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial genitive)"
+     },
+     {
+      "w": "maitokäärme",
+      "p": "!",
+      "base": "maitokäärme",
+      "he": "milk snake"
+     }
+    ]
+   },
+   {
+    "start": 5.96,
+    "end": 6.92,
+    "fi": "Jumalakauta!",
+    "he": "Goddammit!",
+    "std": "Jumankauta!",
+    "words": [
+     {
+      "w": "Jumalakauta",
+      "p": "!",
+      "base": "jumalakauta",
+      "he": "goddammit"
+     }
+    ]
+   },
+   {
+    "start": 7.64,
+    "end": 10.38,
+    "fi": "Viime jaksossa mä pelkäsin, että joku tulee varastaa mun maidot!",
+    "he": "Last episode I was afraid that someone is going to steal my milks!",
+    "std": "Viime jaksossa mä pelkäsin, että joku tulee varastamaan mun maidot!",
+    "words": [
+     {
+      "w": "Viime",
+      "p": "",
+      "base": "viime",
+      "he": "last"
+     },
+     {
+      "w": "jaksossa",
+      "p": "",
+      "base": "jakso",
+      "he": "episode (inessive singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "pelkäsin",
+      "p": ",",
+      "base": "pelätä",
+      "he": "was afraid (imperfect)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "joku",
+      "p": "",
+      "base": "joku",
+      "he": "someone"
+     },
+     {
+      "w": "tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "comes"
+     },
+     {
+      "w": "varastaa",
+      "p": "",
+      "base": "varastaa",
+      "he": "to steal (colloquial)"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial genitive)"
+     },
+     {
+      "w": "maidot",
+      "p": "!",
+      "base": "maito",
+      "he": "milks (plural object)"
+     }
+    ]
+   },
+   {
+    "start": 11.0,
+    "end": 13.12,
+    "fi": "Mun niitä tulikin varastaa mun maitokäärme!",
+    "he": "Someone did come to steal my milk snake!",
+    "std": "Joku niistä tulikin varastamaan mun maitokäärmeen!",
+    "words": [
+     {
+      "w": "Mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial genitive)"
+     },
+     {
+      "w": "niitä",
+      "p": "",
+      "base": "se",
+      "he": "of them (elative plural)"
+     },
+     {
+      "w": "tulikin",
+      "p": "",
+      "base": "tulla",
+      "he": "did come (+ clitic)"
+     },
+     {
+      "w": "varastaa",
+      "p": "",
+      "base": "varastaa",
+      "he": "to steal (colloquial)"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial genitive)"
+     },
+     {
+      "w": "maitokäärme",
+      "p": "!",
+      "base": "maitokäärme",
+      "he": "milk snake"
+     }
+    ]
+   },
+   {
+    "start": 13.2,
+    "end": 14.68,
+    "fi": "EI! Meidän lastensänky!",
+    "he": "NO! Our children's bed!",
+    "std": "EI! Meidän lastensänky!",
+    "words": [
+     {
+      "w": "EI",
+      "p": "!",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "Meidän",
+      "p": "",
+      "base": "minä",
+      "he": "our (genitive)"
+     },
+     {
+      "w": "lastensänky",
+      "p": "!",
+      "base": "lastensänky",
+      "he": "children's bed"
+     }
+    ]
+   },
+   {
+    "start": 15.6,
+    "end": 19.36,
+    "fi": "Mun TV-tasa, mikä oli täydellisesti laitettu liukuoveen eteen!",
+    "he": "My TV stand, which was perfectly placed in front of the sliding door!",
+    "std": "Mun TV-taso, mikä oli täydellisesti laitettu liukuoven eteen!",
+    "words": [
+     {
+      "w": "Mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial genitive)"
+     },
+     {
+      "w": "TV-tasa",
+      "p": ",",
+      "base": "TV-taso",
+      "he": "TV stand"
+     },
+     {
+      "w": "mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "which"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "täydellisesti",
+      "p": "",
+      "base": "täydellisesti",
+      "he": "perfectly"
+     },
+     {
+      "w": "laitettu",
+      "p": "",
+      "base": "laittaa",
+      "he": "placed (passive past participle)"
+     },
+     {
+      "w": "liukuoveen",
+      "p": "",
+      "base": "liukuovi",
+      "he": "sliding door (illative singular)"
+     },
+     {
+      "w": "eteen",
+      "p": "!",
+      "base": "eteen",
+      "he": "in front of"
+     }
+    ]
+   },
+   {
+    "start": 19.74,
+    "end": 21.6,
+    "fi": "EI! Mitä täällä tapahtuu?",
+    "he": "NO! What is happening here?",
+    "std": "EI! Mitä täällä tapahtuu?",
+    "words": [
+     {
+      "w": "EI",
+      "p": "!",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "Mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "tapahtuu",
+      "p": "?",
+      "base": "tapahtua",
+      "he": "happens"
+     }
+    ]
+   },
+   {
+    "start": 22.6,
+    "end": 28.1,
+    "fi": "Kaikki, minkä vuoksi olen tehnyt töitä, tuhoutuu silmieni edessä!",
+    "he": "Everything I have worked for is being destroyed before my eyes!",
+    "std": "Kaikki, minkä vuoksi olen tehnyt töitä, tuhoutuu silmieni edessä!",
+    "words": [
+     {
+      "w": "Kaikki",
+      "p": ",",
+      "base": "kaikki",
+      "he": "everything"
+     },
+     {
+      "w": "minkä",
+      "p": "",
+      "base": "mikä",
+      "he": "which (genitive)"
+     },
+     {
+      "w": "vuoksi",
+      "p": "",
+      "base": "vuoksi",
+      "he": "for the sake of"
+     },
+     {
+      "w": "olen",
+      "p": "",
+      "base": "olla",
+      "he": "have"
+     },
+     {
+      "w": "tehnyt",
+      "p": "",
+      "base": "tehdä",
+      "he": "done (past participle)"
+     },
+     {
+      "w": "töitä",
+      "p": ",",
+      "base": "työ",
+      "he": "work (partitive plural)"
+     },
+     {
+      "w": "tuhoutuu",
+      "p": "",
+      "base": "tuhoutua",
+      "he": "is destroyed"
+     },
+     {
+      "w": "silmieni",
+      "p": "",
+      "base": "silmä",
+      "he": "my eyes (plural genitive + possessive suffix)"
+     },
+     {
+      "w": "edessä",
+      "p": "!",
+      "base": "edessä",
+      "he": "in front of"
+     }
+    ]
+   },
+   {
+    "start": 28.1,
+    "end": 28.78,
+    "fi": "Jumalakauta!",
+    "he": "Goddammit!",
+    "std": "Jumankauta!",
+    "words": [
+     {
+      "w": "Jumalakauta",
+      "p": "!",
+      "base": "jumalakauta",
+      "he": "goddammit"
+     }
+    ]
+   },
+   {
+    "start": 29.38,
+    "end": 29.62,
+    "fi": "Jou!",
+    "he": "Yo!",
+    "std": "Jou!",
+    "words": [
+     {
+      "w": "Jou",
+      "p": "!",
+      "base": "jou",
+      "he": "yo"
+     }
+    ]
+   },
+   {
+    "start": 30.24,
+    "end": 30.86,
+    "fi": "Tää on...",
+    "he": "This is...",
+    "std": "Tämä on...",
+    "words": [
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "...",
+      "base": "olla",
+      "he": "is"
+     }
+    ]
+   },
+   {
+    "start": 30.86,
+    "end": 39.66,
+    "fi": "Tää oli meikäläisen mentävä rako.",
+    "he": "This was my kind of gap.",
+    "std": "Tämä oli meikäläisen mentävä rako.",
+    "words": [
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "meikäläisen",
+      "p": "",
+      "base": "meikäläinen",
+      "he": "my / one of my kind (genitive)"
+     },
+     {
+      "w": "mentävä",
+      "p": "",
+      "base": "mennä",
+      "he": "passable / fit for entering (participle)"
+     },
+     {
+      "w": "rako",
+      "p": ".",
+      "base": "rako",
+      "he": "gap"
+     }
+    ]
+   },
+   {
+    "start": 39.88,
+    "end": 41.1,
+    "fi": "Destroy Donnie's car.",
+    "he": "Destroy Donnie's car.",
+    "std": "Tuhoa Donnien auto.",
+    "words": [
+     {
+      "w": "Destroy",
+      "p": "",
+      "base": "Destroy",
+      "he": "Destroy"
+     },
+     {
+      "w": "Donnie's",
+      "p": "",
+      "base": "Donnie's",
+      "he": "Donnie's"
+     },
+     {
+      "w": "car",
+      "p": ".",
+      "base": "car",
+      "he": "car"
+     }
+    ]
+   },
+   {
+    "start": 41.98,
+    "end": 43.26,
+    "fi": "Rekkari on diddler.",
+    "he": "The license plate is diddler.",
+    "std": "Rekkari on diddler.",
+    "words": [
+     {
+      "w": "Rekkari",
+      "p": "",
+      "base": "rekkari",
+      "he": "license plate (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "diddler",
+      "p": ".",
+      "base": "diddler",
+      "he": "diddler"
+     }
+    ]
+   },
+   {
+    "start": 44.66,
+    "end": 46.44,
+    "fi": "Halutaan semmonen kevyt metsäpalo tos näin.",
+    "he": "We want like a light forest fire right about here.",
+    "std": "Halutaan semmoinen kevyt metsäpalo tossa noin.",
+    "words": [
+     {
+      "w": "Halutaan",
+      "p": "",
+      "base": "haluta",
+      "he": "is wanted (passive)"
+     },
+     {
+      "w": "semmonen",
+      "p": "",
+      "base": "semmoinen",
+      "he": "such a (colloquial)"
+     },
+     {
+      "w": "kevyt",
+      "p": "",
+      "base": "kevyt",
+      "he": "light"
+     },
+     {
+      "w": "metsäpalo",
+      "p": "",
+      "base": "metsäpalo",
+      "he": "forest fire"
+     },
+     {
+      "w": "tos",
+      "p": "",
+      "base": "tuossa",
+      "he": "there (colloquial)"
+     },
+     {
+      "w": "näin",
+      "p": ".",
+      "base": "näin",
+      "he": "like this"
+     }
+    ]
+   },
+   {
+    "start": 46.58,
+    "end": 47.92,
+    "fi": "Siittä niin kivasti vähän.",
+    "he": "Right there nicely a little bit.",
+    "std": "Siitä niin kivasti vähän.",
+    "words": [
+     {
+      "w": "Siittä",
+      "p": "",
+      "base": "se",
+      "he": "from there (colloquial elative)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "kivasti",
+      "p": "",
+      "base": "kivasti",
+      "he": "nicely"
+     },
+     {
+      "w": "vähän",
+      "p": ".",
+      "base": "vähän",
+      "he": "a little"
+     }
+    ]
+   },
+   {
+    "start": 48.46,
+    "end": 50.8,
+    "fi": "Plutellaan kaikkialle sinne sisällekin hyvät.",
+    "he": "Let's splash good stuff everywhere in there.",
+    "std": "Plutellaan kaikkialle sinne sisällekin hyvät.",
+    "words": [
+     {
+      "w": "Plutellaan",
+      "p": "",
+      "base": "plutella",
+      "he": "let's splash (slang)"
+     },
+     {
+      "w": "kaikkialle",
+      "p": "",
+      "base": "kaikkialle",
+      "he": "everywhere"
+     },
+     {
+      "w": "sinne",
+      "p": "",
+      "base": "sinne",
+      "he": "there"
+     },
+     {
+      "w": "sisällekin",
+      "p": "",
+      "base": "sisälle",
+      "he": "inside (+ clitic)"
+     },
+     {
+      "w": "hyvät",
+      "p": ".",
+      "base": "hyvä",
+      "he": "good stuff (plural nominative)"
+     }
+    ]
+   },
+   {
+    "start": 50.94,
+    "end": 52.48,
+    "fi": "Oi, hienosti, hienosti.",
+    "he": "Oh, nicely, nicely.",
+    "std": "Oi, hienosti, hienosti.",
+    "words": [
+     {
+      "w": "Oi",
+      "p": ",",
+      "base": "oi",
+      "he": "oh"
+     },
+     {
+      "w": "hienosti",
+      "p": ",",
+      "base": "hienosti",
+      "he": "nicely"
+     },
+     {
+      "w": "hienosti",
+      "p": ".",
+      "base": "hienosti",
+      "he": "nicely"
+     }
+    ]
+   },
+   {
+    "start": 52.78,
+    "end": 55.76,
+    "fi": "Nyt seissyn erittäin varovasti sen pyrotekniikan kanssa.",
+    "he": "Now I will stand very carefully with that pyrotechnics.",
+    "std": "Nyt seisyn erittäin varovasti sen pyrotekniikan kanssa.",
+    "words": [
+     {
+      "w": "Nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "seissyn",
+      "p": "",
+      "base": "seistä",
+      "he": "I stand (colloquial)"
+     },
+     {
+      "w": "erittäin",
+      "p": "",
+      "base": "erittäin",
+      "he": "very"
+     },
+     {
+      "w": "varovasti",
+      "p": "",
+      "base": "varovasti",
+      "he": "carefully"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "that (genitive)"
+     },
+     {
+      "w": "pyrotekniikan",
+      "p": "",
+      "base": "pyrotekniikka",
+      "he": "pyrotechnics (genitive)"
+     },
+     {
+      "w": "kanssa",
+      "p": ".",
+      "base": "kanssa",
+      "he": "with"
+     }
+    ]
+   },
+   {
+    "start": 58.8,
+    "end": 63.95,
+    "fi": "Ei vittu, se on cool.",
+    "he": "Damn, it's cool.",
+    "std": "Ei vittu, se on cool.",
+    "words": [
+     {
+      "w": "Ei",
+      "p": "",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "vittu",
+      "p": ",",
+      "base": "vittu",
+      "he": "fuck"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "cool",
+      "p": ".",
+      "base": "cool",
+      "he": "cool"
+     }
+    ]
+   },
+   {
+    "start": 64.49,
+    "end": 65.35,
+    "fi": "Se on niin cool!",
+    "he": "It is so cool!",
+    "std": "Se on niin cool!",
+    "words": [
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "cool",
+      "p": "!",
+      "base": "cool",
+      "he": "cool"
+     }
+    ]
+   },
+   {
+    "start": 65.35,
+    "end": 68.35,
+    "fi": "Oh, silloin niissä on kokanpulls!",
+    "he": "[unclear transcription] Oh, then they have cock and balls!",
+    "std": "Oh, silloin niissä on cock and balls!",
+    "words": [
+     {
+      "w": "Oh",
+      "p": ",",
+      "base": "oh",
+      "he": "oh"
+     },
+     {
+      "w": "silloin",
+      "p": "",
+      "base": "silloin",
+      "he": "then"
+     },
+     {
+      "w": "niissä",
+      "p": "",
+      "base": "se",
+      "he": "in them (inessive plural)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "kokanpulls",
+      "p": "!",
+      "base": "kokanpulls",
+      "he": "[unclear transcription] cock and balls"
+     }
+    ]
+   },
+   {
+    "start": 68.47,
+    "end": 69.49,
+    "fi": "What the fuck are you doing?",
+    "he": "What the fuck are you doing?",
+    "std": "What the fuck are you doing?",
+    "words": [
+     {
+      "w": "What",
+      "p": "",
+      "base": "What",
+      "he": "What"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "fuck",
+      "p": "",
+      "base": "fuck",
+      "he": "fuck"
+     },
+     {
+      "w": "are",
+      "p": "",
+      "base": "are",
+      "he": "are"
+     },
+     {
+      "w": "you",
+      "p": "",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "doing",
+      "p": "?",
+      "base": "doing",
+      "he": "doing"
+     }
+    ]
+   },
+   {
+    "start": 70.01,
+    "end": 71.75,
+    "fi": "Grand Theft Auto!",
+    "he": "Grand Theft Auto!",
+    "std": "Grand Theft Auto!",
+    "words": [
+     {
+      "w": "Grand",
+      "p": "",
+      "base": "Grand",
+      "he": "Grand"
+     },
+     {
+      "w": "Theft",
+      "p": "",
+      "base": "Theft",
+      "he": "Theft"
+     },
+     {
+      "w": "Auto",
+      "p": "!",
+      "base": "Auto",
+      "he": "Auto"
+     }
+    ]
+   },
+   {
+    "start": 72.65,
+    "end": 73.13,
+    "fi": "Kuusi.",
+    "he": "Six.",
+    "std": "Kuusi.",
+    "words": [
+     {
+      "w": "Kuusi",
+      "p": ".",
+      "base": "kuusi",
+      "he": "six"
+     }
+    ]
+   },
+   {
+    "start": 73.35,
+    "end": 75.19,
+    "fi": "Mitä? Se soitti poliisit?",
+    "he": "What? It called the cops?",
+    "std": "Mitä? Se soitti poliisit?",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "?",
+      "base": "mitä",
+      "he": "what"
+     },
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "soitti",
+      "p": "",
+      "base": "soittaa",
+      "he": "called (imperfect)"
+     },
+     {
+      "w": "poliisit",
+      "p": "?",
+      "base": "poliisi",
+      "he": "police (plural object)"
+     }
+    ]
+   },
+   {
+    "start": 75.27,
+    "end": 76.69,
+    "fi": "Jees, tässä on mikään nyssy.",
+    "he": "[unclear transcription] Yeah, there is some little bundle here.",
+    "std": "Jees, tässä on mikään nyssy.",
+    "words": [
+     {
+      "w": "Jees",
+      "p": ",",
+      "base": "jees",
+      "he": "yeah"
+     },
+     {
+      "w": "tässä",
+      "p": "",
+      "base": "tässä",
+      "he": "here"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "mikään",
+      "p": "",
+      "base": "mikään",
+      "he": "any (malformed / unclear)"
+     },
+     {
+      "w": "nyssy",
+      "p": ".",
+      "base": "nyssy",
+      "he": "[unclear transcription] little bundle"
+     }
+    ]
+   },
+   {
+    "start": 78.07,
+    "end": 78.55,
+    "fi": "Nyssy.",
+    "he": "[unclear transcription] Bundle.",
+    "std": "Nyssy.",
+    "words": [
+     {
+      "w": "Nyssy",
+      "p": ".",
+      "base": "nyssy",
+      "he": "[unclear transcription] little bundle"
+     }
+    ]
+   },
+   {
+    "start": 78.81,
+    "end": 80.05,
+    "fi": "Miks tää jättää siisteä vaatteet?",
+    "he": "Why does this leave clean clothes?",
+    "std": "Miksi tämä jättää siistejä vaatteita?",
+    "words": [
+     {
+      "w": "Miks",
+      "p": "",
+      "base": "miksi",
+      "he": "why"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "jättää",
+      "p": "",
+      "base": "jättää",
+      "he": "leaves"
+     },
+     {
+      "w": "siisteä",
+      "p": "",
+      "base": "siisti",
+      "he": "clean (partitive plural)"
+     },
+     {
+      "w": "vaatteet",
+      "p": "?",
+      "base": "vaate",
+      "he": "clothes (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 80.31,
+    "end": 81.11,
+    "fi": "Long sleeve top.",
+    "he": "Long sleeve top.",
+    "std": "Long sleeve top.",
+    "words": [
+     {
+      "w": "Long",
+      "p": "",
+      "base": "Long",
+      "he": "Long"
+     },
+     {
+      "w": "sleeve",
+      "p": "",
+      "base": "sleeve",
+      "he": "sleeve"
+     },
+     {
+      "w": "top",
+      "p": ".",
+      "base": "top",
+      "he": "top"
+     }
+    ]
+   },
+   {
+    "start": 81.25,
+    "end": 81.79,
+    "fi": "Buy and wear.",
+    "he": "Buy and wear.",
+    "std": "Buy and wear.",
+    "words": [
+     {
+      "w": "Buy",
+      "p": "",
+      "base": "Buy",
+      "he": "Buy"
+     },
+     {
+      "w": "and",
+      "p": "",
+      "base": "and",
+      "he": "and"
+     },
+     {
+      "w": "wear",
+      "p": ".",
+      "base": "wear",
+      "he": "wear"
+     }
+    ]
+   },
+   {
+    "start": 82.03,
+    "end": 83.77,
+    "fi": "No nyt se ei ainakaan poliisi etsi sitä.",
+    "he": "Well, now the police at least aren't looking for it.",
+    "std": "No, nyt sitä ei ainakaan poliisi etsi.",
+    "words": [
+     {
+      "w": "No",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "ainakaan",
+      "p": "",
+      "base": "ainakaan",
+      "he": "at least"
+     },
+     {
+      "w": "poliisi",
+      "p": "",
+      "base": "poliisi",
+      "he": "police"
+     },
+     {
+      "w": "etsi",
+      "p": "",
+      "base": "etsi",
+      "he": "search"
+     },
+     {
+      "w": "sitä",
+      "p": ".",
+      "base": "se",
+      "he": "it (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 83.95,
+    "end": 85.83,
+    "fi": "Nää on ensimmäiset vaatteet, mitkä mä ostan tos pelis.",
+    "he": "These are the first clothes that I'm buying in that game.",
+    "std": "Nämä ovat ensimmäiset vaatteet, mitkä minä ostan tuossa pelissä.",
+    "words": [
+     {
+      "w": "Nää",
+      "p": "",
+      "base": "tämä",
+      "he": "these (plural)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "are"
+     },
+     {
+      "w": "ensimmäiset",
+      "p": "",
+      "base": "ensimmäinen",
+      "he": "first (plural)"
+     },
+     {
+      "w": "vaatteet",
+      "p": ",",
+      "base": "vaate",
+      "he": "clothes (plural)"
+     },
+     {
+      "w": "mitkä",
+      "p": "",
+      "base": "mikä",
+      "he": "which (plural)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "ostan",
+      "p": "",
+      "base": "ostaa",
+      "he": "buy"
+     },
+     {
+      "w": "tos",
+      "p": "",
+      "base": "tuo",
+      "he": "that (inessive)"
+     },
+     {
+      "w": "pelis",
+      "p": ".",
+      "base": "peli",
+      "he": "game (inessive)"
+     }
+    ]
+   },
+   {
+    "start": 86.87,
+    "end": 89.27,
+    "fi": "Täs ei pitänyt laittaa kertaakaan muuten aurinkorasvaa.",
+    "he": "We weren't supposed to put on sunscreen at all otherwise.",
+    "std": "Tässä ei pitänyt laittaa kertaakaan muuten aurinkorasvaa.",
+    "words": [
+     {
+      "w": "Täs",
+      "p": "",
+      "base": "tämä",
+      "he": "here (inessive)"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "pitänyt",
+      "p": "",
+      "base": "pitää",
+      "he": "had to (past)"
+     },
+     {
+      "w": "laittaa",
+      "p": "",
+      "base": "laittaa",
+      "he": "put"
+     },
+     {
+      "w": "kertaakaan",
+      "p": "",
+      "base": "kerta",
+      "he": "time (partitive + -kään)"
+     },
+     {
+      "w": "muuten",
+      "p": "",
+      "base": "muuten",
+      "he": "otherwise"
+     },
+     {
+      "w": "aurinkorasvaa",
+      "p": ".",
+      "base": "aurinkorasva",
+      "he": "sunscreen (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 89.33,
+    "end": 92.37,
+    "fi": "My people are furious because they don't have enough melanin in their skin.",
+    "he": "My people are furious because they don't have enough melanin in their skin.",
+    "std": "My people are furious because they don't have enough melanin in their skin.",
+    "words": [
+     {
+      "w": "My",
+      "p": "",
+      "base": "My",
+      "he": "My"
+     },
+     {
+      "w": "people",
+      "p": "",
+      "base": "people",
+      "he": "people"
+     },
+     {
+      "w": "are",
+      "p": "",
+      "base": "are",
+      "he": "are"
+     },
+     {
+      "w": "furious",
+      "p": "",
+      "base": "furious",
+      "he": "furious"
+     },
+     {
+      "w": "because",
+      "p": "",
+      "base": "because",
+      "he": "because"
+     },
+     {
+      "w": "they",
+      "p": "",
+      "base": "they",
+      "he": "they"
+     },
+     {
+      "w": "don't",
+      "p": "",
+      "base": "don't",
+      "he": "don't"
+     },
+     {
+      "w": "have",
+      "p": "",
+      "base": "have",
+      "he": "have"
+     },
+     {
+      "w": "enough",
+      "p": "",
+      "base": "enough",
+      "he": "enough"
+     },
+     {
+      "w": "melanin",
+      "p": "",
+      "base": "melanin",
+      "he": "melanin"
+     },
+     {
+      "w": "in",
+      "p": "",
+      "base": "in",
+      "he": "in"
+     },
+     {
+      "w": "their",
+      "p": "",
+      "base": "their",
+      "he": "their"
+     },
+     {
+      "w": "skin",
+      "p": ".",
+      "base": "skin",
+      "he": "skin"
+     }
+    ]
+   },
+   {
+    "start": 92.37,
+    "end": 93.01,
+    "fi": "Grr.",
+    "he": "Grr.",
+    "std": "Grr.",
+    "words": [
+     {
+      "w": "Grr",
+      "p": ".",
+      "base": "grr",
+      "he": "grr"
+     }
+    ]
+   },
+   {
+    "start": 94.45,
+    "end": 95.05,
+    "fi": "Grr.",
+    "he": "Grr.",
+    "std": "Grr.",
+    "words": [
+     {
+      "w": "Grr",
+      "p": ".",
+      "base": "grr",
+      "he": "grr"
+     }
+    ]
+   },
+   {
+    "start": 95.27,
+    "end": 97.09,
+    "fi": "Täältä löytyy kuulee bussuja.",
+    "he": "You can find kisses here, I hear.",
+    "std": "Täältä löytyy kuulemma pusuja.",
+    "words": [
+     {
+      "w": "Täältä",
+      "p": "",
+      "base": "täältä",
+      "he": "from here"
+     },
+     {
+      "w": "löytyy",
+      "p": "",
+      "base": "löytyä",
+      "he": "can be found"
+     },
+     {
+      "w": "kuulee",
+      "p": "",
+      "base": "kuulla",
+      "he": "I hear / supposedly"
+     },
+     {
+      "w": "bussuja",
+      "p": ".",
+      "base": "pusu",
+      "he": "kisses (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 97.21,
+    "end": 97.81,
+    "fi": "Arse.",
+    "he": "Arse.",
+    "std": "Arse.",
+    "words": [
+     {
+      "w": "Arse",
+      "p": ".",
+      "base": "arse",
+      "he": "arse"
+     }
+    ]
+   },
+   {
+    "start": 97.81,
+    "end": 98.31,
+    "fi": "Naali.",
+    "he": "Arctic fox.",
+    "std": "Naali.",
+    "words": [
+     {
+      "w": "Naali",
+      "p": ".",
+      "base": "naali",
+      "he": "arctic fox"
+     }
+    ]
+   },
+   {
+    "start": 100.68,
+    "end": 101.18,
+    "fi": "Onks te...",
+    "he": "Are you...",
+    "std": "Oletteko te...",
+    "words": [
+     {
+      "w": "Onks",
+      "p": "",
+      "base": "olla",
+      "he": "are (with -ks)"
+     },
+     {
+      "w": "te",
+      "p": "...",
+      "base": "sinä",
+      "he": "you (plural)"
+     }
+    ]
+   },
+   {
+    "start": 101.18,
+    "end": 101.68,
+    "fi": "Onks teit...",
+    "he": "Are you...",
+    "std": "Oletteko te...",
+    "words": [
+     {
+      "w": "Onks",
+      "p": "",
+      "base": "olla",
+      "he": "are (with -ks)"
+     },
+     {
+      "w": "teit",
+      "p": "...",
+      "base": "sinä",
+      "he": "you (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 101.68,
+    "end": 103.18,
+    "fi": "Onks teit anpyyssyjä täällä?",
+    "he": "[unclear transcription] Are there any...",
+    "std": "Onko täällä...",
+    "words": [
+     {
+      "w": "Onks",
+      "p": "",
+      "base": "olla",
+      "he": "is (with -ks)"
+     },
+     {
+      "w": "teit",
+      "p": "",
+      "base": "sinä",
+      "he": "you (partitive plural)"
+     },
+     {
+      "w": "anpyyssyjä",
+      "p": "",
+      "base": "anpyyssyjä",
+      "he": "[unclear]"
+     },
+     {
+      "w": "täällä",
+      "p": "?",
+      "base": "täällä",
+      "he": "here"
+     }
+    ]
+   },
+   {
+    "start": 104.18,
+    "end": 105.68,
+    "fi": "Kumminkin menee mähinäks jossain vaiheessa.",
+    "he": "It's gonna turn into a brawl at some point anyway.",
+    "std": "Kumminkin menee mähinäksi jossain vaiheessa.",
+    "words": [
+     {
+      "w": "Kumminkin",
+      "p": "",
+      "base": "kumminkin",
+      "he": "anyway"
+     },
+     {
+      "w": "menee",
+      "p": "",
+      "base": "mennä",
+      "he": "goes"
+     },
+     {
+      "w": "mähinäks",
+      "p": "",
+      "base": "mähinä",
+      "he": "brawl (translative)"
+     },
+     {
+      "w": "jossain",
+      "p": "",
+      "base": "joku",
+      "he": "some (inessive)"
+     },
+     {
+      "w": "vaiheessa",
+      "p": ".",
+      "base": "vaihe",
+      "he": "phase (inessive)"
+     }
+    ]
+   },
+   {
+    "start": 105.68,
+    "end": 106.68,
+    "fi": "Yks olut liskolle.",
+    "he": "One beer for the lizard.",
+    "std": "Yksi olut liskolle.",
+    "words": [
+     {
+      "w": "Yks",
+      "p": "",
+      "base": "yksi",
+      "he": "one"
+     },
+     {
+      "w": "olut",
+      "p": "",
+      "base": "olut",
+      "he": "beer"
+     },
+     {
+      "w": "liskolle",
+      "p": ".",
+      "base": "lisko",
+      "he": "lizard (allative)"
+     }
+    ]
+   },
+   {
+    "start": 106.68,
+    "end": 108.18,
+    "fi": "This is for you, lisko.",
+    "he": "This is for you, lizard.",
+    "std": "This is for you, lisko.",
+    "words": [
+     {
+      "w": "This",
+      "p": "",
+      "base": "This",
+      "he": "This"
+     },
+     {
+      "w": "is",
+      "p": "",
+      "base": "is",
+      "he": "is"
+     },
+     {
+      "w": "for",
+      "p": "",
+      "base": "for",
+      "he": "for"
+     },
+     {
+      "w": "you",
+      "p": ",",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "lisko",
+      "p": ".",
+      "base": "lisko",
+      "he": "lizard"
+     }
+    ]
+   },
+   {
+    "start": 108.18,
+    "end": 112.67,
+    "fi": "Smutti.",
+    "he": "Smutti.",
+    "std": "Smutti.",
+    "words": [
+     {
+      "w": "Smutti",
+      "p": ".",
+      "base": "smutti",
+      "he": "smutti"
+     }
+    ]
+   },
+   {
+    "start": 112.67,
+    "end": 115.67,
+    "fi": "Kaljaa ja kalaa.",
+    "he": "Beer and fish.",
+    "std": "Kaljaa ja kalaa.",
+    "words": [
+     {
+      "w": "Kaljaa",
+      "p": "",
+      "base": "kala",
+      "he": "beer (partitive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "kalaa",
+      "p": ".",
+      "base": "kala",
+      "he": "fish (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 115.67,
+    "end": 116.67,
+    "fi": "Toivottavasti teit on huono olo.",
+    "he": "I hope you feel bad.",
+    "std": "Toivottavasti teillä on huono olo.",
+    "words": [
+     {
+      "w": "Toivottavasti",
+      "p": "",
+      "base": "toivottavasti",
+      "he": "hopefully"
+     },
+     {
+      "w": "teit",
+      "p": "",
+      "base": "sinä",
+      "he": "you (partitive plural)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "huono",
+      "p": "",
+      "base": "huono",
+      "he": "bad"
+     },
+     {
+      "w": "olo",
+      "p": ".",
+      "base": "olo",
+      "he": "feeling"
+     }
+    ]
+   },
+   {
+    "start": 118.67,
+    "end": 119.67,
+    "fi": "Meikä... Meikä nappasi jotain.",
+    "he": "Me... I caught something.",
+    "std": "Minä... Minä nappasin jotain.",
+    "words": [
+     {
+      "w": "Meikä",
+      "p": "...",
+      "base": "meikä",
+      "he": "I / me"
+     },
+     {
+      "w": "Meikä",
+      "p": "",
+      "base": "meikä",
+      "he": "I / me"
+     },
+     {
+      "w": "nappasi",
+      "p": "",
+      "base": "napata",
+      "he": "caught (past)"
+     },
+     {
+      "w": "jotain",
+      "p": ".",
+      "base": "jotain",
+      "he": "something"
+     }
+    ]
+   },
+   {
+    "start": 119.67,
+    "end": 120.17,
+    "fi": "Da-dam!",
+    "he": "Ta-da!",
+    "std": "Da-dam!",
+    "words": [
+     {
+      "w": "Da-dam",
+      "p": "!",
+      "base": "da-dam",
+      "he": "ta-da"
+     }
+    ]
+   },
+   {
+    "start": 120.17,
+    "end": 123.77,
+    "fi": "Meikä löytää, meikä löytää... Meikä saa, meikä saa, meikä saa, meikä saa...",
+    "he": "I'm finding, I'm finding... I'm getting, I'm getting, I'm getting, I'm getting...",
+    "std": "Minä löydän, minä löydän... Minä saan, minä saan, minä saan, minä saan...",
+    "words": [
+     {
+      "w": "Meikä",
+      "p": "",
+      "base": "meikä",
+      "he": "I"
+     },
+     {
+      "w": "löytää",
+      "p": ",",
+      "base": "löytää",
+      "he": "finds"
+     },
+     {
+      "w": "meikä",
+      "p": "",
+      "base": "meikä",
+      "he": "I"
+     },
+     {
+      "w": "löytää",
+      "p": "...",
+      "base": "löytää",
+      "he": "finds"
+     },
+     {
+      "w": "Meikä",
+      "p": "",
+      "base": "meikä",
+      "he": "I"
+     },
+     {
+      "w": "saa",
+      "p": ",",
+      "base": "saada",
+      "he": "get"
+     },
+     {
+      "w": "meikä",
+      "p": "",
+      "base": "meikä",
+      "he": "I"
+     },
+     {
+      "w": "saa",
+      "p": ",",
+      "base": "saada",
+      "he": "get"
+     },
+     {
+      "w": "meikä",
+      "p": "",
+      "base": "meikä",
+      "he": "I"
+     },
+     {
+      "w": "saa",
+      "p": ",",
+      "base": "saada",
+      "he": "get"
+     },
+     {
+      "w": "meikä",
+      "p": "",
+      "base": "meikä",
+      "he": "I"
+     },
+     {
+      "w": "saa",
+      "p": "...",
+      "base": "saada",
+      "he": "get"
+     }
+    ]
+   },
+   {
+    "start": 123.77,
+    "end": 124.67,
+    "fi": "Mikä sielt tulee, mikä sielt tulee?",
+    "he": "What's coming out from there, what's coming out from there?",
+    "std": "Mikä sieltä tulee, mikä sieltä tulee?",
+    "words": [
+     {
+      "w": "Mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "what"
+     },
+     {
+      "w": "sielt",
+      "p": "",
+      "base": "sieltä",
+      "he": "from there"
+     },
+     {
+      "w": "tulee",
+      "p": ",",
+      "base": "tulla",
+      "he": "comes"
+     },
+     {
+      "w": "mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "what"
+     },
+     {
+      "w": "sielt",
+      "p": "",
+      "base": "sieltä",
+      "he": "from there"
+     },
+     {
+      "w": "tulee",
+      "p": "?",
+      "base": "tulla",
+      "he": "comes"
+     }
+    ]
+   },
+   {
+    "start": 124.67,
+    "end": 125.17,
+    "fi": "Woohoo!",
+    "he": "Woohoo!",
+    "std": "Woohoo!",
+    "words": [
+     {
+      "w": "Woohoo",
+      "p": "!",
+      "base": "woohoo",
+      "he": "woohoo"
+     }
+    ]
+   },
+   {
+    "start": 125.17,
+    "end": 126.17,
+    "fi": "Anyone else getting hungry now?",
+    "he": "Anyone else getting hungry now?",
+    "std": "Anyone else getting hungry now?",
+    "words": [
+     {
+      "w": "Anyone",
+      "p": "",
+      "base": "Anyone",
+      "he": "Anyone"
+     },
+     {
+      "w": "else",
+      "p": "",
+      "base": "else",
+      "he": "else"
+     },
+     {
+      "w": "getting",
+      "p": "",
+      "base": "getting",
+      "he": "getting"
+     },
+     {
+      "w": "hungry",
+      "p": "",
+      "base": "hungry",
+      "he": "hungry"
+     },
+     {
+      "w": "now",
+      "p": "?",
+      "base": "now",
+      "he": "now"
+     }
+    ]
+   },
+   {
+    "start": 126.17,
+    "end": 127.67,
+    "fi": "I could eat...",
+    "he": "I could eat...",
+    "std": "I could eat...",
+    "words": [
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "could",
+      "p": "",
+      "base": "could",
+      "he": "could"
+     },
+     {
+      "w": "eat",
+      "p": "...",
+      "base": "eat",
+      "he": "eat"
+     }
+    ]
+   },
+   {
+    "start": 127.67,
+    "end": 128.17,
+    "fi": "Mä oon...",
+    "he": "I am...",
+    "std": "Minä olen...",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "oon",
+      "p": "...",
+      "base": "olla",
+      "he": "am"
+     }
+    ]
+   },
+   {
+    "start": 128.17,
+    "end": 128.77,
+    "fi": "Mitä?!",
+    "he": "What?!",
+    "std": "Mitä?!",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "?!",
+      "base": "mikä",
+      "he": "what (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 128.77,
+    "end": 130.17,
+    "fi": "Me oltiin täällä viisi minuuttii.",
+    "he": "We were here for five minutes.",
+    "std": "Me olimme täällä viisi minuuttia.",
+    "words": [
+     {
+      "w": "Me",
+      "p": "",
+      "base": "minä",
+      "he": "we (colloquial)"
+     },
+     {
+      "w": "oltiin",
+      "p": "",
+      "base": "olla",
+      "he": "were (past passive)"
+     },
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "viisi",
+      "p": "",
+      "base": "viisi",
+      "he": "five"
+     },
+     {
+      "w": "minuuttii",
+      "p": ".",
+      "base": "minuutti",
+      "he": "minutes (partitive plural, colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 130.17,
+    "end": 131.17,
+    "fi": "You guys fucking kidding me?",
+    "he": "You guys fucking kidding me?",
+    "std": "You guys fucking kidding me?",
+    "words": [
+     {
+      "w": "You",
+      "p": "",
+      "base": "You",
+      "he": "You"
+     },
+     {
+      "w": "guys",
+      "p": "",
+      "base": "guys",
+      "he": "guys"
+     },
+     {
+      "w": "fucking",
+      "p": "",
+      "base": "fucking",
+      "he": "fucking"
+     },
+     {
+      "w": "kidding",
+      "p": "",
+      "base": "kidding",
+      "he": "kidding"
+     },
+     {
+      "w": "me",
+      "p": "?",
+      "base": "me",
+      "he": "me"
+     }
+    ]
+   },
+   {
+    "start": 131.17,
+    "end": 133.17,
+    "fi": "Mä en ottanu edes ekaa olutta vielä!",
+    "he": "I haven't even taken the first beer yet!",
+    "std": "Minä en ole ottanut edes ekaa olutta vielä!",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "not (1st pers. sg.)"
+     },
+     {
+      "w": "ottanu",
+      "p": "",
+      "base": "ottaa",
+      "he": "taken (past participle, colloquial)"
+     },
+     {
+      "w": "edes",
+      "p": "",
+      "base": "edes",
+      "he": "even"
+     },
+     {
+      "w": "ekaa",
+      "p": "",
+      "base": "eka",
+      "he": "first (partitive, colloquial)"
+     },
+     {
+      "w": "olutta",
+      "p": "",
+      "base": "olut",
+      "he": "beer (partitive)"
+     },
+     {
+      "w": "vielä",
+      "p": "!",
+      "base": "vielä",
+      "he": "yet"
+     }
+    ]
+   },
+   {
+    "start": 133.17,
+    "end": 134.67,
+    "fi": "Olutta tänne!",
+    "he": "Beer here!",
+    "std": "Olutta tänne!",
+    "words": [
+     {
+      "w": "Olutta",
+      "p": "",
+      "base": "olut",
+      "he": "beer (partitive)"
+     },
+     {
+      "w": "tänne",
+      "p": "!",
+      "base": "tänne",
+      "he": "here"
+     }
+    ]
+   },
+   {
+    "start": 134.67,
+    "end": 136.67,
+    "fi": "Vittu tää on ihme peli tää GTA.",
+    "he": "Damn, this is a weird game, this GTA.",
+    "std": "Vittu tämä on ihme peli tämä GTA.",
+    "words": [
+     {
+      "w": "Vittu",
+      "p": "",
+      "base": "vittu",
+      "he": "damn (lit. cunt)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "ihme",
+      "p": "",
+      "base": "ihme",
+      "he": "weird"
+     },
+     {
+      "w": "peli",
+      "p": "",
+      "base": "peli",
+      "he": "game"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "GTA",
+      "p": ".",
+      "base": "GTA",
+      "he": "GTA"
+     }
+    ]
+   },
+   {
+    "start": 136.67,
+    "end": 139.17,
+    "fi": "Ensin mä aattelin et tähän vois niinku omistautu oikeen kunnolla.",
+    "he": "First I thought that I could like dedicate myself to this properly.",
+    "std": "Ensin minä ajattelin, että tähän voisi niinkuin omistautua oikein kunnolla.",
+    "words": [
+     {
+      "w": "Ensin",
+      "p": "",
+      "base": "ensin",
+      "he": "first"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "aattelin",
+      "p": "",
+      "base": "ajatella",
+      "he": "thought (past)"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "että",
+      "he": "that (colloquial)"
+     },
+     {
+      "w": "tähän",
+      "p": "",
+      "base": "tämä",
+      "he": "to this (illative)"
+     },
+     {
+      "w": "vois",
+      "p": "",
+      "base": "voida",
+      "he": "could (conditional)"
+     },
+     {
+      "w": "niinku",
+      "p": "",
+      "base": "niinkuin",
+      "he": "like"
+     },
+     {
+      "w": "omistautu",
+      "p": "",
+      "base": "omistautua",
+      "he": "dedicate oneself"
+     },
+     {
+      "w": "oikeen",
+      "p": "",
+      "base": "oikein",
+      "he": "properly"
+     },
+     {
+      "w": "kunnolla",
+      "p": ".",
+      "base": "kunnolla",
+      "he": "properly"
+     }
+    ]
+   },
+   {
+    "start": 139.17,
+    "end": 140.17,
+    "fi": "Hah.",
+    "he": "Ha.",
+    "std": "Hah.",
+    "words": [
+     {
+      "w": "Hah",
+      "p": ".",
+      "base": "hah",
+      "he": "ha"
+     }
+    ]
+   },
+   {
+    "start": 140.17,
+    "end": 141.17,
+    "fi": "Nyt...",
+    "he": "Now...",
+    "std": "Nyt...",
+    "words": [
+     {
+      "w": "Nyt",
+      "p": "...",
+      "base": "nyt",
+      "he": "now"
+     }
+    ]
+   },
+   {
+    "start": 141.17,
+    "end": 142.17,
+    "fi": "Jos te ette anna mun rauhassa kalastaa.",
+    "he": "If you don't let me fish in peace.",
+    "std": "Jos te ette anna minun rauhassa kalastaa.",
+    "words": [
+     {
+      "w": "Jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "te",
+      "p": "",
+      "base": "te",
+      "he": "you"
+     },
+     {
+      "w": "ette",
+      "p": "",
+      "base": "ei",
+      "he": "don't (2nd pl.)"
+     },
+     {
+      "w": "anna",
+      "p": "",
+      "base": "antaa",
+      "he": "let"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (genitive + possessive suffix, colloquial)"
+     },
+     {
+      "w": "rauhassa",
+      "p": "",
+      "base": "rauha",
+      "he": "in peace (inessive)"
+     },
+     {
+      "w": "kalastaa",
+      "p": ".",
+      "base": "kalastaa",
+      "he": "fish"
+     }
+    ]
+   },
+   {
+    "start": 142.17,
+    "end": 143.67,
+    "fi": "Nää ystävyyssuhteet on done.",
+    "he": "These friendships are done.",
+    "std": "Nämä ystävyyssuhteet ovat done.",
+    "words": [
+     {
+      "w": "Nää",
+      "p": "",
+      "base": "tämä",
+      "he": "these (colloquial)"
+     },
+     {
+      "w": "ystävyyssuhteet",
+      "p": "",
+      "base": "ystävyyssuhde",
+      "he": "friendships"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "are"
+     },
+     {
+      "w": "done",
+      "p": ".",
+      "base": "done",
+      "he": "done"
+     }
+    ]
+   },
+   {
+    "start": 144.17,
+    "end": 145.67,
+    "fi": "Come on, leave some for everyone else.",
+    "he": "Come on, leave some for everyone else.",
+    "std": "Come on, leave some for everyone else.",
+    "words": [
+     {
+      "w": "Come",
+      "p": "",
+      "base": "Come",
+      "he": "Come"
+     },
+     {
+      "w": "on",
+      "p": ",",
+      "base": "on",
+      "he": "on"
+     },
+     {
+      "w": "leave",
+      "p": "",
+      "base": "leave",
+      "he": "leave"
+     },
+     {
+      "w": "some",
+      "p": "",
+      "base": "some",
+      "he": "some"
+     },
+     {
+      "w": "for",
+      "p": "",
+      "base": "for",
+      "he": "for"
+     },
+     {
+      "w": "everyone",
+      "p": "",
+      "base": "everyone",
+      "he": "everyone"
+     },
+     {
+      "w": "else",
+      "p": ".",
+      "base": "else",
+      "he": "else"
+     }
+    ]
+   },
+   {
+    "start": 145.67,
+    "end": 149.67,
+    "fi": "Hiljaa! Me tultiin tänne! Me käytetään päivä täällä!",
+    "he": "Quiet! We came here! We're spending the day here!",
+    "std": "Hiljaa! Me tulimme tänne! Me käytämme päivän täällä!",
+    "words": [
+     {
+      "w": "Hiljaa",
+      "p": "!",
+      "base": "hiljaa",
+      "he": "quiet"
+     },
+     {
+      "w": "Me",
+      "p": "",
+      "base": "minä",
+      "he": "we (colloquial)"
+     },
+     {
+      "w": "tultiin",
+      "p": "",
+      "base": "tulla",
+      "he": "came (past passive)"
+     },
+     {
+      "w": "tänne",
+      "p": "!",
+      "base": "tänne",
+      "he": "here"
+     },
+     {
+      "w": "Me",
+      "p": "",
+      "base": "minä",
+      "he": "we (colloquial)"
+     },
+     {
+      "w": "käytetään",
+      "p": "",
+      "base": "käyttää",
+      "he": "spend / use (present)"
+     },
+     {
+      "w": "päivä",
+      "p": "",
+      "base": "päivä",
+      "he": "day (accusative)"
+     },
+     {
+      "w": "täällä",
+      "p": "!",
+      "base": "täällä",
+      "he": "here"
+     }
+    ]
+   },
+   {
+    "start": 149.67,
+    "end": 151.67,
+    "fi": "You're addicted to fishing, aren't you?",
+    "he": "You're addicted to fishing, aren't you?",
+    "std": "You're addicted to fishing, aren't you?",
+    "words": [
+     {
+      "w": "You're",
+      "p": "",
+      "base": "You're",
+      "he": "You're"
+     },
+     {
+      "w": "addicted",
+      "p": "",
+      "base": "addicted",
+      "he": "addicted"
+     },
+     {
+      "w": "to",
+      "p": "",
+      "base": "to",
+      "he": "to"
+     },
+     {
+      "w": "fishing",
+      "p": ",",
+      "base": "fishing",
+      "he": "fishing"
+     },
+     {
+      "w": "aren't",
+      "p": "",
+      "base": "aren't",
+      "he": "aren't"
+     },
+     {
+      "w": "you",
+      "p": "?",
+      "base": "you",
+      "he": "you"
+     }
+    ]
+   },
+   {
+    "start": 151.67,
+    "end": 153.67,
+    "fi": "Turpa kiinni, saatana!",
+    "he": "Shut the fuck up, damn it!",
+    "std": "Turpa kiinni, saatana!",
+    "words": [
+     {
+      "w": "Turpa",
+      "p": "",
+      "base": "turpa",
+      "he": "jaw / trap"
+     },
+     {
+      "w": "kiinni",
+      "p": ",",
+      "base": "kiinni",
+      "he": "shut"
+     },
+     {
+      "w": "saatana",
+      "p": "!",
+      "base": "saatana",
+      "he": "damn it (lit. Satan)"
+     }
+    ]
+   },
+   {
+    "start": 153.67,
+    "end": 157.67,
+    "fi": "When you go to relieve stress, what stress comes to relieve stress with you?",
+    "he": "When you go to relieve stress, what stress comes to relieve stress with you?",
+    "std": "When you go to relieve stress, what stress comes to relieve stress with you?",
+    "words": [
+     {
+      "w": "When",
+      "p": "",
+      "base": "When",
+      "he": "When"
+     },
+     {
+      "w": "you",
+      "p": "",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "go",
+      "p": "",
+      "base": "go",
+      "he": "go"
+     },
+     {
+      "w": "to",
+      "p": "",
+      "base": "to",
+      "he": "to"
+     },
+     {
+      "w": "relieve",
+      "p": "",
+      "base": "relieve",
+      "he": "relieve"
+     },
+     {
+      "w": "stress",
+      "p": ",",
+      "base": "stress",
+      "he": "stress"
+     },
+     {
+      "w": "what",
+      "p": "",
+      "base": "what",
+      "he": "what"
+     },
+     {
+      "w": "stress",
+      "p": "",
+      "base": "stress",
+      "he": "stress"
+     },
+     {
+      "w": "comes",
+      "p": "",
+      "base": "comes",
+      "he": "comes"
+     },
+     {
+      "w": "to",
+      "p": "",
+      "base": "to",
+      "he": "to"
+     },
+     {
+      "w": "relieve",
+      "p": "",
+      "base": "relieve",
+      "he": "relieve"
+     },
+     {
+      "w": "stress",
+      "p": "",
+      "base": "stress",
+      "he": "stress"
+     },
+     {
+      "w": "with",
+      "p": "",
+      "base": "with",
+      "he": "with"
+     },
+     {
+      "w": "you",
+      "p": "?",
+      "base": "you",
+      "he": "you"
+     }
+    ]
+   },
+   {
+    "start": 160.67,
+    "end": 162.67,
+    "fi": "Okei! Mä en oo korjannu noit skenei!",
+    "he": "Okay! I haven't fixed those scenes!",
+    "std": "Okei! Minä en ole korjannut niitä skenejä!",
+    "words": [
+     {
+      "w": "Okei",
+      "p": "!",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "not (1st pers. sg.)"
+     },
+     {
+      "w": "oo",
+      "p": "",
+      "base": "olla",
+      "he": "have (auxiliary)"
+     },
+     {
+      "w": "korjannu",
+      "p": "",
+      "base": "korjata",
+      "he": "fixed (past participle, colloquial)"
+     },
+     {
+      "w": "noit",
+      "p": "",
+      "base": "tuo",
+      "he": "those (partitive plural, colloquial)"
+     },
+     {
+      "w": "skenei",
+      "p": "!",
+      "base": "skene",
+      "he": "scenes (partitive plural, colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 162.67,
+    "end": 165.67,
+    "fi": "Yeah! Yeah!",
+    "he": "Yeah! Yeah!",
+    "std": "Yeah! Yeah!",
+    "words": [
+     {
+      "w": "Yeah",
+      "p": "!",
+      "base": "Yeah",
+      "he": "Yeah"
+     },
+     {
+      "w": "Yeah",
+      "p": "!",
+      "base": "Yeah",
+      "he": "Yeah"
+     }
+    ]
+   },
+   {
+    "start": 167.67,
+    "end": 172.67,
+    "fi": "Ai mä en saa kalastaa enää! Mä en saa kalastaa enää!",
+    "he": "Oh, I'm not allowed to fish anymore! I'm not allowed to fish anymore!",
+    "std": "Ai minä en saa kalastaa enää! Minä en saa kalastaa enää!",
+    "words": [
+     {
+      "w": "Ai",
+      "p": "",
+      "base": "ai",
+      "he": "oh"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "saa",
+      "p": "",
+      "base": "saada",
+      "he": "be allowed to"
+     },
+     {
+      "w": "kalastaa",
+      "p": "",
+      "base": "kalastaa",
+      "he": "fish"
+     },
+     {
+      "w": "enää",
+      "p": "!",
+      "base": "enää",
+      "he": "anymore"
+     },
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "saa",
+      "p": "",
+      "base": "saada",
+      "he": "be allowed to"
+     },
+     {
+      "w": "kalastaa",
+      "p": "",
+      "base": "kalastaa",
+      "he": "fish"
+     },
+     {
+      "w": "enää",
+      "p": "!",
+      "base": "enää",
+      "he": "anymore"
+     }
+    ]
+   },
+   {
+    "start": 172.67,
+    "end": 176.67,
+    "fi": "Vähän mua kalastaa täst! Vähän mua täs laiturilta heittelee pariin!",
+    "he": "[unclear transcription] A bit of fishing from here! A bit of casting from this pier!",
+    "std": "Vähän mua kalastaa tästä! Vähän mua tästä laiturilta heittelee pariin!",
+    "words": [
+     {
+      "w": "Vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a bit"
+     },
+     {
+      "w": "mua",
+      "p": "",
+      "base": "minä",
+      "he": "me (partitive, colloquial)"
+     },
+     {
+      "w": "kalastaa",
+      "p": "",
+      "base": "kalastaa",
+      "he": "fish"
+     },
+     {
+      "w": "täst",
+      "p": "!",
+      "base": "tämä",
+      "he": "from this (elative, colloquial)"
+     },
+     {
+      "w": "Vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a bit"
+     },
+     {
+      "w": "mua",
+      "p": "",
+      "base": "minä",
+      "he": "me (partitive, colloquial)"
+     },
+     {
+      "w": "täs",
+      "p": "",
+      "base": "tämä",
+      "he": "here (inessive, colloquial)"
+     },
+     {
+      "w": "laiturilta",
+      "p": "",
+      "base": "laituri",
+      "he": "from the pier (ablative)"
+     },
+     {
+      "w": "heittelee",
+      "p": "",
+      "base": "heitellä",
+      "he": "casts / throws"
+     },
+     {
+      "w": "pariin",
+      "p": "!",
+      "base": "pariin",
+      "he": "[unclear] (illative)"
+     }
+    ]
+   },
+   {
+    "start": 176.67,
+    "end": 180.67,
+    "fi": "Voi vittu mikä tehtävä! Vittu en tekee mieli bruskii kyl kun kattoo tota menikin!",
+    "he": "What a damn mission! Damn, I don't feel like eating a burger at all when looking at that gameplay!",
+    "std": "Voi vittu mikä tehtävä! Vittu ei tee mieli bruskii kyllä kun kattoo tota menoa!",
+    "words": [
+     {
+      "w": "Voi",
+      "p": "",
+      "base": "voi",
+      "he": "oh"
+     },
+     {
+      "w": "vittu",
+      "p": "",
+      "base": "vittu",
+      "he": "damn"
+     },
+     {
+      "w": "mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "what a"
+     },
+     {
+      "w": "tehtävä",
+      "p": "!",
+      "base": "tehtävä",
+      "he": "mission"
+     },
+     {
+      "w": "Vittu",
+      "p": "",
+      "base": "vittu",
+      "he": "damn"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "tekee",
+      "p": "",
+      "base": "tehdä",
+      "he": "makes (3rd pers. sg.)"
+     },
+     {
+      "w": "mieli",
+      "p": "",
+      "base": "mieli",
+      "he": "mind / desire"
+     },
+     {
+      "w": "bruskii",
+      "p": "",
+      "base": "bruski",
+      "he": "burger (slang, partitive)"
+     },
+     {
+      "w": "kyl",
+      "p": "",
+      "base": "kyllä",
+      "he": "indeed (colloquial kyl)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "kattoo",
+      "p": "",
+      "base": "katsoa",
+      "he": "looks at (colloquial)"
+     },
+     {
+      "w": "tota",
+      "p": "",
+      "base": "tuo",
+      "he": "that (partitive, colloquial)"
+     },
+     {
+      "w": "menikin",
+      "p": "!",
+      "base": "meno",
+      "he": "action / gameplay (illative, colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 183.67,
+    "end": 185.67,
+    "fi": "Mä juon kaljaa, vedä sä käteen!",
+    "he": "I'm drinking beer, go jerk off!",
+    "std": "Minä juon kaljaa, vedä sinä käteen!",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "juon",
+      "p": "",
+      "base": "juoda",
+      "he": "drink"
+     },
+     {
+      "w": "kaljaa",
+      "p": ",",
+      "base": "kala",
+      "he": "beer (partitive)"
+     },
+     {
+      "w": "vedä",
+      "p": "",
+      "base": "vetää",
+      "he": "pull / jerk"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial sä)"
+     },
+     {
+      "w": "käteen",
+      "p": "!",
+      "base": "käsi",
+      "he": "to hand (illative)"
+     }
+    ]
+   },
+   {
+    "start": 185.67,
+    "end": 188.67,
+    "fi": "Ai mä en saa juoda kaljaa enää! Vittu tää on paska tehtävä! Kaikkii kielletään!",
+    "he": "Oh, I'm not allowed to drink beer anymore! Damn, this is a crap mission! Everybody's being forbidden!",
+    "std": "Ai minä en saa juoda kaljaa enää! Vittu tämä on paska tehtävä! Kaikkia kielletään!",
+    "words": [
+     {
+      "w": "Ai",
+      "p": "",
+      "base": "ai",
+      "he": "oh"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "saa",
+      "p": "",
+      "base": "saada",
+      "he": "be allowed to"
+     },
+     {
+      "w": "juoda",
+      "p": "",
+      "base": "juoda",
+      "he": "drink"
+     },
+     {
+      "w": "kaljaa",
+      "p": "",
+      "base": "kala",
+      "he": "beer (partitive)"
+     },
+     {
+      "w": "enää",
+      "p": "!",
+      "base": "enää",
+      "he": "anymore"
+     },
+     {
+      "w": "Vittu",
+      "p": "",
+      "base": "vittu",
+      "he": "damn"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "paska",
+      "p": "",
+      "base": "paska",
+      "he": "crappy"
+     },
+     {
+      "w": "tehtävä",
+      "p": "!",
+      "base": "tehtävä",
+      "he": "mission"
+     },
+     {
+      "w": "Kaikkii",
+      "p": "",
+      "base": "kaikki",
+      "he": "everyone (partitive plural, colloquial)"
+     },
+     {
+      "w": "kielletään",
+      "p": "!",
+      "base": "kieltää",
+      "he": "is forbidden (passive present)"
+     }
+    ]
+   },
+   {
+    "start": 188.67,
+    "end": 192.67,
+    "fi": "Let him cook! Kalaburgeri kuulostaa kyl tosi pahalta.",
+    "he": "Let him cook! A fish burger actually sounds really gross.",
+    "std": "Let him cook! Kalaburgeri kuulostaa kyllä tosi pahalta.",
+    "words": [
+     {
+      "w": "Let",
+      "p": "",
+      "base": "Let",
+      "he": "Let"
+     },
+     {
+      "w": "him",
+      "p": "",
+      "base": "him",
+      "he": "him"
+     },
+     {
+      "w": "cook",
+      "p": "!",
+      "base": "cook",
+      "he": "cook"
+     },
+     {
+      "w": "Kalaburgeri",
+      "p": "",
+      "base": "kalaburgeri",
+      "he": "fish burger"
+     },
+     {
+      "w": "kuulostaa",
+      "p": "",
+      "base": "kuulostaa",
+      "he": "sounds"
+     },
+     {
+      "w": "kyl",
+      "p": "",
+      "base": "kyllä",
+      "he": "indeed (colloquial kyl)"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "pahalta",
+      "p": ".",
+      "base": "paha",
+      "he": "bad (ablative)"
+     }
+    ]
+   },
+   {
+    "start": 192.67,
+    "end": 195.67,
+    "fi": "Kuiva kalafile kahden säppylän väliin!",
+    "he": "Dry fish fillet between two buns!",
+    "std": "Kuiva kalafilee kahden sämpylän väliin!",
+    "words": [
+     {
+      "w": "Kuiva",
+      "p": "",
+      "base": "kuiva",
+      "he": "dry"
+     },
+     {
+      "w": "kalafile",
+      "p": "",
+      "base": "kalafilee",
+      "he": "fish fillet"
+     },
+     {
+      "w": "kahden",
+      "p": "",
+      "base": "kaksi",
+      "he": "two (genitive)"
+     },
+     {
+      "w": "säppylän",
+      "p": "",
+      "base": "sämpylä",
+      "he": "bun (genitive, colloquial säppylän)"
+     },
+     {
+      "w": "väliin",
+      "p": "!",
+      "base": "väliin",
+      "he": "between"
+     }
+    ]
+   },
+   {
+    "start": 195.67,
+    "end": 201.67,
+    "fi": "Ei juustoo, ei ketsuppii, ei mitää. Mites mä droppaan nä?",
+    "he": "No cheese, no ketchup, nothing. How do I drop these?",
+    "std": "Ei juustoa, ei ketsuppia, ei mitään. Miten minä droppaan nämä?",
+    "words": [
+     {
+      "w": "Ei",
+      "p": "",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "juustoo",
+      "p": ",",
+      "base": "juusto",
+      "he": "cheese (partitive, colloquial)"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "ketsuppii",
+      "p": ",",
+      "base": "ketsuppi",
+      "he": "ketchup (partitive, colloquial)"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "mitää",
+      "p": ".",
+      "base": "mikään",
+      "he": "anything (partitive, colloquial)"
+     },
+     {
+      "w": "Mites",
+      "p": "",
+      "base": "miten",
+      "he": "how (colloquial mites)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "droppaan",
+      "p": "",
+      "base": "droppaa",
+      "he": "drop"
+     },
+     {
+      "w": "nä",
+      "p": "?",
+      "base": "tämä",
+      "he": "these (colloquial nä)"
+     }
+    ]
+   },
+   {
+    "start": 202.67,
+    "end": 205.67,
+    "fi": "Eihän tää iguana tule ja se syötöburgeri...",
+    "he": "What if this iguana comes and that bait burger...",
+    "std": "Eihän tämä iguana tule ja se syöttöburgeri...",
+    "words": [
+     {
+      "w": "Eihän",
+      "p": "",
+      "base": "ei",
+      "he": "not (interrogative)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "iguana",
+      "p": "",
+      "base": "iguana",
+      "he": "iguana"
+     },
+     {
+      "w": "tule",
+      "p": "",
+      "base": "tulla",
+      "he": "comes"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "that"
+     },
+     {
+      "w": "syötöburgeri",
+      "p": "...",
+      "base": "syöttöburgeri",
+      "he": "bait burger"
+     }
+    ]
+   },
+   {
+    "start": 205.67,
+    "end": 211.67,
+    "fi": "Tässä nyt kävi sillä tavalla, ystäväiseni, että mielestäni se olut, minkä mun hahmo laitto tohon oikeelle...",
+    "he": "It happened in such a way, my friend, that in my opinion, that beer which my character put over there on the right...",
+    "std": "Tässä nyt kävi sillä tavalla, ystäväiseni, että mielestäni se olut, minkä minun hahmo laittoi tuohon oikealle...",
+    "words": [
+     {
+      "w": "Tässä",
+      "p": "",
+      "base": "tämä",
+      "he": "here (inessive)"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "kävi",
+      "p": "",
+      "base": "käydä",
+      "he": "happened (past)"
+     },
+     {
+      "w": "sillä",
+      "p": "",
+      "base": "se",
+      "he": "that (adessive)"
+     },
+     {
+      "w": "tavalla",
+      "p": ",",
+      "base": "tapa",
+      "he": "way (adessive)"
+     },
+     {
+      "w": "ystäväiseni",
+      "p": ",",
+      "base": "ystäväinen",
+      "he": "my friend (diminutive + possessive)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mielestäni",
+      "p": "",
+      "base": "mieli",
+      "he": "in my opinion (elative + possessive)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "that"
+     },
+     {
+      "w": "olut",
+      "p": ",",
+      "base": "olut",
+      "he": "beer"
+     },
+     {
+      "w": "minkä",
+      "p": "",
+      "base": "mikä",
+      "he": "which (accusative)"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (genitive, colloquial)"
+     },
+     {
+      "w": "hahmo",
+      "p": "",
+      "base": "hahmo",
+      "he": "character"
+     },
+     {
+      "w": "laitto",
+      "p": "",
+      "base": "laittaa",
+      "he": "put (past, colloquial)"
+     },
+     {
+      "w": "tohon",
+      "p": "",
+      "base": "tuohon",
+      "he": "there (illative)"
+     },
+     {
+      "w": "oikeelle",
+      "p": "...",
+      "base": "oikea",
+      "he": "on the right (allative, colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 211.67,
+    "end": 213.67,
+    "fi": "Shut the fuck up, gal!",
+    "he": "Shut the fuck up, gal!",
+    "std": "Shut the fuck up, gal!",
+    "words": [
+     {
+      "w": "Shut",
+      "p": "",
+      "base": "Shut",
+      "he": "Shut"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "fuck",
+      "p": "",
+      "base": "fuck",
+      "he": "fuck"
+     },
+     {
+      "w": "up",
+      "p": ",",
+      "base": "up",
+      "he": "up"
+     },
+     {
+      "w": "gal",
+      "p": "!",
+      "base": "gal",
+      "he": "gal"
+     }
+    ]
+   },
+   {
+    "start": 213.67,
+    "end": 219.67,
+    "fi": "Se olut, minkä mun hahmo asetti tuohon noin, ei enää ole siinä niin, mihin se tuohon noin laitettiin, saatana!",
+    "he": "That beer that my character placed right there is no longer in the spot where it was put right there, damn it!",
+    "std": "Se olut, minkä minun hahmo asetti tuohon noin, ei enää ole siinä niin, mihin se tuohon noin laitettiin, saatana!",
+    "words": [
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "that"
+     },
+     {
+      "w": "olut",
+      "p": ",",
+      "base": "olut",
+      "he": "beer"
+     },
+     {
+      "w": "minkä",
+      "p": "",
+      "base": "mikä",
+      "he": "which (accusative)"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (genitive, colloquial)"
+     },
+     {
+      "w": "hahmo",
+      "p": "",
+      "base": "hahmo",
+      "he": "character"
+     },
+     {
+      "w": "asetti",
+      "p": "",
+      "base": "asettaa",
+      "he": "placed (past)"
+     },
+     {
+      "w": "tuohon",
+      "p": "",
+      "base": "tuohon",
+      "he": "there (illative)"
+     },
+     {
+      "w": "noin",
+      "p": ",",
+      "base": "noin",
+      "he": "like that"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "enää",
+      "p": "",
+      "base": "enää",
+      "he": "anymore"
+     },
+     {
+      "w": "ole",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "siinä",
+      "p": "",
+      "base": "se",
+      "he": "there (inessive)"
+     },
+     {
+      "w": "niin",
+      "p": ",",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "mihin",
+      "p": "",
+      "base": "mikä",
+      "he": "where (illative)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "tuohon",
+      "p": "",
+      "base": "tuohon",
+      "he": "there (illative)"
+     },
+     {
+      "w": "noin",
+      "p": "",
+      "base": "noin",
+      "he": "like that"
+     },
+     {
+      "w": "laitettiin",
+      "p": ",",
+      "base": "laittaa",
+      "he": "was put (past passive)"
+     },
+     {
+      "w": "saatana",
+      "p": "!",
+      "base": "saatana",
+      "he": "damn it"
+     }
+    ]
+   },
+   {
+    "start": 219.67,
+    "end": 223.67,
+    "fi": "Shut the fuck up! Shut the fuck up! Shut up!",
+    "he": "Shut the fuck up! Shut the fuck up! Shut up!",
+    "std": "Shut the fuck up! Shut the fuck up! Shut up!",
+    "words": [
+     {
+      "w": "Shut",
+      "p": "",
+      "base": "Shut",
+      "he": "Shut"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "fuck",
+      "p": "",
+      "base": "fuck",
+      "he": "fuck"
+     },
+     {
+      "w": "up",
+      "p": "!",
+      "base": "up",
+      "he": "up"
+     },
+     {
+      "w": "Shut",
+      "p": "",
+      "base": "Shut",
+      "he": "Shut"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "fuck",
+      "p": "",
+      "base": "fuck",
+      "he": "fuck"
+     },
+     {
+      "w": "up",
+      "p": "!",
+      "base": "up",
+      "he": "up"
+     },
+     {
+      "w": "Shut",
+      "p": "",
+      "base": "Shut",
+      "he": "Shut"
+     },
+     {
+      "w": "up",
+      "p": "!",
+      "base": "up",
+      "he": "up"
+     }
+    ]
+   },
+   {
+    "start": 223.67,
+    "end": 224.67,
+    "fi": "Sinne hävis.",
+    "he": "There it vanished.",
+    "std": "Sinne hävisi.",
+    "words": [
+     {
+      "w": "Sinne",
+      "p": "",
+      "base": "sinne",
+      "he": "there"
+     },
+     {
+      "w": "hävis",
+      "p": ".",
+      "base": "hävitä",
+      "he": "vanished (past tense)"
+     }
+    ]
+   },
+   {
+    "start": 224.67,
+    "end": 233.83,
+    "fi": "Nyt me varastetaan skoattereita joillekin ikäihmisille. Ikäihmisiltä.",
+    "he": "Now we are stealing scooters for some elderly people. From elderly people.",
+    "std": "Nyt me varastetaan skoattereita joillekin ikäihmisille. Ikäihmisiltä.",
+    "words": [
+     {
+      "w": "Nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "me",
+      "p": "",
+      "base": "me",
+      "he": "we"
+     },
+     {
+      "w": "varastetaan",
+      "p": "",
+      "base": "varastaa",
+      "he": "are stealing (passive colloquial)"
+     },
+     {
+      "w": "skoattereita",
+      "p": "",
+      "base": "skoatteri",
+      "he": "scooters (partitive plural)"
+     },
+     {
+      "w": "joillekin",
+      "p": "",
+      "base": "jokin",
+      "he": "some (allative plural)"
+     },
+     {
+      "w": "ikäihmisille",
+      "p": ".",
+      "base": "ikäihminen",
+      "he": "elderly people (allative plural)"
+     },
+     {
+      "w": "Ikäihmisiltä",
+      "p": ".",
+      "base": "ikäihminen",
+      "he": "from elderly people (ablative plural)"
+     }
+    ]
+   },
+   {
+    "start": 233.83,
+    "end": 235.83,
+    "fi": "Vauhtia, vauhtia! Koipia toisen eteen!",
+    "he": "Speed, speed! Legs one in front of the other!",
+    "std": "Vauhtia, vauhtia! Koipia toisen eteen!",
+    "words": [
+     {
+      "w": "Vauhtia",
+      "p": ",",
+      "base": "vauhti",
+      "he": "speed (partitive)"
+     },
+     {
+      "w": "vauhtia",
+      "p": "!",
+      "base": "vauhti",
+      "he": "speed (partitive)"
+     },
+     {
+      "w": "Koipia",
+      "p": "",
+      "base": "koipi",
+      "he": "legs (partitive plural)"
+     },
+     {
+      "w": "toisen",
+      "p": "",
+      "base": "toinen",
+      "he": "other's (genitive)"
+     },
+     {
+      "w": "eteen",
+      "p": "!",
+      "base": "eteen",
+      "he": "in front of"
+     }
+    ]
+   },
+   {
+    "start": 235.83,
+    "end": 238.83,
+    "fi": "Hyvää kardioo sieltä!",
+    "he": "Good cardio there!",
+    "std": "Hyvää kardioa sieltä!",
+    "words": [
+     {
+      "w": "Hyvää",
+      "p": "",
+      "base": "hyvä",
+      "he": "good (partitive)"
+     },
+     {
+      "w": "kardioo",
+      "p": "",
+      "base": "kardio",
+      "he": "cardio (colloquial partitive)"
+     },
+     {
+      "w": "sieltä",
+      "p": "!",
+      "base": "sieltä",
+      "he": "from there"
+     }
+    ]
+   },
+   {
+    "start": 246.83,
+    "end": 248.83,
+    "fi": "Sehän sätkii ku ragamuffin!",
+    "he": "He's twitching like a ragamuffin!",
+    "std": "Sehän sätkii kuin ragamuffin!",
+    "words": [
+     {
+      "w": "Sehän",
+      "p": "",
+      "base": "se",
+      "he": "he/it (with emphatic -hän)"
+     },
+     {
+      "w": "sätkii",
+      "p": "",
+      "base": "sätkiä",
+      "he": "twitches"
+     },
+     {
+      "w": "ku",
+      "p": "",
+      "base": "kuin",
+      "he": "like (colloquial ku)"
+     },
+     {
+      "w": "ragamuffin",
+      "p": "!",
+      "base": "ragamuffin",
+      "he": "ragamuffin"
+     }
+    ]
+   },
+   {
+    "start": 248.83,
+    "end": 249.83,
+    "fi": "Ragamuffin!",
+    "he": "Ragamuffin!",
+    "std": "Ragamuffin!",
+    "words": [
+     {
+      "w": "Ragamuffin",
+      "p": "!",
+      "base": "ragamuffin",
+      "he": "ragamuffin"
+     }
+    ]
+   },
+   {
+    "start": 249.83,
+    "end": 251.83,
+    "fi": "Niin, semmos jo.",
+    "he": "Yeah, something like that already.",
+    "std": "Niin, semmoista jo.",
+    "words": [
+     {
+      "w": "Niin",
+      "p": ",",
+      "base": "niin",
+      "he": "yeah"
+     },
+     {
+      "w": "semmos",
+      "p": "",
+      "base": "semmoinen",
+      "he": "like that (colloquial semmos)"
+     },
+     {
+      "w": "jo",
+      "p": ".",
+      "base": "jo",
+      "he": "already"
+     }
+    ]
+   },
+   {
+    "start": 258.83,
+    "end": 260.83,
+    "fi": "Nyt jäi skootterii jummiin, voitko auttaa?",
+    "he": "Now the scooter got stuck, can you help?",
+    "std": "Nyt jäi skootteri jumiin, voitko auttaa?",
+    "words": [
+     {
+      "w": "Nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "jäi",
+      "p": "",
+      "base": "jäädä",
+      "he": "got (past tense)"
+     },
+     {
+      "w": "skootterii",
+      "p": "",
+      "base": "skootteri",
+      "he": "scooter (colloquial partitive)"
+     },
+     {
+      "w": "jummiin",
+      "p": ",",
+      "base": "jumiin",
+      "he": "stuck (illative)"
+     },
+     {
+      "w": "voitko",
+      "p": "",
+      "base": "voida",
+      "he": "can you (with -ko question suffix)"
+     },
+     {
+      "w": "auttaa",
+      "p": "?",
+      "base": "auttaa",
+      "he": "help"
+     }
+    ]
+   },
+   {
+    "start": 260.83,
+    "end": 264.83,
+    "fi": "Oh man, se iguanamuija on hävinny. Se oli mun lemppari oikeesti, siitä tuli hyvä, et mä...",
+    "he": "Oh man, that iguana chick is gone. She was my favorite really, she became good, so I...",
+    "std": "Oh man, se iguanamuija on hävinnyt. Se oli mun lemppari oikeesti, siitä tuli hyvä, että mä...",
+    "words": [
+     {
+      "w": "Oh",
+      "p": "",
+      "base": "Oh",
+      "he": "Oh"
+     },
+     {
+      "w": "man",
+      "p": ",",
+      "base": "man",
+      "he": "man"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "that"
+     },
+     {
+      "w": "iguanamuija",
+      "p": "",
+      "base": "iguanamuija",
+      "he": "iguana chick"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "hävinny",
+      "p": ".",
+      "base": "hävitä",
+      "he": "disappeared (past participle)"
+     },
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "she"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial mun)"
+     },
+     {
+      "w": "lemppari",
+      "p": "",
+      "base": "lemppari",
+      "he": "favorite"
+     },
+     {
+      "w": "oikeesti",
+      "p": ",",
+      "base": "oikeesti",
+      "he": "really"
+     },
+     {
+      "w": "siitä",
+      "p": "",
+      "base": "se",
+      "he": "from her (elative)"
+     },
+     {
+      "w": "tuli",
+      "p": "",
+      "base": "tulla",
+      "he": "became (past tense)"
+     },
+     {
+      "w": "hyvä",
+      "p": ",",
+      "base": "hyvä",
+      "he": "good"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "että",
+      "he": "that (colloquial et)"
+     },
+     {
+      "w": "mä",
+      "p": "...",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     }
+    ]
+   },
+   {
+    "start": 265.83,
+    "end": 267.83,
+    "fi": "Sen nimi on Prinsess!",
+    "he": "Her name is Princess!",
+    "std": "Sen nimi on Prinsess!",
+    "words": [
+     {
+      "w": "Sen",
+      "p": "",
+      "base": "se",
+      "he": "her (genitive sen)"
+     },
+     {
+      "w": "nimi",
+      "p": "",
+      "base": "nimi",
+      "he": "name"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "Prinsess",
+      "p": "!",
+      "base": "Prinsess",
+      "he": "Prinsess"
+     }
+    ]
+   },
+   {
+    "start": 267.83,
+    "end": 268.83,
+    "fi": "Hehehehe.",
+    "he": "Hehehehe.",
+    "std": "Hehehehe.",
+    "words": [
+     {
+      "w": "Hehehehe",
+      "p": ".",
+      "base": "hehehehe",
+      "he": "hehehehe"
+     }
+    ]
+   },
+   {
+    "start": 268.83,
+    "end": 273.83,
+    "fi": "Oh yeah! Me are gonna get real sloppy!",
+    "he": "Oh yeah! We are gonna get real sloppy!",
+    "std": "Oh yeah! We are gonna get real sloppy!",
+    "words": [
+     {
+      "w": "Oh",
+      "p": "",
+      "base": "Oh",
+      "he": "Oh"
+     },
+     {
+      "w": "yeah",
+      "p": "!",
+      "base": "yeah",
+      "he": "yeah"
+     },
+     {
+      "w": "Me",
+      "p": "",
+      "base": "We",
+      "he": "We"
+     },
+     {
+      "w": "are",
+      "p": "",
+      "base": "are",
+      "he": "are"
+     },
+     {
+      "w": "gonna",
+      "p": "",
+      "base": "gonna",
+      "he": "gonna"
+     },
+     {
+      "w": "get",
+      "p": "",
+      "base": "get",
+      "he": "get"
+     },
+     {
+      "w": "real",
+      "p": "",
+      "base": "real",
+      "he": "real"
+     },
+     {
+      "w": "sloppy",
+      "p": "!",
+      "base": "sloppy",
+      "he": "sloppy"
+     }
+    ]
+   },
+   {
+    "start": 273.83,
+    "end": 275.83,
+    "fi": "Sloppy! Sloppy!",
+    "he": "Sloppy! Sloppy!",
+    "std": "Sloppy! Sloppy!",
+    "words": [
+     {
+      "w": "Sloppy",
+      "p": "!",
+      "base": "Sloppy",
+      "he": "Sloppy"
+     },
+     {
+      "w": "Sloppy",
+      "p": "!",
+      "base": "Sloppy",
+      "he": "Sloppy"
+     }
+    ]
+   },
+   {
+    "start": 277.83,
+    "end": 282.83,
+    "fi": "Sorry, Jason, saattoi osua pikkasen jalkaan ton kanssa. Tää oli huono idea, Jason!",
+    "he": "Sorry, Jason, might have hit your leg a bit with that. This was a bad idea, Jason!",
+    "std": "Sorry, Jason, saattoi osua pikkasen jalkaan ton kanssa. Tämä oli huono idea, Jason!",
+    "words": [
+     {
+      "w": "Sorry",
+      "p": ",",
+      "base": "Sorry",
+      "he": "Sorry"
+     },
+     {
+      "w": "Jason",
+      "p": ",",
+      "base": "Jason",
+      "he": "Jason"
+     },
+     {
+      "w": "saattoi",
+      "p": "",
+      "base": "saattaa",
+      "he": "might (past tense)"
+     },
+     {
+      "w": "osua",
+      "p": "",
+      "base": "osua",
+      "he": "hit"
+     },
+     {
+      "w": "pikkasen",
+      "p": "",
+      "base": "pikkasen",
+      "he": "a little bit"
+     },
+     {
+      "w": "jalkaan",
+      "p": "",
+      "base": "jalka",
+      "he": "leg (illative)"
+     },
+     {
+      "w": "ton",
+      "p": "",
+      "base": "tuo",
+      "he": "that with (colloquial ton kanssa)"
+     },
+     {
+      "w": "kanssa",
+      "p": ".",
+      "base": "kanssa",
+      "he": "with"
+     },
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was (past tense)"
+     },
+     {
+      "w": "huono",
+      "p": "",
+      "base": "huono",
+      "he": "bad"
+     },
+     {
+      "w": "idea",
+      "p": ",",
+      "base": "idea",
+      "he": "idea"
+     },
+     {
+      "w": "Jason",
+      "p": "!",
+      "base": "Jason",
+      "he": "Jason"
+     }
+    ]
+   },
+   {
+    "start": 285.62,
+    "end": 287.62,
+    "fi": "Mistä kaikkialta niitä nyt tulee, hei?",
+    "he": "From everywhere are they coming now, hey?",
+    "std": "Mistä kaikkialta niitä nyt tulee, hei?",
+    "words": [
+     {
+      "w": "Mistä",
+      "p": "",
+      "base": "mikä",
+      "he": "from where (elative)"
+     },
+     {
+      "w": "kaikkialta",
+      "p": "",
+      "base": "kaikkialta",
+      "he": "from everywhere"
+     },
+     {
+      "w": "niitä",
+      "p": "",
+      "base": "se",
+      "he": "them (partitive plural niitä)"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "tulee",
+      "p": ",",
+      "base": "tulla",
+      "he": "come"
+     },
+     {
+      "w": "hei",
+      "p": "?",
+      "base": "hei",
+      "he": "hey"
+     }
+    ]
+   },
+   {
+    "start": 289.62,
+    "end": 296.62,
+    "fi": "Tää koreografia täs fightis on ihan hirvittävää. Meil on selässä, edessä, sivulla, pirseessä, mikä on eri asia ku selässä, xddddd.",
+    "he": "This choreography in this fight is just terrible. We have [them] on our back, in front, on the side, on the ass, which is a different thing than on the back, xddddd.",
+    "std": "Tämä koreografia tässä fightissa on ihan hirvittävää. Meillä on selässä, edessä, sivulla, perseessä, mikä on eri asia kuin selässä, xddddd.",
+    "words": [
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "koreografia",
+      "p": "",
+      "base": "koreografia",
+      "he": "choreography"
+     },
+     {
+      "w": "täs",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial inessive täs)"
+     },
+     {
+      "w": "fightis",
+      "p": "",
+      "base": "fighti",
+      "he": "fight (inessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "just"
+     },
+     {
+      "w": "hirvittävää",
+      "p": ".",
+      "base": "hirvittävä",
+      "he": "terrible (partitive)"
+     },
+     {
+      "w": "Meil",
+      "p": "",
+      "base": "minä",
+      "he": "we have (colloquial adessive meil)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "selässä",
+      "p": ",",
+      "base": "selkä",
+      "he": "on the back (inessive)"
+     },
+     {
+      "w": "edessä",
+      "p": ",",
+      "base": "edessä",
+      "he": "in front"
+     },
+     {
+      "w": "sivulla",
+      "p": ",",
+      "base": "sivu",
+      "he": "on the side (adessive)"
+     },
+     {
+      "w": "pirseessä",
+      "p": ",",
+      "base": "perse",
+      "he": "on the ass (colloquial inessive pirseessä)"
+     },
+     {
+      "w": "mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "which"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "eri",
+      "p": "",
+      "base": "eri",
+      "he": "different"
+     },
+     {
+      "w": "asia",
+      "p": "",
+      "base": "asia",
+      "he": "thing"
+     },
+     {
+      "w": "ku",
+      "p": "",
+      "base": "kuin",
+      "he": "than (colloquial ku)"
+     },
+     {
+      "w": "selässä",
+      "p": ",",
+      "base": "selkä",
+      "he": "on the back (inessive)"
+     },
+     {
+      "w": "xddddd",
+      "p": ".",
+      "base": "xddddd",
+      "he": "xddddd"
+     }
+    ]
+   },
+   {
+    "start": 296.62,
+    "end": 298.62,
+    "fi": "Literally, mitä vittua?",
+    "he": "Literally, what the fuck?",
+    "std": "Literally, mitä vittua?",
+    "words": [
+     {
+      "w": "Literally",
+      "p": ",",
+      "base": "literally",
+      "he": "literally"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "vittua",
+      "p": "?",
+      "base": "vittu",
+      "he": "fuck (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 302.62,
+    "end": 305.62,
+    "fi": "Pussies? Kuka vittu sanoo pussies? Mitä tääl tapahtuu?",
+    "he": "Pussies? Who the fuck says pussies? What is happening here?",
+    "std": "Pussies? Kuka vittu sanoo pussies? Mitä täällä tapahtuu?",
+    "words": [
+     {
+      "w": "Pussies",
+      "p": "?",
+      "base": "pussies",
+      "he": "pussies"
+     },
+     {
+      "w": "Kuka",
+      "p": "",
+      "base": "kuka",
+      "he": "who"
+     },
+     {
+      "w": "vittu",
+      "p": "",
+      "base": "vittu",
+      "he": "fuck"
+     },
+     {
+      "w": "sanoo",
+      "p": "",
+      "base": "sanoa",
+      "he": "says"
+     },
+     {
+      "w": "pussies",
+      "p": "?",
+      "base": "pussies",
+      "he": "pussies"
+     },
+     {
+      "w": "Mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "tääl",
+      "p": "",
+      "base": "täällä",
+      "he": "here (colloquial tääl)"
+     },
+     {
+      "w": "tapahtuu",
+      "p": "?",
+      "base": "tapahtua",
+      "he": "happens"
+     }
+    ]
+   },
+   {
+    "start": 307.62,
+    "end": 310.62,
+    "fi": "Tää niinku joku kiirast tuli tää fighti tällä hetkellä. Siis...",
+    "he": "This like some purgatory came this fight right now. I mean...",
+    "std": "Tämä niin kuin joku kiirastuli tuli tämä fighti tällä hetkellä. Siis...",
+    "words": [
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "niinku",
+      "p": "",
+      "base": "niin kuin",
+      "he": "like (colloquial niinku)"
+     },
+     {
+      "w": "joku",
+      "p": "",
+      "base": "joku",
+      "he": "some"
+     },
+     {
+      "w": "kiirast",
+      "p": "",
+      "base": "kiirastuli",
+      "he": "purgatory (colloquial kiirast)"
+     },
+     {
+      "w": "tuli",
+      "p": "",
+      "base": "tulla",
+      "he": "came (past tense)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "fighti",
+      "p": "",
+      "base": "fighti",
+      "he": "fight"
+     },
+     {
+      "w": "tällä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (adessive tällä)"
+     },
+     {
+      "w": "hetkellä",
+      "p": ".",
+      "base": "hetki",
+      "he": "moment (adessive hetkellä)"
+     },
+     {
+      "w": "Siis",
+      "p": "...",
+      "base": "siis",
+      "he": "I mean"
+     }
+    ]
+   },
+   {
+    "start": 312.62,
+    "end": 313.62,
+    "fi": "There's none!",
+    "he": "There's none!",
+    "std": "There's none!",
+    "words": [
+     {
+      "w": "There's",
+      "p": "",
+      "base": "there's",
+      "he": "there's"
+     },
+     {
+      "w": "none",
+      "p": "!",
+      "base": "none",
+      "he": "none"
+     }
+    ]
+   },
+   {
+    "start": 314.62,
+    "end": 315.62,
+    "fi": "Mie älä mua ammu!",
+    "he": "Me, don't shoot me!",
+    "std": "Minä, älä mua ammu!",
+    "words": [
+     {
+      "w": "Mie",
+      "p": "",
+      "base": "minä",
+      "he": "I (dialectal mie)"
+     },
+     {
+      "w": "älä",
+      "p": "",
+      "base": "ei",
+      "he": "don't (imperative negative älä)"
+     },
+     {
+      "w": "mua",
+      "p": "",
+      "base": "minä",
+      "he": "me (colloquial mua)"
+     },
+     {
+      "w": "ammu",
+      "p": "!",
+      "base": "ampua",
+      "he": "shoot"
+     }
+    ]
+   },
+   {
+    "start": 316.62,
+    "end": 318.62,
+    "fi": "Bro, tää on ihan vitu skuffen.",
+    "he": "Bro, this is totally fucking whack.",
+    "std": "Bro, tämä on ihan vitun skuffen.",
+    "words": [
+     {
+      "w": "Bro",
+      "p": ",",
+      "base": "bro",
+      "he": "bro"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "totally"
+     },
+     {
+      "w": "vitu",
+      "p": "",
+      "base": "vittu",
+      "he": "fucking (genitive vitu)"
+     },
+     {
+      "w": "skuffen",
+      "p": ".",
+      "base": "skuffen",
+      "he": "whack (slang)"
+     }
+    ]
+   },
+   {
+    "start": 320.62,
+    "end": 322.62,
+    "fi": "Ihan hitonbangerin musiikit täs pelis kyl.",
+    "he": "Totally hitonbanger music in this game though.",
+    "std": "Ihan hitonbangerin musiikit tässä pelissä kyllä.",
+    "words": [
+     {
+      "w": "Ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "totally"
+     },
+     {
+      "w": "hitonbangerin",
+      "p": "",
+      "base": "hitonbanger",
+      "he": "banger (genitive hitonbangerin)"
+     },
+     {
+      "w": "musiikit",
+      "p": "",
+      "base": "musiikki",
+      "he": "music (nominative plural musiikit)"
+     },
+     {
+      "w": "täs",
+      "p": "",
+      "base": "tämä",
+      "he": "this (inessive täs)"
+     },
+     {
+      "w": "pelis",
+      "p": "",
+      "base": "peli",
+      "he": "game (inessive pelis)"
+     },
+     {
+      "w": "kyl",
+      "p": ".",
+      "base": "kyllä",
+      "he": "indeed (colloquial kyl)"
+     }
+    ]
+   },
+   {
+    "start": 322.62,
+    "end": 325.62,
+    "fi": "Nyt mä vittu, nyt mä kysyn vittu yks kysymys. Nää vittu on saatana taloitti.",
+    "he": "[unclear transcription] Now I fucking, now I ask one fucking question. These fuckers are damn [unclear].",
+    "std": "Nyt mä vittu, nyt mä kysyn vittu yksi kysymys. Nämä vittu ovat saatana taloitti.",
+    "words": [
+     {
+      "w": "Nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "vittu",
+      "p": ",",
+      "base": "vittu",
+      "he": "fuck"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "kysyn",
+      "p": "",
+      "base": "kysyä",
+      "he": "ask"
+     },
+     {
+      "w": "vittu",
+      "p": "",
+      "base": "vittu",
+      "he": "fuck"
+     },
+     {
+      "w": "yks",
+      "p": "",
+      "base": "yksi",
+      "he": "one (colloquial yks)"
+     },
+     {
+      "w": "kysymys",
+      "p": ".",
+      "base": "kysymys",
+      "he": "question"
+     },
+     {
+      "w": "Nää",
+      "p": "",
+      "base": "nämä",
+      "he": "these (colloquial nää)"
+     },
+     {
+      "w": "vittu",
+      "p": "",
+      "base": "vittu",
+      "he": "fuck"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "are"
+     },
+     {
+      "w": "saatana",
+      "p": "",
+      "base": "saatana",
+      "he": "damn"
+     },
+     {
+      "w": "taloitti",
+      "p": ".",
+      "base": "taloitti",
+      "he": "[unclear]"
+     }
+    ]
+   },
+   {
+    "start": 326.62,
+    "end": 329.62,
+    "fi": "Pystyks tos teijän mieles vittu kävelemään? Where is the hiakotus?",
+    "he": "Can you fucking walk in that mind of yours? Where is the [unclear]?",
+    "std": "Pystytkö tuossa teidän mielessä vittu kävelemään? Where is the hiakotus?",
+    "words": [
+     {
+      "w": "Pystyks",
+      "p": "",
+      "base": "pystyä",
+      "he": "can you (colloquial pystyks)"
+     },
+     {
+      "w": "tos",
+      "p": "",
+      "base": "tuo",
+      "he": "that (inessive tos)"
+     },
+     {
+      "w": "teijän",
+      "p": "",
+      "base": "teidän",
+      "he": "your"
+     },
+     {
+      "w": "mieles",
+      "p": "",
+      "base": "mieli",
+      "he": "mind (inessive mieles)"
+     },
+     {
+      "w": "vittu",
+      "p": "",
+      "base": "vittu",
+      "he": "fuck"
+     },
+     {
+      "w": "kävelemään",
+      "p": "?",
+      "base": "kävellä",
+      "he": "to walk"
+     },
+     {
+      "w": "Where",
+      "p": "",
+      "base": "where",
+      "he": "where"
+     },
+     {
+      "w": "is",
+      "p": "",
+      "base": "is",
+      "he": "is"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "hiakotus",
+      "p": "?",
+      "base": "hiakotus",
+      "he": "[unclear]"
+     }
+    ]
+   },
+   {
+    "start": 330.62,
+    "end": 333.62,
+    "fi": "Jason, voiks sä ampuu nii, please? Tarvii kaikkit.",
+    "he": "Jason, can you shoot like that, please? [unclear] everything.",
+    "std": "Jason, voitko sä ampua niin, please? Tarvii kaikki.",
+    "words": [
+     {
+      "w": "Jason",
+      "p": ",",
+      "base": "Jason",
+      "he": "Jason"
+     },
+     {
+      "w": "voiks",
+      "p": "",
+      "base": "voida",
+      "he": "can you (colloquial voiks)"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial sä)"
+     },
+     {
+      "w": "ampuu",
+      "p": "",
+      "base": "ampua",
+      "he": "shoot"
+     },
+     {
+      "w": "nii",
+      "p": ",",
+      "base": "niin",
+      "he": "like that (colloquial nii)"
+     },
+     {
+      "w": "please",
+      "p": "?",
+      "base": "please",
+      "he": "please"
+     },
+     {
+      "w": "Tarvii",
+      "p": "",
+      "base": "tarvita",
+      "he": "need (colloquial tarvii)"
+     },
+     {
+      "w": "kaikkit",
+      "p": ".",
+      "base": "kaikki",
+      "he": "everyone/everything (colloquial kaikkit)"
+     }
+    ]
+   },
+   {
+    "start": 333.62,
+    "end": 334.62,
+    "fi": "OOOH, ACTION SHOT!",
+    "he": "OOOH, ACTION SHOT!",
+    "std": "OOOH, ACTION SHOT!",
+    "words": [
+     {
+      "w": "OOOH",
+      "p": ",",
+      "base": "oooh",
+      "he": "oooh"
+     },
+     {
+      "w": "ACTION",
+      "p": "",
+      "base": "action",
+      "he": "action"
+     },
+     {
+      "w": "SHOT",
+      "p": "!",
+      "base": "shot",
+      "he": "shot"
+     }
+    ]
+   },
+   {
+    "start": 334.62,
+    "end": 339.62,
+    "fi": "Tää kontekstualo, Jason on haavoittunut situationi, onhan typerä.",
+    "he": "This contextual, Jason is a wounded situation, is pretty stupid.",
+    "std": "Tämä kontekstuaalinen, Jason on haavoittunut situationi, onhan typerä.",
+    "words": [
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "kontekstualo",
+      "p": ",",
+      "base": "kontekstualo",
+      "he": "contextual (slang)"
+     },
+     {
+      "w": "Jason",
+      "p": "",
+      "base": "Jason",
+      "he": "Jason"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "haavoittunut",
+      "p": "",
+      "base": "haavoittunut",
+      "he": "wounded"
+     },
+     {
+      "w": "situationi",
+      "p": ",",
+      "base": "situationi",
+      "he": "situation"
+     },
+     {
+      "w": "onhan",
+      "p": "",
+      "base": "olla",
+      "he": "is indeed (onhan)"
+     },
+     {
+      "w": "typerä",
+      "p": ".",
+      "base": "typerä",
+      "he": "stupid"
+     }
+    ]
+   },
+   {
+    "start": 339.62,
+    "end": 340.62,
+    "fi": "See ya!",
+    "he": "See ya!",
+    "std": "See ya!",
+    "words": [
+     {
+      "w": "See",
+      "p": "",
+      "base": "see",
+      "he": "see"
+     },
+     {
+      "w": "ya",
+      "p": "!",
+      "base": "ya",
+      "he": "ya"
+     }
+    ]
+   },
+   {
+    "start": 341.62,
+    "end": 343.87,
+    "fi": "Hyvä uutta vuotta!",
+    "he": "Good new year!",
+    "std": "Hyvää uutta vuotta!",
+    "words": [
+     {
+      "w": "Hyvä",
+      "p": "",
+      "base": "hyvä",
+      "he": "good (colloquial hyvä)"
+     },
+     {
+      "w": "uutta",
+      "p": "",
+      "base": "uusi",
+      "he": "new (partitive uutta)"
+     },
+     {
+      "w": "vuotta",
+      "p": "!",
+      "base": "vuosi",
+      "he": "year (partitive vuotta)"
+     }
+    ]
+   },
+   {
+    "start": 343.87,
+    "end": 345.87,
+    "fi": "Säätänän löysät mulkut!",
+    "he": "Bloody loose dicks!",
+    "std": "Saatanan löysät mulkut!",
+    "words": [
+     {
+      "w": "Säätänän",
+      "p": "",
+      "base": "saatana",
+      "he": "bloody (genitive)"
+     },
+     {
+      "w": "löysät",
+      "p": "",
+      "base": "löysä",
+      "he": "loose (nominative plural)"
+     },
+     {
+      "w": "mulkut",
+      "p": "!",
+      "base": "mulku",
+      "he": "dicks (nominative plural)"
+     }
+    ]
+   },
+   {
+    "start": 345.87,
+    "end": 349.87,
+    "fi": "Aha, Jason kuoli. Thank god. Viimeinkin. Mummo Jason.",
+    "he": "Aha, Jason died. Thank god. Finally. Grandma Jason.",
+    "std": "Aha, Jason kuoli. Thank god. Viimeinkin. Mummo Jason.",
+    "words": [
+     {
+      "w": "Aha",
+      "p": ",",
+      "base": "aha",
+      "he": "aha"
+     },
+     {
+      "w": "Jason",
+      "p": "",
+      "base": "Jason",
+      "he": "Jason"
+     },
+     {
+      "w": "kuoli",
+      "p": ".",
+      "base": "kuolla",
+      "he": "died (past tense)"
+     },
+     {
+      "w": "Thank",
+      "p": "",
+      "base": "Thank",
+      "he": "Thank"
+     },
+     {
+      "w": "god",
+      "p": ".",
+      "base": "god",
+      "he": "god"
+     },
+     {
+      "w": "Viimeinkin",
+      "p": ".",
+      "base": "viimeinkin",
+      "he": "finally"
+     },
+     {
+      "w": "Mummo",
+      "p": "",
+      "base": "mummo",
+      "he": "grandma"
+     },
+     {
+      "w": "Jason",
+      "p": ".",
+      "base": "Jason",
+      "he": "Jason"
+     }
+    ]
+   },
+   {
+    "start": 349.87,
+    "end": 351.87,
+    "fi": "Nyt tehdään drive-by, bitches!",
+    "he": "Now we're doing a drive-by, bitches!",
+    "std": "Nyt tehdään drive-by, bitches!",
+    "words": [
+     {
+      "w": "Nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "tehdään",
+      "p": "",
+      "base": "tehdä",
+      "he": "are made (passive present)"
+     },
+     {
+      "w": "drive-by",
+      "p": ",",
+      "base": "drive-by",
+      "he": "drive-by"
+     },
+     {
+      "w": "bitches",
+      "p": "!",
+      "base": "bitches",
+      "he": "bitches"
+     }
+    ]
+   },
+   {
+    "start": 351.87,
+    "end": 353.87,
+    "fi": "Haha, niin tyhmä kohtaus!",
+    "he": "Haha, such a stupid scene!",
+    "std": "Haha, niin tyhmä kohtaus!",
+    "words": [
+     {
+      "w": "Haha",
+      "p": ",",
+      "base": "haha",
+      "he": "haha"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "tyhmä",
+      "p": "",
+      "base": "tyhmä",
+      "he": "stupid"
+     },
+     {
+      "w": "kohtaus",
+      "p": "!",
+      "base": "kohtaus",
+      "he": "scene"
+     }
+    ]
+   },
+   {
+    "start": 353.87,
+    "end": 355.87,
+    "fi": "Hahaha!",
+    "he": "Hahaha!",
+    "std": "Hahaha!",
+    "words": [
+     {
+      "w": "Hahaha",
+      "p": "!",
+      "base": "hahaha",
+      "he": "hahaha"
+     }
+    ]
+   },
+   {
+    "start": 357.87,
+    "end": 361.87,
+    "fi": "Kenen mielestä tää oli hyvää tehdä?",
+    "he": "Whose idea was it to do this?",
+    "std": "Kenen mielestä tämä oli hyvä tehdä?",
+    "words": [
+     {
+      "w": "Kenen",
+      "p": "",
+      "base": "kuka",
+      "he": "whose (genitive)"
+     },
+     {
+      "w": "mielestä",
+      "p": "",
+      "base": "mieli",
+      "he": "opinion (essive with possessive suffix)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was (past tense)"
+     },
+     {
+      "w": "hyvää",
+      "p": "",
+      "base": "hyvä",
+      "he": "good (partitive)"
+     },
+     {
+      "w": "tehdä",
+      "p": "?",
+      "base": "tehdä",
+      "he": "to do"
+     }
+    ]
+   },
+   {
+    "start": 366.82,
+    "end": 368.82,
+    "fi": "Pyörätuoli Terminaattori!",
+    "he": "Wheelchair Terminator!",
+    "std": "Pyörätuoliterminaattori!",
+    "words": [
+     {
+      "w": "Pyörätuoli",
+      "p": "",
+      "base": "pyörätuoli",
+      "he": "wheelchair"
+     },
+     {
+      "w": "Terminaattori",
+      "p": "!",
+      "base": "terminaattori",
+      "he": "terminator"
+     }
+    ]
+   },
+   {
+    "start": 370.82,
+    "end": 376.18,
+    "fi": "Minun osui!",
+    "he": "Mine hit!",
+    "std": "Minuun osui!",
+    "words": [
+     {
+      "w": "Minun",
+      "p": "",
+      "base": "minä",
+      "he": "me (illative)"
+     },
+     {
+      "w": "osui",
+      "p": "!",
+      "base": "osua",
+      "he": "hit (past tense)"
+     }
+    ]
+   },
+   {
+    "start": 377.18,
+    "end": 382.18,
+    "fi": "Saatana mä oon ihan ainees. Vittu sitä älästietä jätkät kun vedettiin, ei säätänä.",
+    "he": "[unclear transcription] Damn I'm totally in character. Fuck that street guys when we pulled, oh damn.",
+    "std": "Saatana mä olen ihan aineissa. Vittu sitä älästietä jätkät kun vedettiin, ei saatana.",
+    "words": [
+     {
+      "w": "Saatana",
+      "p": "",
+      "base": "saatana",
+      "he": "damn"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "oon",
+      "p": "",
+      "base": "olla",
+      "he": "am (colloquial)"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "totally"
+     },
+     {
+      "w": "ainees",
+      "p": ".",
+      "base": "aine",
+      "he": "in character (inessive plural colloquial)"
+     },
+     {
+      "w": "Vittu",
+      "p": "",
+      "base": "vittu",
+      "he": "fuck"
+     },
+     {
+      "w": "sitä",
+      "p": "",
+      "base": "se",
+      "he": "that (partitive)"
+     },
+     {
+      "w": "älästietä",
+      "p": "",
+      "base": "älästie",
+      "he": "street (unclear/slang partitive)"
+     },
+     {
+      "w": "jätkät",
+      "p": "",
+      "base": "jätkä",
+      "he": "guys (nominative plural)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "vedettiin",
+      "p": ",",
+      "base": "vetää",
+      "he": "pulled (passive past tense)"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "säätänä",
+      "p": ".",
+      "base": "saatana",
+      "he": "damn"
+     }
+    ]
+   },
+   {
+    "start": 382.18,
+    "end": 385.18,
+    "fi": "Mä saan pitää selvää, kolme täppeäsi ja hirvee motion glory.",
+    "he": "I get to keep clear, three of your tags and a bloody motion blur.",
+    "std": "Mä saan pitää selvää, kolme täppääsi ja hirveä motion glory.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "saan",
+      "p": "",
+      "base": "saada",
+      "he": "get to"
+     },
+     {
+      "w": "pitää",
+      "p": "",
+      "base": "pitää",
+      "he": "to keep"
+     },
+     {
+      "w": "selvää",
+      "p": ",",
+      "base": "selvä",
+      "he": "clear (partitive)"
+     },
+     {
+      "w": "kolme",
+      "p": "",
+      "base": "kolme",
+      "he": "three"
+     },
+     {
+      "w": "täppeäsi",
+      "p": "",
+      "base": "täppä",
+      "he": "tag (partitive with possessive suffix)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "hirvee",
+      "p": "",
+      "base": "hirveä",
+      "he": "bloody (colloquial form)"
+     },
+     {
+      "w": "motion",
+      "p": "",
+      "base": "motion",
+      "he": "motion"
+     },
+     {
+      "w": "glory",
+      "p": ".",
+      "base": "glory",
+      "he": "glory"
+     }
+    ]
+   },
+   {
+    "start": 387.18,
+    "end": 388.18,
+    "fi": "Jauuu!",
+    "he": "Yeah!",
+    "std": "Jauuu!",
+    "words": [
+     {
+      "w": "Jauuu",
+      "p": "!",
+      "base": "jauuu",
+      "he": "yeah"
+     }
+    ]
+   },
+   {
+    "start": 388.18,
+    "end": 392.18,
+    "fi": "Luunas tänne pojan!",
+    "he": "[unclear transcription] into here boy!",
+    "std": "Luunas tänne poika!",
+    "words": [
+     {
+      "w": "Luunas",
+      "p": "",
+      "base": "luunata",
+      "he": "[unclear] (colloquial verb form)"
+     },
+     {
+      "w": "tänne",
+      "p": "",
+      "base": "tänne",
+      "he": "here"
+     },
+     {
+      "w": "pojan",
+      "p": "!",
+      "base": "poika",
+      "he": "boy (partitive/colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 392.18,
+    "end": 393.18,
+    "fi": "Hiii!",
+    "he": "Whee!",
+    "std": "Hiii!",
+    "words": [
+     {
+      "w": "Hiii",
+      "p": "!",
+      "base": "hiii",
+      "he": "whee"
+     }
+    ]
+   },
+   {
+    "start": 393.18,
+    "end": 399.18,
+    "fi": "Käsikirjoittajatkin viimeinkin heräsi, että mikä peli tää on. Tää on GTA 6, baby!",
+    "he": "The writers finally woke up, like what game is this. This is GTA 6, baby!",
+    "std": "Käsikirjoittajatkin viimeinkin heräsivät, että mikä peli tämä on. Tämä on GTA 6, baby!",
+    "words": [
+     {
+      "w": "Käsikirjoittajatkin",
+      "p": "",
+      "base": "käsikirjoittaja",
+      "he": "writers (nominative plural with en-clitic)"
+     },
+     {
+      "w": "viimeinkin",
+      "p": "",
+      "base": "viimeinkin",
+      "he": "finally"
+     },
+     {
+      "w": "heräsi",
+      "p": ",",
+      "base": "herätä",
+      "he": "woke up (past tense colloquial)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "what"
+     },
+     {
+      "w": "peli",
+      "p": "",
+      "base": "peli",
+      "he": "game"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": ".",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "GTA",
+      "p": "",
+      "base": "GTA",
+      "he": "GTA"
+     },
+     {
+      "w": "6",
+      "p": ",",
+      "base": "6",
+      "he": "6"
+     },
+     {
+      "w": "baby",
+      "p": "!",
+      "base": "baby",
+      "he": "baby"
+     }
+    ]
+   },
+   {
+    "start": 399.18,
+    "end": 401.18,
+    "fi": "Pystymme varastamaan hevosa.",
+    "he": "We are able to steal horses.",
+    "std": "Pystymme varastamaan hevosia.",
+    "words": [
+     {
+      "w": "Pystymme",
+      "p": "",
+      "base": "pystyä",
+      "he": "we are able (1st person plural)"
+     },
+     {
+      "w": "varastamaan",
+      "p": "",
+      "base": "varastaa",
+      "he": "to steal (partitive infinitive)"
+     },
+     {
+      "w": "hevosa",
+      "p": ".",
+      "base": "hevonen",
+      "he": "horses (colloquial partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 401.18,
+    "end": 402.18,
+    "fi": "Kopp, kopp.",
+    "he": "Knock, knock.",
+    "std": "Kop, kop.",
+    "words": [
+     {
+      "w": "Kopp",
+      "p": ",",
+      "base": "kopp",
+      "he": "knock"
+     },
+     {
+      "w": "kopp",
+      "p": ".",
+      "base": "kopp",
+      "he": "knock"
+     }
+    ]
+   },
+   {
+    "start": 402.18,
+    "end": 404.18,
+    "fi": "Näytä hevosen kivekset.",
+    "he": "Show the horse's testicles.",
+    "std": "Näytä hevosen kivekset.",
+    "words": [
+     {
+      "w": "Näytä",
+      "p": "",
+      "base": "näyttää",
+      "he": "show (imperative)"
+     },
+     {
+      "w": "hevosen",
+      "p": "",
+      "base": "hevonen",
+      "he": "horse's (genitive)"
+     },
+     {
+      "w": "kivekset",
+      "p": ".",
+      "base": "kives",
+      "he": "testicles (nominative plural)"
+     }
+    ]
+   },
+   {
+    "start": 405.18,
+    "end": 407.18,
+    "fi": "Näytä hevosen kivekset!",
+    "he": "Show the horse's testicles!",
+    "std": "Näytä hevosen kivekset!",
+    "words": [
+     {
+      "w": "Näytä",
+      "p": "",
+      "base": "näyttää",
+      "he": "show (imperative)"
+     },
+     {
+      "w": "hevosen",
+      "p": "",
+      "base": "hevonen",
+      "he": "horse's (genitive)"
+     },
+     {
+      "w": "kivekset",
+      "p": "!",
+      "base": "kives",
+      "he": "testicles (nominative plural)"
+     }
+    ]
+   },
+   {
+    "start": 408.18,
+    "end": 409.18,
+    "fi": "Hei, mä menen tosta.",
+    "he": "Hey, I'm going that way.",
+    "std": "Hei, minä menen tuosta.",
+    "words": [
+     {
+      "w": "Hei",
+      "p": ",",
+      "base": "hei",
+      "he": "hey"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "menen",
+      "p": "",
+      "base": "mennä",
+      "he": "go (1st person singular)"
+     },
+     {
+      "w": "tosta",
+      "p": ".",
+      "base": "tuo",
+      "he": "that way (elative)"
+     }
+    ]
+   },
+   {
+    "start": 409.18,
+    "end": 416.58,
+    "fi": "Jee!",
+    "he": "Yay!",
+    "std": "Jee!",
+    "words": [
+     {
+      "w": "Jee",
+      "p": "!",
+      "base": "jee",
+      "he": "yay"
+     }
+    ]
+   },
+   {
+    "start": 416.58,
+    "end": 422.58,
+    "fi": "Hetkinen, se opettaa mua varastamaan autoja. GTA-pelissä. Yli kymmenen tunnin pelaamisen jälkeen.",
+    "he": "Wait a minute, it's teaching me to steal cars. In a GTA game. After over ten hours of playing.",
+    "std": "Hetkinen, se opettaa mua varastamaan autoja. GTA-pelissä. Yli kymmenen tunnin pelaamisen jälkeen.",
+    "words": [
+     {
+      "w": "Hetkinen",
+      "p": ",",
+      "base": "hetkinen",
+      "he": "wait a minute"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "opettaa",
+      "p": "",
+      "base": "opettaa",
+      "he": "teaches"
+     },
+     {
+      "w": "mua",
+      "p": "",
+      "base": "minä",
+      "he": "me (colloquial partitive)"
+     },
+     {
+      "w": "varastamaan",
+      "p": "",
+      "base": "varastaa",
+      "he": "to steal (partitive infinitive)"
+     },
+     {
+      "w": "autoja",
+      "p": ".",
+      "base": "auto",
+      "he": "cars (partitive plural)"
+     },
+     {
+      "w": "GTA-pelissä",
+      "p": ".",
+      "base": "GTA-peli",
+      "he": "GTA game (inessive)"
+     },
+     {
+      "w": "Yli",
+      "p": "",
+      "base": "yli",
+      "he": "over"
+     },
+     {
+      "w": "kymmenen",
+      "p": "",
+      "base": "kymmenen",
+      "he": "ten"
+     },
+     {
+      "w": "tunnin",
+      "p": "",
+      "base": "tunti",
+      "he": "hour's (genitive)"
+     },
+     {
+      "w": "pelaamisen",
+      "p": "",
+      "base": "pelaaminen",
+      "he": "playing (genitive)"
+     },
+     {
+      "w": "jälkeen",
+      "p": ".",
+      "base": "jälkeen",
+      "he": "after"
+     }
+    ]
+   },
+   {
+    "start": 422.58,
+    "end": 435.09,
+    "fi": "Peli viimeinkin alkaa. Eli täältä saa manitskuuhkelii, vai?",
+    "he": "The game is finally starting. So from here you get [unclear/nonsense], right?",
+    "std": "Peli viimeinkin alkaa. Eli täältä saa [epäselvä sana], vai?",
+    "words": [
+     {
+      "w": "Peli",
+      "p": "",
+      "base": "peli",
+      "he": "game"
+     },
+     {
+      "w": "viimeinkin",
+      "p": "",
+      "base": "viimeinkin",
+      "he": "finally"
+     },
+     {
+      "w": "alkaa",
+      "p": ".",
+      "base": "alkaa",
+      "he": "starts"
+     },
+     {
+      "w": "Eli",
+      "p": "",
+      "base": "eli",
+      "he": "so"
+     },
+     {
+      "w": "täältä",
+      "p": "",
+      "base": "täältä",
+      "he": "from here"
+     },
+     {
+      "w": "saa",
+      "p": "",
+      "base": "saada",
+      "he": "you get (impersonal present)"
+     },
+     {
+      "w": "manitskuuhkelii",
+      "p": ",",
+      "base": "manitskuuhkelii",
+      "he": "[unclear word] (partitive)"
+     },
+     {
+      "w": "vai",
+      "p": "?",
+      "base": "vai",
+      "he": "right"
+     }
+    ]
+   },
+   {
+    "start": 435.09,
+    "end": 437.09,
+    "fi": "Mä olen oikeesti aivan saatanan vihanen!",
+    "he": "I am actually fucking angry!",
+    "std": "Minä olen oikeasti aivan saatanan vihainen!",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "olen",
+      "p": "",
+      "base": "olla",
+      "he": "am"
+     },
+     {
+      "w": "oikeesti",
+      "p": "",
+      "base": "oikeesti",
+      "he": "actually (colloquial)"
+     },
+     {
+      "w": "aivan",
+      "p": "",
+      "base": "aivan",
+      "he": "completely"
+     },
+     {
+      "w": "saatanan",
+      "p": "",
+      "base": "saatana",
+      "he": "bloody (genitive)"
+     },
+     {
+      "w": "vihanen",
+      "p": "!",
+      "base": "vihanen",
+      "he": "angry (colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 437.09,
+    "end": 442.09,
+    "fi": "Oh my god. Mä vihaan tommoista manitskuuhkeli-resettiä näissä videopelissä.",
+    "he": "Oh my god. I hate that kind of [unclear/nonsense] reset in these video games.",
+    "std": "Oh my god. Minä vihaan tuollaista [epäselvä sana]-resetettiä näissä videopeleissä.",
+    "words": [
+     {
+      "w": "Oh",
+      "p": "",
+      "base": "oh",
+      "he": "oh"
+     },
+     {
+      "w": "my",
+      "p": "",
+      "base": "my",
+      "he": "my"
+     },
+     {
+      "w": "god",
+      "p": ".",
+      "base": "god",
+      "he": "god"
+     },
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "vihaan",
+      "p": "",
+      "base": "vihata",
+      "he": "hate"
+     },
+     {
+      "w": "tommoista",
+      "p": "",
+      "base": "tommonen",
+      "he": "that kind of (partitive colloquial)"
+     },
+     {
+      "w": "manitskuuhkeli-resettiä",
+      "p": "",
+      "base": "manitskuuhkeli-resettiä",
+      "he": "[unclear] reset (partitive)"
+     },
+     {
+      "w": "näissä",
+      "p": "",
+      "base": "tämä",
+      "he": "these (inessive plural)"
+     },
+     {
+      "w": "videopelissä",
+      "p": ".",
+      "base": "videopeli",
+      "he": "video games (inessive plural)"
+     }
+    ]
+   },
+   {
+    "start": 442.09,
+    "end": 445.09,
+    "fi": "Aivan vitun persettä ja paskaa, ja te tiedätte sen.",
+    "he": "Absolute fucking ass and shit, and you guys know it.",
+    "std": "Aivan vitun persettä ja paskaa, ja te tiedätte sen.",
+    "words": [
+     {
+      "w": "Aivan",
+      "p": "",
+      "base": "aivan",
+      "he": "completely"
+     },
+     {
+      "w": "vitun",
+      "p": "",
+      "base": "vittu",
+      "he": "fucking (genitive)"
+     },
+     {
+      "w": "persettä",
+      "p": "",
+      "base": "perse",
+      "he": "ass (partitive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "paskaa",
+      "p": ",",
+      "base": "paska",
+      "he": "shit (partitive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "te",
+      "p": "",
+      "base": "te",
+      "he": "you"
+     },
+     {
+      "w": "tiedätte",
+      "p": "",
+      "base": "tietää",
+      "he": "know (2nd person plural)"
+     },
+     {
+      "w": "sen",
+      "p": ".",
+      "base": "se",
+      "he": "it (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 445.09,
+    "end": 450.09,
+    "fi": "Okei, tsekakaa, mulla on suunnitelma. Mä aion hommata nyt vähän kyhnyin itselleni yrästämään näitä paikkoja.",
+    "he": "Okay, check it out, I have a plan. I'm going to get some cash now for myself to [unclear] these places.",
+    "std": "Okei, tsekatkaa, minulla on suunnitelma. Minä aion hommata nyt vähän rahaa itselleni [epäselvä] näitä paikkoja.",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "tsekakaa",
+      "p": ",",
+      "base": "tsekata",
+      "he": "check out (imperative plural colloquial)"
+     },
+     {
+      "w": "mulla",
+      "p": "",
+      "base": "minä",
+      "he": "I have (adessive colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "suunnitelma",
+      "p": ".",
+      "base": "suunnitelma",
+      "he": "plan"
+     },
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "aion",
+      "p": "",
+      "base": "aikoa",
+      "he": "intend"
+     },
+     {
+      "w": "hommata",
+      "p": "",
+      "base": "hommata",
+      "he": "to get"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "some"
+     },
+     {
+      "w": "kyhnyin",
+      "p": "",
+      "base": "kyhyn",
+      "he": "cash (slang partitive plural colloquial)"
+     },
+     {
+      "w": "itselleni",
+      "p": "",
+      "base": "itse",
+      "he": "myself (illative with possessive suffix)"
+     },
+     {
+      "w": "yrästämään",
+      "p": "",
+      "base": "yrästää",
+      "he": "[unclear] (illative infinitive colloquial)"
+     },
+     {
+      "w": "näitä",
+      "p": "",
+      "base": "tämä",
+      "he": "these (partitive plural)"
+     },
+     {
+      "w": "paikkoja",
+      "p": ".",
+      "base": "paikka",
+      "he": "places (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 450.09,
+    "end": 452.09,
+    "fi": "Mä käyn hakemaan sit teille niitä vaihtovaatteita ja kaikki sellaset.",
+    "he": "I'll go get you guys some change of clothes and all that.",
+    "std": "Minä käyn hakemaan sitten teille niitä vaihtovaatteita ja kaikki sellaiset.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "käyn",
+      "p": "",
+      "base": "käydä",
+      "he": "go (1st person singular)"
+     },
+     {
+      "w": "hakemaan",
+      "p": "",
+      "base": "hakea",
+      "he": "to get (illative infinitive)"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then (colloquial)"
+     },
+     {
+      "w": "teille",
+      "p": "",
+      "base": "sinä",
+      "he": "you (allative plural)"
+     },
+     {
+      "w": "niitä",
+      "p": "",
+      "base": "se",
+      "he": "those (partitive plural)"
+     },
+     {
+      "w": "vaihtovaatteita",
+      "p": "",
+      "base": "vaihtovaate",
+      "he": "change of clothes (partitive plural)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "kaikki",
+      "p": "",
+      "base": "kaikki",
+      "he": "all (nominative plural)"
+     },
+     {
+      "w": "sellaset",
+      "p": ".",
+      "base": "sellainen",
+      "he": "such (nominative plural colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 452.09,
+    "end": 455.09,
+    "fi": "Ja mä stashan tän ajoneuvonkin johonkin niinku lähistölle.",
+    "he": "And I'll stash this vehicle somewhere like nearby.",
+    "std": "Ja minä stashaan tämän ajoneuvonkin johonkin niinkuin lähistölle.",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "stashan",
+      "p": "",
+      "base": "stashata",
+      "he": "stash (colloquial 1st person singular)"
+     },
+     {
+      "w": "tän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial genitive)"
+     },
+     {
+      "w": "ajoneuvonkin",
+      "p": "",
+      "base": "ajoneuvo",
+      "he": "vehicle (partitive with en-clitic)"
+     },
+     {
+      "w": "johonkin",
+      "p": "",
+      "base": "johonkin",
+      "he": "somewhere"
+     },
+     {
+      "w": "niinku",
+      "p": "",
+      "base": "niinkuin",
+      "he": "like"
+     },
+     {
+      "w": "lähistölle",
+      "p": ".",
+      "base": "lähistö",
+      "he": "nearby (allative)"
+     }
+    ]
+   },
+   {
+    "start": 455.09,
+    "end": 463.34,
+    "fi": "Vähän huolestuneen näkönen tää Lucia. Katsotaan, mitä tässä käy.",
+    "he": "Looking a bit worried, this Lucia. Let's see what happens here.",
+    "std": "Vähän huolestuneen näköinen tämä Lucia. Katsotaan, mitä tässä käy.",
+    "words": [
+     {
+      "w": "Vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a bit"
+     },
+     {
+      "w": "huolestuneen",
+      "p": "",
+      "base": "huolestunut",
+      "he": "worried (genitive)"
+     },
+     {
+      "w": "näkönen",
+      "p": "",
+      "base": "näkönen",
+      "he": "looking like (colloquial)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "Lucia",
+      "p": ".",
+      "base": "Lucia",
+      "he": "Lucia"
+     },
+     {
+      "w": "Katsotaan",
+      "p": ",",
+      "base": "katsoa",
+      "he": "let's look (passive present)"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "tässä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (inessive)"
+     },
+     {
+      "w": "käy",
+      "p": ".",
+      "base": "käydä",
+      "he": "happens"
+     }
+    ]
+   },
+   {
+    "start": 463.34,
+    "end": 465.34,
+    "fi": "Siinä on vähän cashii.",
+    "he": "There's a bit of cash.",
+    "std": "Siinä on vähän käteistä.",
+    "words": [
+     {
+      "w": "Siinä",
+      "p": "",
+      "base": "siinä",
+      "he": "there"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a bit"
+     },
+     {
+      "w": "cashii",
+      "p": ".",
+      "base": "cashii",
+      "he": "cash (slang partitive)"
+     }
+    ]
+   },
+   {
+    "start": 465.34,
+    "end": 467.34,
+    "fi": "Voidaan rikkoa toi fuutake tosta.",
+    "he": "We can break that footage from there.",
+    "std": "Voidaan rikkoa tuo materiaali tuosta.",
+    "words": [
+     {
+      "w": "Voidaan",
+      "p": "",
+      "base": "voida",
+      "he": "can (passive)"
+     },
+     {
+      "w": "rikkoa",
+      "p": "",
+      "base": "rikkoa",
+      "he": "break"
+     },
+     {
+      "w": "toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial)"
+     },
+     {
+      "w": "fuutake",
+      "p": "",
+      "base": "fuutake",
+      "he": "footage"
+     },
+     {
+      "w": "tosta",
+      "p": ".",
+      "base": "tuosta",
+      "he": "from there (elative)"
+     }
+    ]
+   },
+   {
+    "start": 467.34,
+    "end": 469.34,
+    "fi": "Tääl on joku seiffi.",
+    "he": "There's a safe here.",
+    "std": "Täällä on joku tallelokero.",
+    "words": [
+     {
+      "w": "Tääl",
+      "p": "",
+      "base": "täällä",
+      "he": "here (colloquial tääl)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "joku",
+      "p": "",
+      "base": "joku",
+      "he": "some"
+     },
+     {
+      "w": "seiffi",
+      "p": ".",
+      "base": "seiffi",
+      "he": "safe"
+     }
+    ]
+   },
+   {
+    "start": 469.34,
+    "end": 471.34,
+    "fi": "Sielt vähän monii.",
+    "he": "From there a bit of money.",
+    "std": "Sieltä vähän rahaa.",
+    "words": [
+     {
+      "w": "Sielt",
+      "p": "",
+      "base": "sieltä",
+      "he": "from there (colloquial sielt)"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a bit"
+     },
+     {
+      "w": "monii",
+      "p": ".",
+      "base": "moni",
+      "he": "many (partitive plural colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 471.34,
+    "end": 472.34,
+    "fi": "Neljä sataa!",
+    "he": "Four hundred!",
+    "std": "Neljä sataa!",
+    "words": [
+     {
+      "w": "Neljä",
+      "p": "",
+      "base": "neljä",
+      "he": "four"
+     },
+     {
+      "w": "sataa",
+      "p": "!",
+      "base": "sata",
+      "he": "hundred (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 472.34,
+    "end": 474.34,
+    "fi": "Hei, tämähän on kannattava alla rikollinen.",
+    "he": "Hey, this is a profitable crime after all.",
+    "std": "Hei, tämähän on kannattava sentään rikos.",
+    "words": [
+     {
+      "w": "Hei",
+      "p": ",",
+      "base": "hei",
+      "he": "hey"
+     },
+     {
+      "w": "tämähän",
+      "p": "",
+      "base": "tämä",
+      "he": "this + clitic hän"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "kannattava",
+      "p": "",
+      "base": "kannattava",
+      "he": "profitable"
+     },
+     {
+      "w": "alla",
+      "p": "",
+      "base": "alla",
+      "he": "under (misheard/malapropism for sentään)"
+     },
+     {
+      "w": "rikollinen",
+      "p": ".",
+      "base": "rikollinen",
+      "he": "criminal"
+     }
+    ]
+   },
+   {
+    "start": 474.34,
+    "end": 477.34,
+    "fi": "Älä kosketa tuohon hämöriin. Ei kosketa mihinkään ylimääräiseen.",
+    "he": "Don't touch that stuff. Don't touch anything extra.",
+    "std": "Älä kosketa tuohon hämäriin. Ei kosketa mihinkään ylimääräiseen.",
+    "words": [
+     {
+      "w": "Älä",
+      "p": "",
+      "base": "ei",
+      "he": "do not (imperative negative)"
+     },
+     {
+      "w": "kosketa",
+      "p": "",
+      "base": "koskettaa",
+      "he": "touch (imperative negative)"
+     },
+     {
+      "w": "tuohon",
+      "p": "",
+      "base": "tuo",
+      "he": "that (illative)"
+     },
+     {
+      "w": "hämöriin",
+      "p": ".",
+      "base": "hämäriin",
+      "he": "shady things (illative)"
+     },
+     {
+      "w": "Ei",
+      "p": "",
+      "base": "ei",
+      "he": "do not"
+     },
+     {
+      "w": "kosketa",
+      "p": "",
+      "base": "koskettaa",
+      "he": "touch (passive present)"
+     },
+     {
+      "w": "mihinkään",
+      "p": "",
+      "base": "mikään",
+      "he": "anything (illative)"
+     },
+     {
+      "w": "ylimääräiseen",
+      "p": ".",
+      "base": "ylimääräinen",
+      "he": "extra (illative)"
+     }
+    ]
+   },
+   {
+    "start": 477.34,
+    "end": 480.34,
+    "fi": "Onko jännä, että tässä ei oo vaihtoehtoo hanskat?",
+    "he": "Isn't it weird that there's no option for gloves here?",
+    "std": "Onko jännää, että tässä ei ole vaihtoehtoa hanskat?",
+    "words": [
+     {
+      "w": "Onko",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "jännä",
+      "p": ",",
+      "base": "jännä",
+      "he": "weird"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "tässä",
+      "p": "",
+      "base": "tässä",
+      "he": "here"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "oo",
+      "p": "",
+      "base": "olla",
+      "he": "is (colloquial oo)"
+     },
+     {
+      "w": "vaihtoehtoo",
+      "p": "",
+      "base": "vaihtoehto",
+      "he": "option (partitive colloquial)"
+     },
+     {
+      "w": "hanskat",
+      "p": "?",
+      "base": "hanska",
+      "he": "gloves (nominative plural)"
+     }
+    ]
+   },
+   {
+    "start": 480.34,
+    "end": 483.34,
+    "fi": "Koska luulisin, että se on ensimmäinen asia, minkä sä pistät päälle.",
+    "he": "Because I'd think that's the first thing you put on.",
+    "std": "Koska luulisin, että se on ensimmäinen asia, minkä sä pistät päälle.",
+    "words": [
+     {
+      "w": "Koska",
+      "p": "",
+      "base": "koska",
+      "he": "because"
+     },
+     {
+      "w": "luulisin",
+      "p": ",",
+      "base": "luulla",
+      "he": "would think"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "ensimmäinen",
+      "p": "",
+      "base": "ensimmäinen",
+      "he": "first"
+     },
+     {
+      "w": "asia",
+      "p": ",",
+      "base": "asia",
+      "he": "thing"
+     },
+     {
+      "w": "minkä",
+      "p": "",
+      "base": "mikä",
+      "he": "which (accusative)"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial sä)"
+     },
+     {
+      "w": "pistät",
+      "p": "",
+      "base": "pistää",
+      "he": "put"
+     },
+     {
+      "w": "päälle",
+      "p": ".",
+      "base": "päälle",
+      "he": "on"
+     }
+    ]
+   },
+   {
+    "start": 487.34,
+    "end": 491.84,
+    "fi": "Let's go, let's go, let's go!",
+    "he": "Let's go, let's go, let's go!",
+    "std": "Let's go, let's go, let's go!",
+    "words": [
+     {
+      "w": "Let's",
+      "p": "",
+      "base": "Let's",
+      "he": "Let's"
+     },
+     {
+      "w": "go",
+      "p": ",",
+      "base": "go",
+      "he": "go"
+     },
+     {
+      "w": "let's",
+      "p": "",
+      "base": "let's",
+      "he": "let's"
+     },
+     {
+      "w": "go",
+      "p": ",",
+      "base": "go",
+      "he": "go"
+     },
+     {
+      "w": "let's",
+      "p": "",
+      "base": "let's",
+      "he": "let's"
+     },
+     {
+      "w": "go",
+      "p": "!",
+      "base": "go",
+      "he": "go"
+     }
+    ]
+   },
+   {
+    "start": 491.84,
+    "end": 493.84,
+    "fi": "Tää oli in and out täydellisesti, smoothisti.",
+    "he": "This was in and out perfectly, smoothly.",
+    "std": "Tämä oli in and out täydellisesti, smoothisti.",
+    "words": [
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "in",
+      "p": "",
+      "base": "in",
+      "he": "in"
+     },
+     {
+      "w": "and",
+      "p": "",
+      "base": "and",
+      "he": ""
+     },
+     {
+      "w": "out",
+      "p": "",
+      "base": "out",
+      "he": "out"
+     },
+     {
+      "w": "täydellisesti",
+      "p": ",",
+      "base": "täydellisesti",
+      "he": "perfectly"
+     },
+     {
+      "w": "smoothisti",
+      "p": ".",
+      "base": "smoothisti",
+      "he": "smoothly"
+     }
+    ]
+   },
+   {
+    "start": 493.84,
+    "end": 496.84,
+    "fi": "Ja sit äkkii tuohon trafikkiin, niinku me oltas oltu täs koko ajan.",
+    "he": "And then quickly into that traffic, like we'd been here the whole time.",
+    "std": "Ja sitten äkkiä tuohon liikenteeseen, niinkuin me oltaisiin oltu tässä koko ajan.",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then (colloquial sit)"
+     },
+     {
+      "w": "äkkii",
+      "p": "",
+      "base": "äkkiä",
+      "he": "quickly (colloquial äkkii)"
+     },
+     {
+      "w": "tuohon",
+      "p": "",
+      "base": "tuohon",
+      "he": "into that"
+     },
+     {
+      "w": "trafikkiin",
+      "p": ",",
+      "base": "trafikkiin",
+      "he": "traffic (illative slang)"
+     },
+     {
+      "w": "niinku",
+      "p": "",
+      "base": "niinku",
+      "he": "like"
+     },
+     {
+      "w": "me",
+      "p": "",
+      "base": "me",
+      "he": "we"
+     },
+     {
+      "w": "oltas",
+      "p": "",
+      "base": "olla",
+      "he": "would have (conditional colloquial oltas)"
+     },
+     {
+      "w": "oltu",
+      "p": "",
+      "base": "olla",
+      "he": "been"
+     },
+     {
+      "w": "täs",
+      "p": "",
+      "base": "tässä",
+      "he": "here (colloquial täs)"
+     },
+     {
+      "w": "koko",
+      "p": "",
+      "base": "koko",
+      "he": "whole"
+     },
+     {
+      "w": "ajan",
+      "p": ".",
+      "base": "aika",
+      "he": "time (genitive)"
+     }
+    ]
+   },
+   {
+    "start": 496.84,
+    "end": 500.84,
+    "fi": "Mitä? Mä oon ihan tavallisista töistä menossa tässä kotiin.",
+    "he": "What? I'm just coming home from ordinary work here.",
+    "std": "Mitä? Minä olen ihan tavallisista töistä menossa tässä kotiin.",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "?",
+      "base": "mitä",
+      "he": "what"
+     },
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "oon",
+      "p": "",
+      "base": "olla",
+      "he": "am (colloquial oon)"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "quite"
+     },
+     {
+      "w": "tavallisista",
+      "p": "",
+      "base": "tavallinen",
+      "he": "ordinary (plural elative)"
+     },
+     {
+      "w": "töistä",
+      "p": "",
+      "base": "työ",
+      "he": "work (plural elative)"
+     },
+     {
+      "w": "menossa",
+      "p": "",
+      "base": "menossa",
+      "he": "going"
+     },
+     {
+      "w": "tässä",
+      "p": "",
+      "base": "tässä",
+      "he": "here"
+     },
+     {
+      "w": "kotiin",
+      "p": ".",
+      "base": "kotiin",
+      "he": "home"
+     }
+    ]
+   },
+   {
+    "start": 500.84,
+    "end": 502.84,
+    "fi": "Sit mä voin mennä sen New Lukeen takia.",
+    "he": "Then I can go because of that New Luke.",
+    "std": "Sitten minä voin mennä sen New Luken takia.",
+    "words": [
+     {
+      "w": "Sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then (colloquial sit)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "voin",
+      "p": "",
+      "base": "voida",
+      "he": "can"
+     },
+     {
+      "w": "mennä",
+      "p": "",
+      "base": "mennä",
+      "he": "go"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "that (genitive)"
+     },
+     {
+      "w": "New",
+      "p": "",
+      "base": "New",
+      "he": "New"
+     },
+     {
+      "w": "Lukeen",
+      "p": "",
+      "base": "Luke",
+      "he": "Luke (illative)"
+     },
+     {
+      "w": "takia",
+      "p": ".",
+      "base": "takia",
+      "he": "because of"
+     }
+    ]
+   },
+   {
+    "start": 502.84,
+    "end": 503.84,
+    "fi": "Niin mä en näytä enää samalta.",
+    "he": "So I don't look the same anymore.",
+    "std": "Niin minä en näytä enää samalta.",
+    "words": [
+     {
+      "w": "Niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "do not"
+     },
+     {
+      "w": "näytä",
+      "p": "",
+      "base": "näyttää",
+      "he": "look"
+     },
+     {
+      "w": "enää",
+      "p": "",
+      "base": "enää",
+      "he": "anymore"
+     },
+     {
+      "w": "samalta",
+      "p": ".",
+      "base": "sama",
+      "he": "same (ablative)"
+     }
+    ]
+   },
+   {
+    "start": 503.84,
+    "end": 506.84,
+    "fi": "Olisikin hyvä, että käyttää nyt tähän parturikampaamoon kaikki rahansa.",
+    "he": "It would even be good to spend all one's money on this hair salon now.",
+    "std": "Olisikin hyvä, että käyttää nyt tähän parturikampaamoon kaikki rahansa.",
+    "words": [
+     {
+      "w": "Olisikin",
+      "p": "",
+      "base": "olla",
+      "he": "would be (conditional + kin)"
+     },
+     {
+      "w": "hyvä",
+      "p": ",",
+      "base": "hyvä",
+      "he": "good"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "käyttää",
+      "p": "",
+      "base": "käyttää",
+      "he": "spend"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "tähän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (illative)"
+     },
+     {
+      "w": "parturikampaamoon",
+      "p": "",
+      "base": "parturikampaamo",
+      "he": "hair salon (illative)"
+     },
+     {
+      "w": "kaikki",
+      "p": "",
+      "base": "kaikki",
+      "he": "all"
+     },
+     {
+      "w": "rahansa",
+      "p": ".",
+      "base": "raha",
+      "he": "money (partitive + possessive suffix)"
+     }
+    ]
+   },
+   {
+    "start": 506.84,
+    "end": 508.84,
+    "fi": "Ne, millä sen piti hoitaa Jasoniin.",
+    "he": "Those, with which it was supposed to deal with Jason.",
+    "std": "Ne, millä sen piti hoitaa Jason.",
+    "words": [
+     {
+      "w": "Ne",
+      "p": ",",
+      "base": "se",
+      "he": "those (plural ne)"
+     },
+     {
+      "w": "millä",
+      "p": "",
+      "base": "mikä",
+      "he": "which (instrumental plural)"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "it (genitive)"
+     },
+     {
+      "w": "piti",
+      "p": "",
+      "base": "pitää",
+      "he": "was supposed to (past 3rd person)"
+     },
+     {
+      "w": "hoitaa",
+      "p": "",
+      "base": "hoitaa",
+      "he": "handle"
+     },
+     {
+      "w": "Jasoniin",
+      "p": ".",
+      "base": "Jason",
+      "he": "Jason (illative)"
+     }
+    ]
+   },
+   {
+    "start": 508.84,
+    "end": 510.84,
+    "fi": "Vuokra? Nää.",
+    "he": "Rent? These.",
+    "std": "Vuokra? Nämä.",
+    "words": [
+     {
+      "w": "Vuokra",
+      "p": "?",
+      "base": "vuokra",
+      "he": "rent"
+     },
+     {
+      "w": "Nää",
+      "p": ".",
+      "base": "tämä",
+      "he": "these (colloquial nää)"
+     }
+    ]
+   },
+   {
+    "start": 510.84,
+    "end": 511.84,
+    "fi": "Velaat? Pfff.",
+    "he": "Bills? Pfff.",
+    "std": "Velat? Pfff.",
+    "words": [
+     {
+      "w": "Velaat",
+      "p": "?",
+      "base": "velka",
+      "he": "bills (colloquial velaat)"
+     },
+     {
+      "w": "Pfff",
+      "p": ".",
+      "base": "pfff",
+      "he": "pfff"
+     }
+    ]
+   },
+   {
+    "start": 511.84,
+    "end": 514.84,
+    "fi": "Parturikampaamo? Hiljii.",
+    "he": "Hair salon? Quiet.",
+    "std": "Parturikampaamo? Hiljaa.",
+    "words": [
+     {
+      "w": "Parturikampaamo",
+      "p": "?",
+      "base": "parturikampaamo",
+      "he": "hair salon"
+     },
+     {
+      "w": "Hiljii",
+      "p": ".",
+      "base": "hiljaa",
+      "he": "quiet (colloquial hiljii)"
+     }
+    ]
+   },
+   {
+    "start": 514.84,
+    "end": 518.84,
+    "fi": "Hähää, toi jäi kiinni. Toi on paskaa. Hähää.",
+    "he": "Heh-heh, that got caught. That's crap. Heh-heh.",
+    "std": "Hähää, tuo jäi kiinni. Tuo on paskaa. Hähää.",
+    "words": [
+     {
+      "w": "Hähää",
+      "p": ",",
+      "base": "hähää",
+      "he": "heh-heh"
+     },
+     {
+      "w": "toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial toi)"
+     },
+     {
+      "w": "jäi",
+      "p": "",
+      "base": "jäädä",
+      "he": "got"
+     },
+     {
+      "w": "kiinni",
+      "p": ".",
+      "base": "kiinni",
+      "he": "caught"
+     },
+     {
+      "w": "Toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial toi)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "paskaa",
+      "p": ".",
+      "base": "paska",
+      "he": "crap (partitive)"
+     },
+     {
+      "w": "Hähää",
+      "p": ".",
+      "base": "hähää",
+      "he": "heh-heh"
+     }
+    ]
+   },
+   {
+    "start": 518.84,
+    "end": 522.84,
+    "fi": "Hää, se on joku Blista Compact-ajaja. Lul!",
+    "he": "Ha, that's some Blista Compact driver. Lol!",
+    "std": "Häh, se on joku Blista Compact -ajaja. Lol!",
+    "words": [
+     {
+      "w": "Hää",
+      "p": ",",
+      "base": "hää",
+      "he": "ha"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "joku",
+      "p": "",
+      "base": "joku",
+      "he": "some"
+     },
+     {
+      "w": "Blista",
+      "p": "",
+      "base": "Blista",
+      "he": "Blista"
+     },
+     {
+      "w": "Compact-ajaja",
+      "p": ".",
+      "base": "Compact-ajaja",
+      "he": "Compact driver"
+     },
+     {
+      "w": "Lul",
+      "p": "!",
+      "base": "lul",
+      "he": "lol"
+     }
+    ]
+   },
+   {
+    "start": 522.84,
+    "end": 525.84,
+    "fi": "Pakai se on Blista Compact. Vai mitä jätkää?",
+    "he": "Look, it's a Blista Compact. Or what, dude?",
+    "std": "Katso, se on Blista Compact. Vai mitä, jätkä?",
+    "words": [
+     {
+      "w": "Pakai",
+      "p": "",
+      "base": "pakai",
+      "he": "[unclear transcription] look"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "Blista",
+      "p": "",
+      "base": "Blista",
+      "he": "Blista"
+     },
+     {
+      "w": "Compact",
+      "p": ".",
+      "base": "Compact",
+      "he": "Compact"
+     },
+     {
+      "w": "Vai",
+      "p": "",
+      "base": "vai",
+      "he": "or"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "jätkää",
+      "p": "?",
+      "base": "jätkä",
+      "he": "dude (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 525.84,
+    "end": 526.84,
+    "fi": "Jäbät, tää luo vetää lepiä.",
+    "he": "Dudes, this guy is taking a nap.",
+    "std": "Jätkät, tämä luuseri vetää lepiä.",
+    "words": [
+     {
+      "w": "Jäbät",
+      "p": ",",
+      "base": "jätkä",
+      "he": "dudes (vocative plural)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "luo",
+      "p": "",
+      "base": "luo",
+      "he": "guy (slang/clipped)"
+     },
+     {
+      "w": "vetää",
+      "p": "",
+      "base": "vetää",
+      "he": "pulls"
+     },
+     {
+      "w": "lepiä",
+      "p": ".",
+      "base": "lepi",
+      "he": "nap (partitive plural lepiä)"
+     }
+    ]
+   },
+   {
+    "start": 526.84,
+    "end": 528.84,
+    "fi": "Laiskapaska.",
+    "he": "Lazyass.",
+    "std": "Laiskapaska.",
+    "words": [
+     {
+      "w": "Laiskapaska",
+      "p": ".",
+      "base": "laiskapaska",
+      "he": "lazyass"
+     }
+    ]
+   },
+   {
+    "start": 528.84,
+    "end": 530.84,
+    "fi": "Se feikkaa ihan salaa. Se feikkaa.",
+    "he": "He's faking in secret. He's faking.",
+    "std": "Se feikkaa ihan salaa. Se feikkaa.",
+    "words": [
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "he"
+     },
+     {
+      "w": "feikkaa",
+      "p": "",
+      "base": "feikata",
+      "he": "fakes"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "quite"
+     },
+     {
+      "w": "salaa",
+      "p": ".",
+      "base": "salassa",
+      "he": "secretly (colloquial salaa)"
+     },
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "he"
+     },
+     {
+      "w": "feikkaa",
+      "p": ".",
+      "base": "feikata",
+      "he": "fakes"
+     }
+    ]
+   },
+   {
+    "start": 530.84,
+    "end": 532.84,
+    "fi": "Mä en tiiä, se pelaa GTA 6.",
+    "he": "I don't know, he's playing GTA 6.",
+    "std": "Minä en tiedä, se pelaa GTA 6.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "do not"
+     },
+     {
+      "w": "tiiä",
+      "p": ",",
+      "base": "tietää",
+      "he": "know (colloquial tiiä)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "he"
+     },
+     {
+      "w": "pelaa",
+      "p": "",
+      "base": "pelata",
+      "he": "plays"
+     },
+     {
+      "w": "GTA",
+      "p": "",
+      "base": "GTA",
+      "he": "GTA"
+     },
+     {
+      "w": "6",
+      "p": ".",
+      "base": "6",
+      "he": "6"
+     }
+    ]
+   },
+   {
+    "start": 532.84,
+    "end": 533.84,
+    "fi": "Kun mä en oo paikallaan.",
+    "he": "When I'm not around.",
+    "std": "Kun minä en ole paikalla.",
+    "words": [
+     {
+      "w": "Kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "am not"
+     },
+     {
+      "w": "oo",
+      "p": "",
+      "base": "olla",
+      "he": "be (colloquial oo)"
+     },
+     {
+      "w": "paikallaan",
+      "p": ".",
+      "base": "paikallaan",
+      "he": "in place / around"
+     }
+    ]
+   },
+   {
+    "start": 533.84,
+    "end": 535.84,
+    "fi": "Ja sit mä tuun paikalle ja sit se menee tuohon sänkyyn.",
+    "he": "And then I come over and then he goes to that bed.",
+    "std": "Ja sitten minä tulen paikalle ja sitten se menee tuohon sänkyyn.",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then (colloquial sit)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "tuun",
+      "p": "",
+      "base": "tulla",
+      "he": "come"
+     },
+     {
+      "w": "paikalle",
+      "p": "",
+      "base": "paikka",
+      "he": "place (adessive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then (colloquial sit)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "he"
+     },
+     {
+      "w": "menee",
+      "p": "",
+      "base": "mennä",
+      "he": "goes"
+     },
+     {
+      "w": "tuohon",
+      "p": "",
+      "base": "tuo",
+      "he": "that (illative)"
+     },
+     {
+      "w": "sänkyyn",
+      "p": ".",
+      "base": "sänky",
+      "he": "bed (illative)"
+     }
+    ]
+   },
+   {
+    "start": 535.84,
+    "end": 537.84,
+    "fi": "Oh, oh, mitä?",
+    "he": "Oh, oh, what?",
+    "std": "Oh, oh, mitä?",
+    "words": [
+     {
+      "w": "Oh",
+      "p": ",",
+      "base": "oh",
+      "he": "oh"
+     },
+     {
+      "w": "oh",
+      "p": ",",
+      "base": "oh",
+      "he": "oh"
+     },
+     {
+      "w": "mitä",
+      "p": "?",
+      "base": "mitä",
+      "he": "what"
+     }
+    ]
+   },
+   {
+    "start": 537.84,
+    "end": 538.84,
+    "fi": "Oletko se sinä?",
+    "he": "Is that you?",
+    "std": "Oletko se sinä?",
+    "words": [
+     {
+      "w": "Oletko",
+      "p": "",
+      "base": "olla",
+      "he": "are"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "sinä",
+      "p": "?",
+      "base": "sinä",
+      "he": "you"
+     }
+    ]
+   },
+   {
+    "start": 538.84,
+    "end": 540.84,
+    "fi": "Onks se kenties toi?",
+    "he": "Is that perhaps that one?",
+    "std": "Onko se kenties tuo?",
+    "words": [
+     {
+      "w": "Onks",
+      "p": "",
+      "base": "olla",
+      "he": "is (is it? + -ks)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "kenties",
+      "p": "",
+      "base": "kenties",
+      "he": "perhaps"
+     },
+     {
+      "w": "toi",
+      "p": "?",
+      "base": "tuo",
+      "he": "that"
+     }
+    ]
+   },
+   {
+    "start": 540.84,
+    "end": 542.84,
+    "fi": "Menee puhelin kädessä täällä.",
+    "he": "Walking with a phone in hand here.",
+    "std": "Menee puhelin kädessä täällä.",
+    "words": [
+     {
+      "w": "Menee",
+      "p": "",
+      "base": "mennä",
+      "he": "goes"
+     },
+     {
+      "w": "puhelin",
+      "p": "",
+      "base": "puhelin",
+      "he": "phone"
+     },
+     {
+      "w": "kädessä",
+      "p": "",
+      "base": "käsi",
+      "he": "in hand (inessive)"
+     },
+     {
+      "w": "täällä",
+      "p": ".",
+      "base": "täällä",
+      "he": "here"
+     }
+    ]
+   },
+   {
+    "start": 542.84,
+    "end": 543.84,
+    "fi": "Slim Jim.",
+    "he": "Slim Jim.",
+    "std": "Slim Jim.",
+    "words": [
+     {
+      "w": "Slim",
+      "p": "",
+      "base": "Slim",
+      "he": "Slim"
+     },
+     {
+      "w": "Jim",
+      "p": ".",
+      "base": "Jim",
+      "he": "Jim"
+     }
+    ]
+   },
+   {
+    "start": 543.84,
+    "end": 550.22,
+    "fi": "Lol. See ya.",
+    "he": "Lol. See ya.",
+    "std": "Lol. See ya.",
+    "words": [
+     {
+      "w": "Lol",
+      "p": ".",
+      "base": "Lol",
+      "he": "Lol"
+     },
+     {
+      "w": "See",
+      "p": "",
+      "base": "See",
+      "he": "See"
+     },
+     {
+      "w": "ya",
+      "p": ".",
+      "base": "ya",
+      "he": "ya"
+     }
+    ]
+   },
+   {
+    "start": 550.22,
+    "end": 553.47,
+    "fi": "Easy.",
+    "he": "Easy.",
+    "std": "Easy.",
+    "words": [
+     {
+      "w": "Easy",
+      "p": ".",
+      "base": "Easy",
+      "he": "Easy"
+     }
+    ]
+   },
+   {
+    "start": 553.47,
+    "end": 555.47,
+    "fi": "Pakoputki.",
+    "he": "Exhaust pipe.",
+    "std": "Pakoputki.",
+    "words": [
+     {
+      "w": "Pakoputki",
+      "p": ".",
+      "base": "pakoputki",
+      "he": "exhaust pipe"
+     }
+    ]
+   },
+   {
+    "start": 555.47,
+    "end": 557.47,
+    "fi": "Joku vitun kamina, en mä tiiä.",
+    "he": "Some fucking stove, I don't know.",
+    "std": "Joku vitun kamina, en minä tiedä.",
+    "words": [
+     {
+      "w": "Joku",
+      "p": "",
+      "base": "joku",
+      "he": "some"
+     },
+     {
+      "w": "vitun",
+      "p": "",
+      "base": "vitun",
+      "he": "fucking"
+     },
+     {
+      "w": "kamina",
+      "p": ",",
+      "base": "kamina",
+      "he": "stove"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "don't (1st person singular negative)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "tiiä",
+      "p": ".",
+      "base": "tietää",
+      "he": "know (colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 557.47,
+    "end": 559.47,
+    "fi": "Se on vitun mortari, 120-millinen.",
+    "he": "It's a fucking mortar, 120mm.",
+    "std": "Se on vitun mortari, 120-millinen.",
+    "words": [
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "vitun",
+      "p": "",
+      "base": "vitun",
+      "he": "fucking"
+     },
+     {
+      "w": "mortari",
+      "p": ",",
+      "base": "mortari",
+      "he": "mortar"
+     },
+     {
+      "w": "120-millinen",
+      "p": ".",
+      "base": "120-millinen",
+      "he": "120-millimeter"
+     }
+    ]
+   },
+   {
+    "start": 559.47,
+    "end": 561.47,
+    "fi": "Äsken on ampu, näittääks?",
+    "he": "It shot just now, look?",
+    "std": "Äsken on ampunut, näyttääkö?",
+    "words": [
+     {
+      "w": "Äsken",
+      "p": "",
+      "base": "äsken",
+      "he": "just now"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has"
+     },
+     {
+      "w": "ampu",
+      "p": ",",
+      "base": "ampua",
+      "he": "shot (past participle)"
+     },
+     {
+      "w": "näittääks",
+      "p": "?",
+      "base": "näyttää",
+      "he": "does it look? (+ -ks)"
+     }
+    ]
+   },
+   {
+    "start": 561.47,
+    "end": 562.47,
+    "fi": "Pfff.",
+    "he": "Pfff.",
+    "std": "Pfff.",
+    "words": [
+     {
+      "w": "Pfff",
+      "p": ".",
+      "base": "pfff",
+      "he": "pfff"
+     }
+    ]
+   },
+   {
+    "start": 562.47,
+    "end": 564.47,
+    "fi": "Tulikomentoja!",
+    "he": "Fire commands!",
+    "std": "Tulikomentoja!",
+    "words": [
+     {
+      "w": "Tulikomentoja",
+      "p": "!",
+      "base": "tulikomento",
+      "he": "fire commands (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 564.47,
+    "end": 565.47,
+    "fi": "Siitä niin. Pfff.",
+    "he": "There you go. Pfff.",
+    "std": "Siitä niin. Pfff.",
+    "words": [
+     {
+      "w": "Siitä",
+      "p": "",
+      "base": "se",
+      "he": "from there (elative)"
+     },
+     {
+      "w": "niin",
+      "p": ".",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "Pfff",
+      "p": ".",
+      "base": "pfff",
+      "he": "pfff"
+     }
+    ]
+   },
+   {
+    "start": 565.47,
+    "end": 567.47,
+    "fi": "Ja haitosarja!",
+    "he": "And a bunch of nonsense!",
+    "std": "Ja haitosarja!",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "haitosarja",
+      "p": "!",
+      "base": "haitosarja",
+      "he": "bunch of nonsense"
+     }
+    ]
+   },
+   {
+    "start": 567.47,
+    "end": 569.47,
+    "fi": "Kummiolentoja!",
+    "he": "Ghost creatures!",
+    "std": "Kummiolentoja!",
+    "words": [
+     {
+      "w": "Kummiolentoja",
+      "p": "!",
+      "base": "kummiolento",
+      "he": "ghost creatures (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 569.47,
+    "end": 575.41,
+    "fi": "Hei anteeks, voitteks te avaa ton portin?",
+    "he": "Hey sorry, can you open that gate?",
+    "std": "Hei anteeksi, voitteko te avata ton portin?",
+    "words": [
+     {
+      "w": "Hei",
+      "p": "",
+      "base": "hei",
+      "he": "hey"
+     },
+     {
+      "w": "anteeks",
+      "p": ",",
+      "base": "anteeksi",
+      "he": "sorry"
+     },
+     {
+      "w": "voitteks",
+      "p": "",
+      "base": "voida",
+      "he": "can you (plural/formal + -ks)"
+     },
+     {
+      "w": "te",
+      "p": "",
+      "base": "sinä",
+      "he": "you (plural/formal)"
+     },
+     {
+      "w": "avaa",
+      "p": "",
+      "base": "avata",
+      "he": "to open"
+     },
+     {
+      "w": "ton",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial ton)"
+     },
+     {
+      "w": "portin",
+      "p": "?",
+      "base": "portti",
+      "he": "gate (genitive)"
+     }
+    ]
+   },
+   {
+    "start": 575.41,
+    "end": 579.26,
+    "fi": "Never mind, I got it.",
+    "he": "Never mind, I got it.",
+    "std": "Never mind, I got it.",
+    "words": [
+     {
+      "w": "Never",
+      "p": "",
+      "base": "Never",
+      "he": "Never"
+     },
+     {
+      "w": "mind",
+      "p": ",",
+      "base": "mind",
+      "he": "mind"
+     },
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "got",
+      "p": "",
+      "base": "got",
+      "he": "got"
+     },
+     {
+      "w": "it",
+      "p": ".",
+      "base": "it",
+      "he": "it"
+     }
+    ]
+   },
+   {
+    "start": 579.26,
+    "end": 582.26,
+    "fi": "Joo, mä tulin mun huumehiin hakemaan!",
+    "he": "Yeah, I came to get my drugs!",
+    "std": "Joo, minä tulin minun huumeisiini hakemaan!",
+    "words": [
+     {
+      "w": "Joo",
+      "p": ",",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "tulin",
+      "p": "",
+      "base": "tulla",
+      "he": "came"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial mun)"
+     },
+     {
+      "w": "huumehiin",
+      "p": "",
+      "base": "huume",
+      "he": "drugs (illative plural, colloquial huumehiin)"
+     },
+     {
+      "w": "hakemaan",
+      "p": "!",
+      "base": "hakemaan",
+      "he": "to fetch (illative)"
+     }
+    ]
+   },
+   {
+    "start": 582.26,
+    "end": 583.26,
+    "fi": "Jihu.",
+    "he": "Woohoo.",
+    "std": "Jihu.",
+    "words": [
+     {
+      "w": "Jihu",
+      "p": ".",
+      "base": "jihu",
+      "he": "woohoo"
+     }
+    ]
+   },
+   {
+    "start": 583.26,
+    "end": 591.78,
+    "fi": "Tässä on oikeesti tosi vaikeet ottaa selville, kuka ampuu ja mist väliltä.",
+    "he": "It's really damn hard to figure out who is shooting and from what direction.",
+    "std": "Tässä on oikeesti tosi vaikeeta ottaa selville, kuka ampuu ja mistä väliltä.",
+    "words": [
+     {
+      "w": "Tässä",
+      "p": "",
+      "base": "tämä",
+      "he": "here (inessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "oikeesti",
+      "p": "",
+      "base": "oikeesti",
+      "he": "really"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "vaikeet",
+      "p": "",
+      "base": "vaikea",
+      "he": "hard (colloquial vaikeet)"
+     },
+     {
+      "w": "ottaa",
+      "p": "",
+      "base": "ottaa",
+      "he": "to take"
+     },
+     {
+      "w": "selville",
+      "p": ",",
+      "base": "selville",
+      "he": "out"
+     },
+     {
+      "w": "kuka",
+      "p": "",
+      "base": "kuka",
+      "he": "who"
+     },
+     {
+      "w": "ampuu",
+      "p": "",
+      "base": "ampua",
+      "he": "shoots"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "mist",
+      "p": "",
+      "base": "mikä",
+      "he": "what (colloquial mist)"
+     },
+     {
+      "w": "väliltä",
+      "p": ".",
+      "base": "väli",
+      "he": "between/direction (ablative)"
+     }
+    ]
+   },
+   {
+    "start": 591.78,
+    "end": 592.78,
+    "fi": "Propane?",
+    "he": "Propane?",
+    "std": "Propane?",
+    "words": [
+     {
+      "w": "Propane",
+      "p": "?",
+      "base": "Propane",
+      "he": "Propane"
+     }
+    ]
+   },
+   {
+    "start": 592.78,
+    "end": 597.44,
+    "fi": "Onks se basuurin muka?",
+    "he": "Is it supposed to be Basuur's?",
+    "std": "Onko se basuurin muka?",
+    "words": [
+     {
+      "w": "Onks",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "basuurin",
+      "p": "",
+      "base": "basuuri",
+      "he": "Basuur's (genitive)"
+     },
+     {
+      "w": "muka",
+      "p": "?",
+      "base": "muka",
+      "he": "supposedly"
+     }
+    ]
+   },
+   {
+    "start": 597.44,
+    "end": 598.44,
+    "fi": "No niin, sitä minäkin.",
+    "he": "Well yeah, me too.",
+    "std": "No niin, sitä minäkin.",
+    "words": [
+     {
+      "w": "No",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "niin",
+      "p": ",",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "sitä",
+      "p": "",
+      "base": "se",
+      "he": "that (partitive)"
+     },
+     {
+      "w": "minäkin",
+      "p": ".",
+      "base": "minä",
+      "he": "I (+ -kin)"
+     }
+    ]
+   },
+   {
+    "start": 598.44,
+    "end": 605.05,
+    "fi": "Laurat vähenee.",
+    "he": "Lauras are decreasing.",
+    "std": "Laurat vähenee.",
+    "words": [
+     {
+      "w": "Laurat",
+      "p": "",
+      "base": "Laura",
+      "he": "Lauras (nominative plural)"
+     },
+     {
+      "w": "vähenee",
+      "p": ".",
+      "base": "vähentyä",
+      "he": "decrease"
+     }
+    ]
+   },
+   {
+    "start": 605.05,
+    "end": 614.87,
+    "fi": "Mut täytyy samalla varmaan käydä kattomassa, että missä ne huumeet on, koska kohta tulee bollarit.",
+    "he": "But I probably need to go check at the same time where those drugs are, because cops are coming soon.",
+    "std": "Mutta täytyy samalla varmaan käydä katsomassa, että missä ne huumeet on, koska kohta tulee poliisit.",
+    "words": [
+     {
+      "w": "Mut",
+      "p": "",
+      "base": "mutta",
+      "he": "but (colloquial mut)"
+     },
+     {
+      "w": "täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "samalla",
+      "p": "",
+      "base": "samalla",
+      "he": "at the same time"
+     },
+     {
+      "w": "varmaan",
+      "p": "",
+      "base": "varmaan",
+      "he": "probably"
+     },
+     {
+      "w": "käydä",
+      "p": "",
+      "base": "käydä",
+      "he": "to visit"
+     },
+     {
+      "w": "kattomassa",
+      "p": ",",
+      "base": "katsoa",
+      "he": "to look (colloquial kattomassa)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "missä",
+      "p": "",
+      "base": "missä",
+      "he": "where"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "se",
+      "he": "they (colloquial ne)"
+     },
+     {
+      "w": "huumeet",
+      "p": "",
+      "base": "huume",
+      "he": "drugs (nominative plural)"
+     },
+     {
+      "w": "on",
+      "p": ",",
+      "base": "olla",
+      "he": "are"
+     },
+     {
+      "w": "koska",
+      "p": "",
+      "base": "koska",
+      "he": "because"
+     },
+     {
+      "w": "kohta",
+      "p": "",
+      "base": "kohta",
+      "he": "soon"
+     },
+     {
+      "w": "tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "comes"
+     },
+     {
+      "w": "bollarit",
+      "p": ".",
+      "base": "bollari",
+      "he": "cops (slang, nominative plural)"
+     }
+    ]
+   },
+   {
+    "start": 614.87,
+    "end": 616.87,
+    "fi": "Explosivos!",
+    "he": "Explosivos!",
+    "std": "Explosivos!",
+    "words": [
+     {
+      "w": "Explosivos",
+      "p": "!",
+      "base": "Explosivos",
+      "he": "Explosivos"
+     }
+    ]
+   },
+   {
+    "start": 616.87,
+    "end": 617.87,
+    "fi": "Stickybaum?",
+    "he": "Stickybaum?",
+    "std": "Stickybaum?",
+    "words": [
+     {
+      "w": "Stickybaum",
+      "p": "?",
+      "base": "Stickybaum",
+      "he": "Stickybaum"
+     }
+    ]
+   },
+   {
+    "start": 617.87,
+    "end": 618.87,
+    "fi": "Onko tämä kenties...",
+    "he": "Is this perhaps...",
+    "std": "Onko tämä kenties...",
+    "words": [
+     {
+      "w": "Onko",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "kenties",
+      "p": "...",
+      "base": "kenties",
+      "he": "perhaps"
+     }
+    ]
+   },
+   {
+    "start": 619.87,
+    "end": 620.87,
+    "fi": "Kertasinko?",
+    "he": "Did I review/repeat?",
+    "std": "Kertasinko?",
+    "words": [
+     {
+      "w": "Kertasinko",
+      "p": "?",
+      "base": "kerrata",
+      "he": "did I review (1st person singular past)"
+     }
+    ]
+   },
+   {
+    "start": 620.87,
+    "end": 621.87,
+    "fi": "Anyway.",
+    "he": "Anyway.",
+    "std": "Anyway.",
+    "words": [
+     {
+      "w": "Anyway",
+      "p": ".",
+      "base": "Anyway",
+      "he": "Anyway"
+     }
+    ]
+   },
+   {
+    "start": 621.87,
+    "end": 623.87,
+    "fi": "Launu viisi tuhoa!",
+    "he": "Squad five destroy!",
+    "std": "Launu viisi tuhoa!",
+    "words": [
+     {
+      "w": "Launu",
+      "p": "",
+      "base": "launu",
+      "he": "squad (likely typo for ryhmä)"
+     },
+     {
+      "w": "viisi",
+      "p": "",
+      "base": "viisi",
+      "he": "five"
+     },
+     {
+      "w": "tuhoa",
+      "p": "!",
+      "base": "tuho",
+      "he": "destroy / destruction (imperative)"
+     }
+    ]
+   },
+   {
+    "start": 623.87,
+    "end": 627.47,
+    "fi": "Se on ladattava!",
+    "he": "It's rechargeable!",
+    "std": "Se on ladattava!",
+    "words": [
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "ladattava",
+      "p": "!",
+      "base": "ladattava",
+      "he": "rechargeable"
+     }
+    ]
+   },
+   {
+    "start": 627.47,
+    "end": 628.47,
+    "fi": "What the fuck!",
+    "he": "What the fuck!",
+    "std": "What the fuck!",
+    "words": [
+     {
+      "w": "What",
+      "p": "",
+      "base": "What",
+      "he": "What"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "fuck",
+      "p": "!",
+      "base": "fuck",
+      "he": "fuck"
+     }
+    ]
+   },
+   {
+    "start": 628.47,
+    "end": 631.47,
+    "fi": "Fun detected. Skoudet tuli paikalle.",
+    "he": "Fun detected. The cops arrived.",
+    "std": "Hauskaa havaittu. Poliisit tulivat paikalle.",
+    "words": [
+     {
+      "w": "Fun",
+      "p": "",
+      "base": "Fun",
+      "he": "Fun"
+     },
+     {
+      "w": "detected",
+      "p": ".",
+      "base": "detected",
+      "he": "detected"
+     },
+     {
+      "w": "Skoudet",
+      "p": "",
+      "base": "skoude",
+      "he": "cops (colloquial, plural)"
+     },
+     {
+      "w": "tuli",
+      "p": "",
+      "base": "tulla",
+      "he": "arrived (past tense)"
+     },
+     {
+      "w": "paikalle",
+      "p": ".",
+      "base": "paikka",
+      "he": "to the scene (illative)"
+     }
+    ]
+   },
+   {
+    "start": 631.47,
+    "end": 632.47,
+    "fi": "Oh shit, nyt lähtee.",
+    "he": "Oh shit, here we go.",
+    "std": "Oh shit, nyt lähtee.",
+    "words": [
+     {
+      "w": "Oh",
+      "p": "",
+      "base": "Oh",
+      "he": "Oh"
+     },
+     {
+      "w": "shit",
+      "p": ",",
+      "base": "shit",
+      "he": "shit"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "lähtee",
+      "p": ".",
+      "base": "lähteä",
+      "he": "off we go"
+     }
+    ]
+   },
+   {
+    "start": 636.47,
+    "end": 638.47,
+    "fi": "Mä halusin jotain tavaraa, et täst on mitään jää...",
+    "he": "I wanted some stuff, so that there's anything left...",
+    "std": "Minä halusin jotain tavaraa, että tästä on mitään jäljellä...",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "halusin",
+      "p": "",
+      "base": "haluta",
+      "he": "wanted (past tense)"
+     },
+     {
+      "w": "jotain",
+      "p": "",
+      "base": "jokin",
+      "he": "something (partitive)"
+     },
+     {
+      "w": "tavaraa",
+      "p": ",",
+      "base": "tavara",
+      "he": "stuff (partitive)"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "täst",
+      "p": "",
+      "base": "tämä",
+      "he": "from this (elative, colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "mitään",
+      "p": "",
+      "base": "mikään",
+      "he": "anything (partitive)"
+     },
+     {
+      "w": "jää",
+      "p": "...",
+      "base": "jäädä",
+      "he": "left"
+     }
+    ]
+   },
+   {
+    "start": 638.47,
+    "end": 641.47,
+    "fi": "Mitkä on, kukaan vittu satanan pullukka sielt nyt tulee?",
+    "he": "[unclear transcription] What the hell, who the fuck is coming here now?",
+    "std": "Mitkä on, kukaan vittu saatanan pullukka sieltä nyt tulee?",
+    "words": [
+     {
+      "w": "Mitkä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (plural nominative)"
+     },
+     {
+      "w": "on",
+      "p": ",",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "kukaan",
+      "p": "",
+      "base": "kukaan",
+      "he": "anyone"
+     },
+     {
+      "w": "vittu",
+      "p": "",
+      "base": "vittu",
+      "he": "fuck"
+     },
+     {
+      "w": "satanan",
+      "p": "",
+      "base": "saatanan",
+      "he": "damn (genitive)"
+     },
+     {
+      "w": "pullukka",
+      "p": "",
+      "base": "pullukka",
+      "he": "chubby person"
+     },
+     {
+      "w": "sielt",
+      "p": "",
+      "base": "sieltä",
+      "he": "from there"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "tulee",
+      "p": "?",
+      "base": "tulla",
+      "he": "is coming"
+     }
+    ]
+   },
+   {
+    "start": 644.3,
+    "end": 645.3,
+    "fi": "Moikka!",
+    "he": "Hi!",
+    "std": "Moikka!",
+    "words": [
+     {
+      "w": "Moikka",
+      "p": "!",
+      "base": "moikka",
+      "he": "hi"
+     }
+    ]
+   },
+   {
+    "start": 645.3,
+    "end": 647.3,
+    "fi": "Kupperskeikkaa sinne.",
+    "he": "Greetings there.",
+    "std": "Tervehdys sinne.",
+    "words": [
+     {
+      "w": "Kupperskeikkaa",
+      "p": "",
+      "base": "kupperskeikka",
+      "he": "somersault / greetings (slang)"
+     },
+     {
+      "w": "sinne",
+      "p": ".",
+      "base": "sinne",
+      "he": "there"
+     }
+    ]
+   },
+   {
+    "start": 647.3,
+    "end": 651.21,
+    "fi": "Oh shit!",
+    "he": "Oh shit!",
+    "std": "Oh shit!",
+    "words": [
+     {
+      "w": "Oh",
+      "p": "",
+      "base": "Oh",
+      "he": "Oh"
+     },
+     {
+      "w": "shit",
+      "p": "!",
+      "base": "shit",
+      "he": "shit"
+     }
+    ]
+   },
+   {
+    "start": 651.21,
+    "end": 654.46,
+    "fi": "Can't kill em!",
+    "he": "Can't kill 'em!",
+    "std": "Can't kill 'em!",
+    "words": [
+     {
+      "w": "Can't",
+      "p": "",
+      "base": "Can't",
+      "he": "Can't"
+     },
+     {
+      "w": "kill",
+      "p": "",
+      "base": "kill",
+      "he": "kill"
+     },
+     {
+      "w": "em",
+      "p": "!",
+      "base": "em",
+      "he": "em"
+     }
+    ]
+   },
+   {
+    "start": 655.46,
+    "end": 657.46,
+    "fi": "Mul on viis tähtää!",
+    "he": "I've got five stars!",
+    "std": "Minulla on viisi tähteä!",
+    "words": [
+     {
+      "w": "Mul",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial adessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "have"
+     },
+     {
+      "w": "viis",
+      "p": "",
+      "base": "viisi",
+      "he": "five"
+     },
+     {
+      "w": "tähtää",
+      "p": "!",
+      "base": "tähti",
+      "he": "stars (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 657.46,
+    "end": 667.42,
+    "fi": "Siin ois rahaa.",
+    "he": "There's money.",
+    "std": "Siinä olisi rahaa.",
+    "words": [
+     {
+      "w": "Siin",
+      "p": "",
+      "base": "se",
+      "he": "there (inessive, colloquial)"
+     },
+     {
+      "w": "ois",
+      "p": "",
+      "base": "olla",
+      "he": "would be (conditional)"
+     },
+     {
+      "w": "rahaa",
+      "p": ".",
+      "base": "raha",
+      "he": "money (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 667.42,
+    "end": 669.42,
+    "fi": "Tonni kolmesataa!",
+    "he": "Thirteen hundred!",
+    "std": "Tonni kolmesataa!",
+    "words": [
+     {
+      "w": "Tonni",
+      "p": "",
+      "base": "tonni",
+      "he": "grand (thousand)"
+     },
+     {
+      "w": "kolmesataa",
+      "p": "!",
+      "base": "kolmesataa",
+      "he": "three hundred"
+     }
+    ]
+   },
+   {
+    "start": 669.42,
+    "end": 671.42,
+    "fi": "Okei, aika haihtua!",
+    "he": "Okay, time to vanish!",
+    "std": "Okei, aika haihtua!",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "aika",
+      "p": "",
+      "base": "aika",
+      "he": "time"
+     },
+     {
+      "w": "haihtua",
+      "p": "!",
+      "base": "haihtua",
+      "he": "to vanish"
+     }
+    ]
+   },
+   {
+    "start": 672.42,
+    "end": 673.42,
+    "fi": "Go, go, go!",
+    "he": "Go, go, go!",
+    "std": "Go, go, go!",
+    "words": [
+     {
+      "w": "Go",
+      "p": ",",
+      "base": "Go",
+      "he": "Go"
+     },
+     {
+      "w": "go",
+      "p": ",",
+      "base": "go",
+      "he": "go"
+     },
+     {
+      "w": "go",
+      "p": "!",
+      "base": "go",
+      "he": "go"
+     }
+    ]
+   },
+   {
+    "start": 673.42,
+    "end": 676.42,
+    "fi": "Jätkät, musta tuntuu, että me tullaan tarvii enemmän ku Pay and Spray!",
+    "he": "Guys, I feel like we're gonna need more than Pay and Spray!",
+    "std": "Jätkät, minusta tuntuu, että me tullaan tarvitsemaan enemmän kuin Pay and Spray!",
+    "words": [
+     {
+      "w": "Jätkät",
+      "p": ",",
+      "base": "jätkä",
+      "he": "guys (plural partitive)"
+     },
+     {
+      "w": "musta",
+      "p": "",
+      "base": "minä",
+      "he": "I (elative, colloquial)"
+     },
+     {
+      "w": "tuntuu",
+      "p": ",",
+      "base": "tuntua",
+      "he": "feels"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "me",
+      "p": "",
+      "base": "minä",
+      "he": "we"
+     },
+     {
+      "w": "tullaan",
+      "p": "",
+      "base": "tulla",
+      "he": "are going to"
+     },
+     {
+      "w": "tarvii",
+      "p": "",
+      "base": "tarvita",
+      "he": "need (colloquial participle)"
+     },
+     {
+      "w": "enemmän",
+      "p": "",
+      "base": "enemmän",
+      "he": "more"
+     },
+     {
+      "w": "ku",
+      "p": "",
+      "base": "kuin",
+      "he": "than (colloquial)"
+     },
+     {
+      "w": "Pay",
+      "p": "",
+      "base": "Pay",
+      "he": "Pay"
+     },
+     {
+      "w": "and",
+      "p": "",
+      "base": "and",
+      "he": "and"
+     },
+     {
+      "w": "Spray",
+      "p": "!",
+      "base": "Spray",
+      "he": "Spray"
+     }
+    ]
+   },
+   {
+    "start": 676.42,
+    "end": 680.42,
+    "fi": "Okei, nyt tarvitaan joku erittäin huikea piilopaikka.",
+    "he": "Okay, now we need some extremely awesome hiding spot.",
+    "std": "Okei, nyt tarvitaan joku erittäin huikea piilopaikka.",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "tarvitaan",
+      "p": "",
+      "base": "tarvita",
+      "he": "is needed (passive)"
+     },
+     {
+      "w": "joku",
+      "p": "",
+      "base": "joku",
+      "he": "some"
+     },
+     {
+      "w": "erittäin",
+      "p": "",
+      "base": "erittäin",
+      "he": "extremely"
+     },
+     {
+      "w": "huikea",
+      "p": "",
+      "base": "huikea",
+      "he": "awesome"
+     },
+     {
+      "w": "piilopaikka",
+      "p": ".",
+      "base": "piilopaikka",
+      "he": "hiding spot"
+     }
+    ]
+   },
+   {
+    "start": 680.42,
+    "end": 683.42,
+    "fi": "Tuntuu, että me mennään Wild Hog Pointista etelään vielä kauemmas.",
+    "he": "Feels like we're going even further south from Wild Hog Point.",
+    "std": "Tuntuu, että me mennään Wild Hog Pointista etelään vielä kauemmas.",
+    "words": [
+     {
+      "w": "Tuntuu",
+      "p": ",",
+      "base": "tuntua",
+      "he": "it feels"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "me",
+      "p": "",
+      "base": "minä",
+      "he": "we"
+     },
+     {
+      "w": "mennään",
+      "p": "",
+      "base": "mennä",
+      "he": "are going (colloquial)"
+     },
+     {
+      "w": "Wild",
+      "p": "",
+      "base": "Wild",
+      "he": "Wild"
+     },
+     {
+      "w": "Hog",
+      "p": "",
+      "base": "Hog",
+      "he": "Hog"
+     },
+     {
+      "w": "Pointista",
+      "p": "",
+      "base": "Point",
+      "he": "Point (elative)"
+     },
+     {
+      "w": "etelään",
+      "p": "",
+      "base": "etelä",
+      "he": "south (illative)"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "even"
+     },
+     {
+      "w": "kauemmas",
+      "p": ".",
+      "base": "kauemmas",
+      "he": "further"
+     }
+    ]
+   },
+   {
+    "start": 683.42,
+    "end": 686.42,
+    "fi": "Täst tulee Giga Getaway.",
+    "he": "This is gonna be a Giga Getaway.",
+    "std": "Tästä tulee Giga Getaway.",
+    "words": [
+     {
+      "w": "Täst",
+      "p": "",
+      "base": "tämä",
+      "he": "from this (elative, colloquial)"
+     },
+     {
+      "w": "tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "becomes / will be"
+     },
+     {
+      "w": "Giga",
+      "p": "",
+      "base": "Giga",
+      "he": "Giga"
+     },
+     {
+      "w": "Getaway",
+      "p": ".",
+      "base": "Getaway",
+      "he": "Getaway"
+     }
+    ]
+   },
+   {
+    "start": 686.42,
+    "end": 688.42,
+    "fi": "Tässä on ihan hyvä, rauskiparkki. Kato.",
+    "he": "Here's a pretty good parking spot. Look.",
+    "std": "Tässä on ihan hyvä rauskiparkki. Kato.",
+    "words": [
+     {
+      "w": "Tässä",
+      "p": "",
+      "base": "tässä",
+      "he": "here"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "quite"
+     },
+     {
+      "w": "hyvä",
+      "p": ",",
+      "base": "hyvä",
+      "he": "good"
+     },
+     {
+      "w": "rauskiparkki",
+      "p": ".",
+      "base": "rauskiparkki",
+      "he": "parking spot (slang)"
+     },
+     {
+      "w": "Kato",
+      "p": ".",
+      "base": "katsoa",
+      "he": "look (colloquial imperative)"
+     }
+    ]
+   },
+   {
+    "start": 688.42,
+    "end": 692.49,
+    "fi": "Sorry, I need this, bye.",
+    "he": "Sorry, I need this, bye.",
+    "std": "Sorry, I need this, bye.",
+    "words": [
+     {
+      "w": "Sorry",
+      "p": ",",
+      "base": "Sorry",
+      "he": "Sorry"
+     },
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "need",
+      "p": "",
+      "base": "need",
+      "he": "need"
+     },
+     {
+      "w": "this",
+      "p": ",",
+      "base": "this",
+      "he": "this"
+     },
+     {
+      "w": "bye",
+      "p": ".",
+      "base": "bye",
+      "he": "bye"
+     }
+    ]
+   },
+   {
+    "start": 692.49,
+    "end": 695.49,
+    "fi": "Mun täytyy vaihtaa mun ulkonäkö ja mun täytyy vaihtaa mun vaatteet.",
+    "he": "I need to change my appearance and I need to change my clothes.",
+    "std": "Minun täytyy vaihtaa ulkonäköni ja minun täytyy vaihtaa vaatteeni.",
+    "words": [
+     {
+      "w": "Mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial genitive)"
+     },
+     {
+      "w": "täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "vaihtaa",
+      "p": "",
+      "base": "vaihtaa",
+      "he": "to change"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial genitive)"
+     },
+     {
+      "w": "ulkonäkö",
+      "p": "",
+      "base": "ulkonäkö",
+      "he": "appearance"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial genitive)"
+     },
+     {
+      "w": "täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "vaihtaa",
+      "p": "",
+      "base": "vaihtaa",
+      "he": "to change"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial genitive)"
+     },
+     {
+      "w": "vaatteet",
+      "p": ".",
+      "base": "vaate",
+      "he": "clothes (plural partitive/genitive)"
+     }
+    ]
+   },
+   {
+    "start": 695.49,
+    "end": 697.49,
+    "fi": "Please kerro mulle, et tää...",
+    "he": "Please tell me that this...",
+    "std": "Please kerro mulle, että tämä...",
+    "words": [
+     {
+      "w": "Please",
+      "p": "",
+      "base": "Please",
+      "he": "Please"
+     },
+     {
+      "w": "kerro",
+      "p": "",
+      "base": "kertoa",
+      "he": "tell (imperative)"
+     },
+     {
+      "w": "mulle",
+      "p": ",",
+      "base": "minä",
+      "he": "me (allative, colloquial)"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "tää",
+      "p": "...",
+      "base": "tämä",
+      "he": "this"
+     }
+    ]
+   },
+   {
+    "start": 698.49,
+    "end": 700.49,
+    "fi": "National Coast Guard!",
+    "he": "National Coast Guard!",
+    "std": "National Coast Guard!",
+    "words": [
+     {
+      "w": "National",
+      "p": "",
+      "base": "National",
+      "he": "National"
+     },
+     {
+      "w": "Coast",
+      "p": "",
+      "base": "Coast",
+      "he": "Coast"
+     },
+     {
+      "w": "Guard",
+      "p": "!",
+      "base": "Guard",
+      "he": "Guard"
+     }
+    ]
+   },
+   {
+    "start": 700.49,
+    "end": 702.49,
+    "fi": "No ei nyt tänne ainakaan!",
+    "he": "Well not here at least!",
+    "std": "No ei nyt tänne ainakaan!",
+    "words": [
+     {
+      "w": "No",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "tänne",
+      "p": "",
+      "base": "tänne",
+      "he": "here"
+     },
+     {
+      "w": "ainakaan",
+      "p": "!",
+      "base": "ainakaan",
+      "he": "at least"
+     }
+    ]
+   },
+   {
+    "start": 703.49,
+    "end": 706.49,
+    "fi": "Mul on seitsemän sataa kaheksan kymppiä!",
+    "he": "I've got seven hundred eighty!",
+    "std": "Minulla on seitsemänsataa kahdeksankymmentä!",
+    "words": [
+     {
+      "w": "Mul",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial adessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "have"
+     },
+     {
+      "w": "seitsemän",
+      "p": "",
+      "base": "seitsemän",
+      "he": "seven"
+     },
+     {
+      "w": "sataa",
+      "p": "",
+      "base": "sataa",
+      "he": "hundred (partitive)"
+     },
+     {
+      "w": "kaheksan",
+      "p": "",
+      "base": "kahdeksan",
+      "he": "eight"
+     },
+     {
+      "w": "kymppiä",
+      "p": "!",
+      "base": "kymmenen",
+      "he": "tens (partitive, colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 706.49,
+    "end": 707.49,
+    "fi": "Vau, tää on surullista.",
+    "he": "Wow, this is sad.",
+    "std": "Vau, tämä on surullista.",
+    "words": [
+     {
+      "w": "Vau",
+      "p": ",",
+      "base": "vau",
+      "he": "wow"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "surullista",
+      "p": ".",
+      "base": "surullinen",
+      "he": "sad (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 707.49,
+    "end": 709.49,
+    "fi": "Mitä opimme? Rikos ei kannata.",
+    "he": "What did we learn? Crime doesn't pay.",
+    "std": "Mitä opimme? Rikos ei kannata.",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "opimme",
+      "p": "?",
+      "base": "oppia",
+      "he": "we learned (past tense)"
+     },
+     {
+      "w": "Rikos",
+      "p": "",
+      "base": "rikos",
+      "he": "crime"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "doesn't"
+     },
+     {
+      "w": "kannata",
+      "p": ".",
+      "base": "kannata",
+      "he": "pay"
+     }
+    ]
+   },
+   {
+    "start": 709.49,
+    "end": 712.49,
+    "fi": "Joo, mut siis hauskaa se oli. Mä olisin vaan toivonut, et se olis kans ollu silleen, et...",
+    "he": "Yeah, but I mean it was fun. I just would've wished that it would've also been like, that...",
+    "std": "Joo, mut siis hauskaa se oli. Mä olisin vaan toivonut, et se olis kans ollu silleen, et...",
+    "words": [
+     {
+      "w": "Joo",
+      "p": ",",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "mut",
+      "p": "",
+      "base": "mutta",
+      "he": "but (colloquial)"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "I mean"
+     },
+     {
+      "w": "hauskaa",
+      "p": "",
+      "base": "hauska",
+      "he": "fun (partitive)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "oli",
+      "p": ".",
+      "base": "olla",
+      "he": "was (past tense)"
+     },
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "olisin",
+      "p": "",
+      "base": "olla",
+      "he": "would have (conditional)"
+     },
+     {
+      "w": "vaan",
+      "p": "",
+      "base": "vaan",
+      "he": "just"
+     },
+     {
+      "w": "toivonut",
+      "p": ",",
+      "base": "toivoa",
+      "he": "wished (past participle)"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "että",
+      "he": "that (colloquial)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "olis",
+      "p": "",
+      "base": "olla",
+      "he": "would have (conditional colloquial)"
+     },
+     {
+      "w": "kans",
+      "p": "",
+      "base": "kanssa",
+      "he": "also (colloquial)"
+     },
+     {
+      "w": "ollu",
+      "p": "",
+      "base": "olla",
+      "he": "been (past participle)"
+     },
+     {
+      "w": "silleen",
+      "p": ",",
+      "base": "silleen",
+      "he": "like that"
+     },
+     {
+      "w": "et",
+      "p": "...",
+      "base": "että",
+      "he": "that"
+     }
+    ]
+   },
+   {
+    "start": 712.49,
+    "end": 713.49,
+    "fi": "Täst...",
+    "he": "This...",
+    "std": "Tästä...",
+    "words": [
+     {
+      "w": "Täst",
+      "p": "...",
+      "base": "tämä",
+      "he": "this (elative, colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 714.49,
+    "end": 716.49,
+    "fi": "Silleen vörttiin.",
+    "he": "Like that worth it.",
+    "std": "Silleen vörttiin.",
+    "words": [
+     {
+      "w": "Silleen",
+      "p": "",
+      "base": "silleen",
+      "he": "like that (colloquial)"
+     },
+     {
+      "w": "vörttiin",
+      "p": ".",
+      "base": "vörtti",
+      "he": "worth it (illative, slang)"
+     }
+    ]
+   },
+   {
+    "start": 717.49,
+    "end": 719.49,
+    "fi": "Okei, haista vittu. Okei.",
+    "he": "Okay, fuck off. Okay.",
+    "std": "Okei, haista vittu. Okei.",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "haista",
+      "p": "",
+      "base": "haista",
+      "he": "smell (imperative)"
+     },
+     {
+      "w": "vittu",
+      "p": ".",
+      "base": "vittu",
+      "he": "cunt (partitive)"
+     },
+     {
+      "w": "Okei",
+      "p": ".",
+      "base": "okei",
+      "he": "okay"
+     }
+    ]
+   },
+   {
+    "start": 720.49,
+    "end": 722.49,
+    "fi": "Okei, oo-okei.",
+    "he": "Okay, o-okay.",
+    "std": "Okei, okei.",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "oo-okei",
+      "p": ".",
+      "base": "okei",
+      "he": "okay (stuttered)"
+     }
+    ]
+   },
+   {
+    "start": 722.49,
+    "end": 732.17,
+    "fi": "Tänne kehä kolmonen, aina tukossa.",
+    "he": "Here Ring III, always jammed.",
+    "std": "Tänne kehä kolmonen, aina tukossa.",
+    "words": [
+     {
+      "w": "Tänne",
+      "p": "",
+      "base": "tänne",
+      "he": "here (to)"
+     },
+     {
+      "w": "kehä",
+      "p": "",
+      "base": "kehä",
+      "he": "ring"
+     },
+     {
+      "w": "kolmonen",
+      "p": ",",
+      "base": "kolmonen",
+      "he": "three"
+     },
+     {
+      "w": "aina",
+      "p": "",
+      "base": "aina",
+      "he": "always"
+     },
+     {
+      "w": "tukossa",
+      "p": ".",
+      "base": "tukossa",
+      "he": "jammed (inessive)"
+     }
+    ]
+   },
+   {
+    "start": 735.66,
+    "end": 736.66,
+    "fi": "Se krässös!",
+    "he": "It crashed!",
+    "std": "Se krässäs!",
+    "words": [
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "krässös",
+      "p": "!",
+      "base": "krässätä",
+      "he": "crashed (past tense, slang)"
+     }
+    ]
+   },
+   {
+    "start": 737.66,
+    "end": 738.66,
+    "fi": "Vittuu mua edestä.",
+    "he": "Get out of my way.",
+    "std": "Vittuun mua edestä.",
+    "words": [
+     {
+      "w": "Vittuu",
+      "p": "",
+      "base": "vittu",
+      "he": "out (illative, slang)"
+     },
+     {
+      "w": "mua",
+      "p": "",
+      "base": "minä",
+      "he": "me (partitive)"
+     },
+     {
+      "w": "edestä",
+      "p": ".",
+      "base": "edestä",
+      "he": "from in front of (elative)"
+     }
+    ]
+   },
+   {
+    "start": 739.66,
+    "end": 741.66,
+    "fi": "Vittu, ette ootte huonoja ajaa.",
+    "he": "Damn, you guys are bad at driving.",
+    "std": "Vittu, ette ootte huonoja ajaa.",
+    "words": [
+     {
+      "w": "Vittu",
+      "p": ",",
+      "base": "vittu",
+      "he": "damn"
+     },
+     {
+      "w": "ette",
+      "p": "",
+      "base": "että",
+      "he": "that (colloquial)"
+     },
+     {
+      "w": "ootte",
+      "p": "",
+      "base": "olla",
+      "he": "you are (colloquial present)"
+     },
+     {
+      "w": "huonoja",
+      "p": "",
+      "base": "huono",
+      "he": "bad (plural partitive)"
+     },
+     {
+      "w": "ajaa",
+      "p": ".",
+      "base": "ajaa",
+      "he": "to drive"
+     }
+    ]
+   },
+   {
+    "start": 741.66,
+    "end": 746.46,
+    "fi": "Hei, babe, babe. Meidän täytyy mennä, babe.",
+    "he": "Hey, babe, babe. We need to go, babe.",
+    "std": "Hei, babe, babe. Meidän täytyy mennä, babe.",
+    "words": [
+     {
+      "w": "Hei",
+      "p": ",",
+      "base": "hei",
+      "he": "hey"
+     },
+     {
+      "w": "babe",
+      "p": ",",
+      "base": "babe",
+      "he": "babe"
+     },
+     {
+      "w": "babe",
+      "p": ".",
+      "base": "babe",
+      "he": "babe"
+     },
+     {
+      "w": "Meidän",
+      "p": "",
+      "base": "minä",
+      "he": "our (genitive possessive)"
+     },
+     {
+      "w": "täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "mennä",
+      "p": ",",
+      "base": "mennä",
+      "he": "to go"
+     },
+     {
+      "w": "babe",
+      "p": ".",
+      "base": "babe",
+      "he": "babe"
+     }
+    ]
+   },
+   {
+    "start": 746.46,
+    "end": 747.46,
+    "fi": "Babe.",
+    "he": "Babe.",
+    "std": "Babe.",
+    "words": [
+     {
+      "w": "Babe",
+      "p": ".",
+      "base": "babe",
+      "he": "babe"
+     }
+    ]
+   },
+   {
+    "start": 748.46,
+    "end": 750.46,
+    "fi": "Nice, babe. Babe, nyt mennään, babe.",
+    "he": "Nice, babe. Babe, now we go, babe.",
+    "std": "Nice, babe. Babe, nyt mennään, babe.",
+    "words": [
+     {
+      "w": "Nice",
+      "p": ",",
+      "base": "nice",
+      "he": "nice"
+     },
+     {
+      "w": "babe",
+      "p": ".",
+      "base": "babe",
+      "he": "babe"
+     },
+     {
+      "w": "Babe",
+      "p": ",",
+      "base": "babe",
+      "he": "babe"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "mennään",
+      "p": ",",
+      "base": "mennä",
+      "he": "let's go (passive present)"
+     },
+     {
+      "w": "babe",
+      "p": ".",
+      "base": "babe",
+      "he": "babe"
+     }
+    ]
+   },
+   {
+    "start": 751.46,
+    "end": 756.42,
+    "fi": "Moro.",
+    "he": "Hi.",
+    "std": "Moro.",
+    "words": [
+     {
+      "w": "Moro",
+      "p": ".",
+      "base": "moro",
+      "he": "hi"
+     }
+    ]
+   },
+   {
+    "start": 756.42,
+    "end": 757.42,
+    "fi": "Nappi pohjaan!",
+    "he": "Pedal to the metal!",
+    "std": "Nappi pohjaan!",
+    "words": [
+     {
+      "w": "Nappi",
+      "p": "",
+      "base": "nappi",
+      "he": "button"
+     },
+     {
+      "w": "pohjaan",
+      "p": "!",
+      "base": "pohja",
+      "he": "to the bottom (illative)"
+     }
+    ]
+   },
+   {
+    "start": 757.42,
+    "end": 761.57,
+    "fi": "Holy moly, täällä oli...",
+    "he": "Holy moly, here was...",
+    "std": "Holy moly, täällä oli...",
+    "words": [
+     {
+      "w": "Holy",
+      "p": "",
+      "base": "holy",
+      "he": "holy"
+     },
+     {
+      "w": "moly",
+      "p": ",",
+      "base": "moly",
+      "he": "moly"
+     },
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "oli",
+      "p": "...",
+      "base": "olla",
+      "he": "was (past tense)"
+     }
+    ]
+   },
+   {
+    "start": 761.57,
+    "end": 764.57,
+    "fi": "Tupaa vitun täyneen. Meikä telaa, meikä telaa, meikä telaa, meikä telaa.",
+    "he": "Place fucking full. I roll, I roll, I roll, I roll.",
+    "std": "Tupaa vitun täyteen. Meikä telaa, meikä telaa, meikä telaa, meikä telaa.",
+    "words": [
+     {
+      "w": "Tupaa",
+      "p": "",
+      "base": "tupa",
+      "he": "place (partitive)"
+     },
+     {
+      "w": "vitun",
+      "p": "",
+      "base": "vittu",
+      "he": "fucking (genitive)"
+     },
+     {
+      "w": "täyneen",
+      "p": ".",
+      "base": "täyteen",
+      "he": "full (illative)"
+     },
+     {
+      "w": "Meikä",
+      "p": "",
+      "base": "meikä",
+      "he": "I (slang)"
+     },
+     {
+      "w": "telaa",
+      "p": ",",
+      "base": "telata",
+      "he": "roll / flatten (present tense)"
+     },
+     {
+      "w": "meikä",
+      "p": "",
+      "base": "meikä",
+      "he": "I (slang)"
+     },
+     {
+      "w": "telaa",
+      "p": ",",
+      "base": "telata",
+      "he": "roll / flatten (present tense)"
+     },
+     {
+      "w": "meikä",
+      "p": "",
+      "base": "meikä",
+      "he": "I (slang)"
+     },
+     {
+      "w": "telaa",
+      "p": ",",
+      "base": "telata",
+      "he": "roll / flatten (present tense)"
+     },
+     {
+      "w": "meikä",
+      "p": "",
+      "base": "meikä",
+      "he": "I (slang)"
+     },
+     {
+      "w": "telaa",
+      "p": ".",
+      "base": "telata",
+      "he": "roll / flatten (present tense)"
+     }
+    ]
+   },
+   {
+    "start": 764.57,
+    "end": 766.57,
+    "fi": "Nice.",
+    "he": "Nice.",
+    "std": "Nice.",
+    "words": [
+     {
+      "w": "Nice",
+      "p": ".",
+      "base": "nice",
+      "he": "nice"
+     }
+    ]
+   },
+   {
+    "start": 769.57,
+    "end": 771.57,
+    "fi": "Mä löysin tyki, babe. Babe.",
+    "he": "I found a gun, babe. Babe.",
+    "std": "Mä löysin tykin, babe. Babe.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "löysin",
+      "p": "",
+      "base": "löytää",
+      "he": "found (past tense)"
+     },
+     {
+      "w": "tyki",
+      "p": ",",
+      "base": "tykki",
+      "he": "gun / cannon (partitive)"
+     },
+     {
+      "w": "babe",
+      "p": ".",
+      "base": "babe",
+      "he": "babe"
+     },
+     {
+      "w": "Babe",
+      "p": ".",
+      "base": "babe",
+      "he": "babe"
+     }
+    ]
+   },
+   {
+    "start": 771.57,
+    "end": 777.41,
+    "fi": "Näetkö sä tää tyki, babe?",
+    "he": "Do you see this gun, babe?",
+    "std": "Näetkö sä tän tykin, babe?",
+    "words": [
+     {
+      "w": "Näetkö",
+      "p": "",
+      "base": "nähdä",
+      "he": "do you see (present + question suffix)"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "tyki",
+      "p": ",",
+      "base": "tykki",
+      "he": "gun (partitive)"
+     },
+     {
+      "w": "babe",
+      "p": "?",
+      "base": "babe",
+      "he": "babe"
+     }
+    ]
+   },
+   {
+    "start": 777.41,
+    "end": 778.41,
+    "fi": "Moro, mennään. Babe.",
+    "he": "Hi, let's go. Babe.",
+    "std": "Moro, mennään. Babe.",
+    "words": [
+     {
+      "w": "Moro",
+      "p": ",",
+      "base": "moro",
+      "he": "hi"
+     },
+     {
+      "w": "mennään",
+      "p": ".",
+      "base": "mennä",
+      "he": "let's go (passive present)"
+     },
+     {
+      "w": "Babe",
+      "p": ".",
+      "base": "babe",
+      "he": "babe"
+     }
+    ]
+   },
+   {
+    "start": 778.41,
+    "end": 780.41,
+    "fi": "Eikö se menny ihan hyvin, babe? Mitä mieltä oot, babe?",
+    "he": "Didn't it go pretty well, babe? What do you think, babe?",
+    "std": "Eikö se mennyt ihan hyvin, babe? Mitä mieltä oot, babe?",
+    "words": [
+     {
+      "w": "Eikö",
+      "p": "",
+      "base": "ei",
+      "he": "didn't (negative + question suffix)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "menny",
+      "p": "",
+      "base": "mennä",
+      "he": "gone (past participle, colloquial)"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "quite"
+     },
+     {
+      "w": "hyvin",
+      "p": ",",
+      "base": "hyvin",
+      "he": "well"
+     },
+     {
+      "w": "babe",
+      "p": "?",
+      "base": "babe",
+      "he": "babe"
+     },
+     {
+      "w": "Mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "mieltä",
+      "p": "",
+      "base": "mieli",
+      "he": "opinion (partitive)"
+     },
+     {
+      "w": "oot",
+      "p": ",",
+      "base": "olla",
+      "he": "you are (colloquial present)"
+     },
+     {
+      "w": "babe",
+      "p": "?",
+      "base": "babe",
+      "he": "babe"
+     }
+    ]
+   },
+   {
+    "start": 780.41,
+    "end": 782.41,
+    "fi": "Babe, nyt mennään, babe.",
+    "he": "Babe, now we go, babe.",
+    "std": "Babe, nyt mennään, babe.",
+    "words": [
+     {
+      "w": "Babe",
+      "p": ",",
+      "base": "babe",
+      "he": "babe"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "mennään",
+      "p": ",",
+      "base": "mennä",
+      "he": "let's go (passive present)"
+     },
+     {
+      "w": "babe",
+      "p": ".",
+      "base": "babe",
+      "he": "babe"
+     }
+    ]
+   },
+   {
+    "start": 783.41,
+    "end": 786.41,
+    "fi": "Mä käyn vaihtaa vaatteet. Ilmeisesti mä kasvatan myös hiukset.",
+    "he": "I'll go change clothes. Apparently I'm also growing hair.",
+    "std": "Mä käyn vaihtamassa vaatteet. Ilmeisesti mä kasvatan myös hiukset.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "käyn",
+      "p": "",
+      "base": "käydä",
+      "he": "visit / go (present tense)"
+     },
+     {
+      "w": "vaihtaa",
+      "p": "",
+      "base": "vaihtaa",
+      "he": "to change"
+     },
+     {
+      "w": "vaatteet",
+      "p": ".",
+      "base": "vaate",
+      "he": "clothes (plural nominative)"
+     },
+     {
+      "w": "Ilmeisesti",
+      "p": "",
+      "base": "ilmeisesti",
+      "he": "apparently"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "kasvatan",
+      "p": "",
+      "base": "kasvattaa",
+      "he": "grow (present tense)"
+     },
+     {
+      "w": "myös",
+      "p": "",
+      "base": "myös",
+      "he": "also"
+     },
+     {
+      "w": "hiukset",
+      "p": ".",
+      "base": "hius",
+      "he": "hair (plural nominative)"
+     }
+    ]
+   },
+   {
+    "start": 786.41,
+    "end": 788.41,
+    "fi": "Iguani vei hiukset.",
+    "he": "Iguana took the hair.",
+    "std": "Iguani vei hiukset.",
+    "words": [
+     {
+      "w": "Iguani",
+      "p": "",
+      "base": "iguani",
+      "he": "iguana"
+     },
+     {
+      "w": "vei",
+      "p": "",
+      "base": "viedä",
+      "he": "took (past tense)"
+     },
+     {
+      "w": "hiukset",
+      "p": ".",
+      "base": "hius",
+      "he": "hair (plural nominative)"
+     }
+    ]
+   },
+   {
+    "start": 788.41,
+    "end": 794.41,
+    "fi": "Miksi en pääse katsomaan kikkelijää? Minä maksoin pelistä 80, haluan kikkelin.",
+    "he": "Why can't I go look at the wiener? I paid 80 for the game, I want a wiener.",
+    "std": "Miksi en pääse katsomaan kikkelijä? Minä maksoin pelistä 80, haluan kikkelin.",
+    "words": [
+     {
+      "w": "Miksi",
+      "p": "",
+      "base": "miksi",
+      "he": "why"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "not (first person singular negative)"
+     },
+     {
+      "w": "pääse",
+      "p": "",
+      "base": "päästä",
+      "he": "get to / can (present tense)"
+     },
+     {
+      "w": "katsomaan",
+      "p": "",
+      "base": "katsoa",
+      "he": "to watch (illative)"
+     },
+     {
+      "w": "kikkelijää",
+      "p": "?",
+      "base": "kikkeli",
+      "he": "wiener (partitive plural, ASR error)"
+     },
+     {
+      "w": "Minä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "maksoin",
+      "p": "",
+      "base": "maksaa",
+      "he": "paid (past tense)"
+     },
+     {
+      "w": "pelistä",
+      "p": "",
+      "base": "peli",
+      "he": "game (elative)"
+     },
+     {
+      "w": "80",
+      "p": ",",
+      "base": "80",
+      "he": "80"
+     },
+     {
+      "w": "haluan",
+      "p": "",
+      "base": "haluta",
+      "he": "want (present tense)"
+     },
+     {
+      "w": "kikkelin",
+      "p": ".",
+      "base": "kikkeli",
+      "he": "wiener (genitive/accusative)"
+     }
+    ]
+   },
+   {
+    "start": 794.41,
+    "end": 796.41,
+    "fi": "Missä on pipeli?",
+    "he": "Where is the peenie?",
+    "std": "Missä on pipeli?",
+    "words": [
+     {
+      "w": "Missä",
+      "p": "",
+      "base": "missä",
+      "he": "where"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "pipeli",
+      "p": "?",
+      "base": "pipeli",
+      "he": "peenie"
+     }
+    ]
+   },
+   {
+    "start": 796.41,
+    "end": 798.41,
+    "fi": "Ja nyt Iguani vei myös pippelin suihussa.",
+    "he": "And now Iguana also took the willy in the shower.",
+    "std": "Ja nyt Iguani vei myös pippelin suihkussa.",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "Iguani",
+      "p": "",
+      "base": "iguani",
+      "he": "iguana"
+     },
+     {
+      "w": "vei",
+      "p": "",
+      "base": "viedä",
+      "he": "took (past tense)"
+     },
+     {
+      "w": "myös",
+      "p": "",
+      "base": "myös",
+      "he": "also"
+     },
+     {
+      "w": "pippelin",
+      "p": "",
+      "base": "pippeli",
+      "he": "willy (genitive/accusative)"
+     },
+     {
+      "w": "suihussa",
+      "p": ".",
+      "base": "suihku",
+      "he": "shower (inessive)"
+     }
+    ]
+   },
+   {
+    "start": 798.41,
+    "end": 802.41,
+    "fi": "Siis te, oikeesti, nyt mä aion antaa game design kritiikkiä.",
+    "he": "So you guys, really, now I'm going to give game design criticism.",
+    "std": "Siis te, oikeesti, nyt mä aion antaa game design -kritiikkiä.",
+    "words": [
+     {
+      "w": "Siis",
+      "p": "",
+      "base": "siis",
+      "he": "so"
+     },
+     {
+      "w": "te",
+      "p": ",",
+      "base": "sinä",
+      "he": "you (plural nominative)"
+     },
+     {
+      "w": "oikeesti",
+      "p": ",",
+      "base": "oikeesti",
+      "he": "really (colloquial)"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "aion",
+      "p": "",
+      "base": "aikoa",
+      "he": "intend (present tense)"
+     },
+     {
+      "w": "antaa",
+      "p": "",
+      "base": "antaa",
+      "he": "to give"
+     },
+     {
+      "w": "game",
+      "p": "",
+      "base": "game",
+      "he": "game"
+     },
+     {
+      "w": "design",
+      "p": "",
+      "base": "design",
+      "he": "design"
+     },
+     {
+      "w": "kritiikkiä",
+      "p": ".",
+      "base": "kritiikki",
+      "he": "criticism (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 802.41,
+    "end": 810.41,
+    "fi": "Miksi ihmeessä sä sidot pelaajan tällaiseen vittuvaiheeseen tätä peliä, ja sit sä annat sille tässä pienessä, pienessä kaupunginlohkossa",
+    "he": "Why on earth do you tie the player to such a fucking phase of this game, and then you give them in this small, small city district",
+    "std": "Miksi ihmeessä sä sidot pelaajan tällaiseen vittuvaiheeseen tätä peliä, ja sit sä annat sille tässä pienessä, pienessä kaupunginlohkossa",
+    "words": [
+     {
+      "w": "Miksi",
+      "p": "",
+      "base": "miksi",
+      "he": "why"
+     },
+     {
+      "w": "ihmeessä",
+      "p": "",
+      "base": "ihmeessä",
+      "he": "on earth (inessive)"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial)"
+     },
+     {
+      "w": "sidot",
+      "p": "",
+      "base": "sitoa",
+      "he": "tie (present tense)"
+     },
+     {
+      "w": "pelaajan",
+      "p": "",
+      "base": "pelaaja",
+      "he": "player (genitive)"
+     },
+     {
+      "w": "tällaiseen",
+      "p": "",
+      "base": "tällainen",
+      "he": "such a (illative)"
+     },
+     {
+      "w": "vittuvaiheeseen",
+      "p": "",
+      "base": "vittuvaihe",
+      "he": "fucking phase (illative)"
+     },
+     {
+      "w": "tätä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (partitive)"
+     },
+     {
+      "w": "peliä",
+      "p": ",",
+      "base": "peli",
+      "he": "game (partitive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then (colloquial)"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial)"
+     },
+     {
+      "w": "annat",
+      "p": "",
+      "base": "antaa",
+      "he": "give (present tense)"
+     },
+     {
+      "w": "sille",
+      "p": "",
+      "base": "se",
+      "he": "it / to him/her (allative)"
+     },
+     {
+      "w": "tässä",
+      "p": "",
+      "base": "tässä",
+      "he": "in this (inessive)"
+     },
+     {
+      "w": "pienessä",
+      "p": ",",
+      "base": "pieni",
+      "he": "small (inessive)"
+     },
+     {
+      "w": "pienessä",
+      "p": "",
+      "base": "pieni",
+      "he": "small (inessive)"
+     },
+     {
+      "w": "kaupunginlohkossa",
+      "p": "",
+      "base": "kaupunginlohko",
+      "he": "city district (inessive)"
+     }
+    ]
+   },
+   {
+    "start": 810.41,
+    "end": 816.41,
+    "fi": "yhden paikan, mistä ostaa vaatteita, ja sit se ei saatana edes auki!",
+    "he": "one place from where to buy clothes, and then it's not damn even open!",
+    "std": "yhden paikan, mistä ostaa vaatteita, ja sit se ei saatana edes oo auki!",
+    "words": [
+     {
+      "w": "yhden",
+      "p": "",
+      "base": "yksi",
+      "he": "one (genitive)"
+     },
+     {
+      "w": "paikan",
+      "p": ",",
+      "base": "paikka",
+      "he": "place (partitive)"
+     },
+     {
+      "w": "mistä",
+      "p": "",
+      "base": "mistä",
+      "he": "where from"
+     },
+     {
+      "w": "ostaa",
+      "p": "",
+      "base": "ostaa",
+      "he": "to buy"
+     },
+     {
+      "w": "vaatteita",
+      "p": ",",
+      "base": "vaate",
+      "he": "clothes (plural partitive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then (colloquial)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not (negative verb)"
+     },
+     {
+      "w": "saatana",
+      "p": "",
+      "base": "saatana",
+      "he": "damn"
+     },
+     {
+      "w": "edes",
+      "p": "",
+      "base": "edes",
+      "he": "even"
+     },
+     {
+      "w": "auki",
+      "p": "!",
+      "base": "auki",
+      "he": "open"
+     }
+    ]
+   },
+   {
+    "start": 816.41,
+    "end": 817.41,
+    "fi": "Perkele.",
+    "he": "Damn it.",
+    "std": "Perkele.",
+    "words": [
+     {
+      "w": "Perkele",
+      "p": ".",
+      "base": "perkele",
+      "he": "damn it"
+     }
+    ]
+   },
+   {
+    "start": 817.41,
+    "end": 819.41,
+    "fi": "Iguani vei vaatekaupan avaimet.",
+    "he": "Iguana took the keys to the clothing store.",
+    "std": "Iguani vei vaatekaupan avaimet.",
+    "words": [
+     {
+      "w": "Iguani",
+      "p": "",
+      "base": "iguani",
+      "he": "iguana"
+     },
+     {
+      "w": "vei",
+      "p": "",
+      "base": "viedä",
+      "he": "took (past tense)"
+     },
+     {
+      "w": "vaatekaupan",
+      "p": "",
+      "base": "vaatekauppa",
+      "he": "clothing store (genitive)"
+     },
+     {
+      "w": "avaimet",
+      "p": ".",
+      "base": "avain",
+      "he": "keys (plural nominative)"
+     }
+    ]
+   },
+   {
+    "start": 819.41,
+    "end": 821.41,
+    "fi": "Joo.",
+    "he": "Yeah.",
+    "std": "Joo.",
+    "words": [
+     {
+      "w": "Joo",
+      "p": ".",
+      "base": "joo",
+      "he": "yeah"
+     }
+    ]
+   },
+   {
+    "start": 821.41,
+    "end": 823.41,
+    "fi": "Nää on hauskaa, kun ne hyppii tolleen.",
+    "he": "These are fun when they jump like that.",
+    "std": "Nämä ovat hauskoja, kun ne hyppivät tolla lailla.",
+    "words": [
+     {
+      "w": "Nää",
+      "p": "",
+      "base": "nämä",
+      "he": "these (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "are (colloquial)"
+     },
+     {
+      "w": "hauskaa",
+      "p": ",",
+      "base": "hauska",
+      "he": "fun (partitive)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "se",
+      "he": "they (colloquial)"
+     },
+     {
+      "w": "hyppii",
+      "p": "",
+      "base": "hypkiä",
+      "he": "jump (colloquial)"
+     },
+     {
+      "w": "tolleen",
+      "p": ".",
+      "base": "tollainen",
+      "he": "like that (colloquial elative)"
+     }
+    ]
+   },
+   {
+    "start": 828.41,
+    "end": 829.41,
+    "fi": "Okei.",
+    "he": "Okay.",
+    "std": "Okei.",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ".",
+      "base": "okei",
+      "he": "okay"
+     }
+    ]
+   },
+   {
+    "start": 831.41,
+    "end": 834.41,
+    "fi": "Mitähän vittua tääl tapahtu? Ai, okei.",
+    "he": "What the fuck happened here? Oh, okay.",
+    "std": "Mitäköhän vittua täällä tapahtui? Ai, okei.",
+    "words": [
+     {
+      "w": "Mitähän",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive with -hän)"
+     },
+     {
+      "w": "vittua",
+      "p": "",
+      "base": "vittu",
+      "he": "fuck (partitive)"
+     },
+     {
+      "w": "tääl",
+      "p": "",
+      "base": "täällä",
+      "he": "here (colloquial)"
+     },
+     {
+      "w": "tapahtu",
+      "p": "?",
+      "base": "tapahtua",
+      "he": "happened (past tense, colloquial)"
+     },
+     {
+      "w": "Ai",
+      "p": ",",
+      "base": "ai",
+      "he": "oh"
+     },
+     {
+      "w": "okei",
+      "p": ".",
+      "base": "okei",
+      "he": "okay"
+     }
+    ]
+   },
+   {
+    "start": 836.41,
+    "end": 838.41,
+    "fi": "Onko se poskeen tai jotain?",
+    "he": "Is it in the cheek or something?",
+    "std": "Onko se poskeen tai jotain?",
+    "words": [
+     {
+      "w": "Onko",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "poskeen",
+      "p": "",
+      "base": "poski",
+      "he": "into the cheek (illative)"
+     },
+     {
+      "w": "tai",
+      "p": "",
+      "base": "tai",
+      "he": "or"
+     },
+     {
+      "w": "jotain",
+      "p": "?",
+      "base": "jotain",
+      "he": "something"
+     }
+    ]
+   },
+   {
+    "start": 838.41,
+    "end": 840.41,
+    "fi": "Joo, otetaan tossa nyt siitä laittomia asioita.",
+    "he": "Yeah, let's take some illegal stuff from there now.",
+    "std": "Joo, otetaan tuossa nyt siitä laittomia asioita.",
+    "words": [
+     {
+      "w": "Joo",
+      "p": ",",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "otetaan",
+      "p": "",
+      "base": "ottaa",
+      "he": "let's take (passive)"
+     },
+     {
+      "w": "tossa",
+      "p": "",
+      "base": "tuossa",
+      "he": "there"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "siitä",
+      "p": "",
+      "base": "se",
+      "he": "from that (elative)"
+     },
+     {
+      "w": "laittomia",
+      "p": "",
+      "base": "laillinen",
+      "he": "illegal (plural partitive)"
+     },
+     {
+      "w": "asioita",
+      "p": ".",
+      "base": "asia",
+      "he": "things (plural partitive)"
+     }
+    ]
+   },
+   {
+    "start": 840.41,
+    "end": 842.41,
+    "fi": "Here we go again, boys!",
+    "he": "Here we go again, boys!",
+    "std": "Here we go again, boys!",
+    "words": [
+     {
+      "w": "Here",
+      "p": "",
+      "base": "Here",
+      "he": "Here"
+     },
+     {
+      "w": "we",
+      "p": "",
+      "base": "we",
+      "he": "we"
+     },
+     {
+      "w": "go",
+      "p": "",
+      "base": "go",
+      "he": "go"
+     },
+     {
+      "w": "again",
+      "p": ",",
+      "base": "again",
+      "he": "again"
+     },
+     {
+      "w": "boys",
+      "p": "!",
+      "base": "boys",
+      "he": "boys"
+     }
+    ]
+   },
+   {
+    "start": 842.41,
+    "end": 844.41,
+    "fi": "Vittu, sijo!",
+    "he": "[unclear transcription] Fuck, [unclear word]!",
+    "std": "Vittu, sijo!",
+    "words": [
+     {
+      "w": "Vittu",
+      "p": ",",
+      "base": "vittu",
+      "he": "fuck"
+     },
+     {
+      "w": "sijo",
+      "p": "!",
+      "base": "sijo",
+      "he": "[unclear word]"
+     }
+    ]
+   },
+   {
+    "start": 846.41,
+    "end": 848.41,
+    "fi": "Juoskekaa!",
+    "he": "Run!",
+    "std": "Juoskaa!",
+    "words": [
+     {
+      "w": "Juoskekaa",
+      "p": "!",
+      "base": "juosta",
+      "he": "run (imperative plural, colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 848.41,
+    "end": 851.41,
+    "fi": "Ette ammu mua autoon, ette ammu mua autoon, ette ammu mua autoon, vaan tapat itse tapa.",
+    "he": "You aren't shooting me into the car, you aren't shooting me into the car, you aren't shooting me into the car, but kill yourself kill.",
+    "std": "Ette ammu mua autoon, ette ammu mua autoon, ette ammu mua autoon, vaan tapat itse tapa.",
+    "words": [
+     {
+      "w": "Ette",
+      "p": "",
+      "base": "ei",
+      "he": "you don't (plural)"
+     },
+     {
+      "w": "ammu",
+      "p": "",
+      "base": "ampua",
+      "he": "shoot"
+     },
+     {
+      "w": "mua",
+      "p": "",
+      "base": "minä",
+      "he": "me (colloquial)"
+     },
+     {
+      "w": "autoon",
+      "p": ",",
+      "base": "auto",
+      "he": "into the car (illative)"
+     },
+     {
+      "w": "ette",
+      "p": "",
+      "base": "ei",
+      "he": "you don't (plural)"
+     },
+     {
+      "w": "ammu",
+      "p": "",
+      "base": "ampua",
+      "he": "shoot"
+     },
+     {
+      "w": "mua",
+      "p": "",
+      "base": "minä",
+      "he": "me (colloquial)"
+     },
+     {
+      "w": "autoon",
+      "p": ",",
+      "base": "auto",
+      "he": "into the car (illative)"
+     },
+     {
+      "w": "ette",
+      "p": "",
+      "base": "ei",
+      "he": "you don't (plural)"
+     },
+     {
+      "w": "ammu",
+      "p": "",
+      "base": "ampua",
+      "he": "shoot"
+     },
+     {
+      "w": "mua",
+      "p": "",
+      "base": "minä",
+      "he": "me (colloquial)"
+     },
+     {
+      "w": "autoon",
+      "p": ",",
+      "base": "auto",
+      "he": "into the car (illative)"
+     },
+     {
+      "w": "vaan",
+      "p": "",
+      "base": "vaan",
+      "he": "but"
+     },
+     {
+      "w": "tapat",
+      "p": "",
+      "base": "tappaa",
+      "he": "you kill"
+     },
+     {
+      "w": "itse",
+      "p": "",
+      "base": "itse",
+      "he": "yourself"
+     },
+     {
+      "w": "tapa",
+      "p": ".",
+      "base": "tappaa",
+      "he": "kill (imperative)"
+     }
+    ]
+   },
+   {
+    "start": 851.41,
+    "end": 853.41,
+    "fi": "Mä en tiedä yhtään, mitä mä teen!",
+    "he": "I have no idea what I'm doing!",
+    "std": "Minä en tiedä yhtään, mitä minä teen!",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "tiedä",
+      "p": "",
+      "base": "tietää",
+      "he": "know"
+     },
+     {
+      "w": "yhtään",
+      "p": ",",
+      "base": "yhtään",
+      "he": "at all"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "teen",
+      "p": "!",
+      "base": "tehdä",
+      "he": "do"
+     }
+    ]
+   },
+   {
+    "start": 853.41,
+    "end": 854.41,
+    "fi": "Mitä mä teen?",
+    "he": "What am I doing?",
+    "std": "Mitä minä teen?",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "teen",
+      "p": "?",
+      "base": "tehdä",
+      "he": "do"
+     }
+    ]
+   },
+   {
+    "start": 854.41,
+    "end": 857.41,
+    "fi": "Saanko vaatekoppu vieläkään auki?",
+    "he": "[unclear transcription] Is the wardrobe still open?",
+    "std": "Saanko vaatekaapin vieläkään auki?",
+    "words": [
+     {
+      "w": "Saanko",
+      "p": "",
+      "base": "saada",
+      "he": "may I get (colloquial error)"
+     },
+     {
+      "w": "vaatekoppu",
+      "p": "",
+      "base": "vaatekoppu",
+      "he": "wardrobe (misheard/colloquial)"
+     },
+     {
+      "w": "vieläkään",
+      "p": "",
+      "base": "vieläkään",
+      "he": "still"
+     },
+     {
+      "w": "auki",
+      "p": "?",
+      "base": "auki",
+      "he": "open"
+     }
+    ]
+   },
+   {
+    "start": 857.41,
+    "end": 859.41,
+    "fi": "Älä nyt saanko ne jarruta!",
+    "he": "[unclear transcription] Don't now get them to brake!",
+    "std": "Älä nyt saanko ne jarruta!",
+    "words": [
+     {
+      "w": "Älä",
+      "p": "",
+      "base": "ei",
+      "he": "don't (imperative negative)"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "saanko",
+      "p": "",
+      "base": "saada",
+      "he": "may I get (misheard/garbled)"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "se",
+      "he": "them (colloquial)"
+     },
+     {
+      "w": "jarruta",
+      "p": "!",
+      "base": "jarruttaa",
+      "he": "brake"
+     }
+    ]
+   },
+   {
+    "start": 859.41,
+    "end": 862.41,
+    "fi": "Kaikki tää alko siitä, kun mä halusin vaan uudet vaatteet!",
+    "he": "All this started from the fact that I just wanted new clothes!",
+    "std": "Kaikki tämä alkoi siitä, kun minä halusin vaan uudet vaatteet!",
+    "words": [
+     {
+      "w": "Kaikki",
+      "p": "",
+      "base": "kaikki",
+      "he": "all"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "alko",
+      "p": "",
+      "base": "alkaa",
+      "he": "started (colloquial)"
+     },
+     {
+      "w": "siitä",
+      "p": ",",
+      "base": "se",
+      "he": "from that (elative)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "halusin",
+      "p": "",
+      "base": "haluta",
+      "he": "wanted"
+     },
+     {
+      "w": "vaan",
+      "p": "",
+      "base": "vaan",
+      "he": "just"
+     },
+     {
+      "w": "uudet",
+      "p": "",
+      "base": "uusi",
+      "he": "new (plural nominative)"
+     },
+     {
+      "w": "vaatteet",
+      "p": "!",
+      "base": "vaate",
+      "he": "clothes (plural nominative)"
+     }
+    ]
+   },
+   {
+    "start": 862.41,
+    "end": 864.41,
+    "fi": "Perkele!",
+    "he": "Damn!",
+    "std": "Perkele!",
+    "words": [
+     {
+      "w": "Perkele",
+      "p": "!",
+      "base": "perkele",
+      "he": "damn"
+     }
+    ]
+   },
+   {
+    "start": 864.41,
+    "end": 870.35,
+    "fi": "Oi, oi, oi, oi, oi, oi, oi, oi, oi, oi!",
+    "he": "Oh, oh, oh, oh, oh, oh, oh, oh, oh, oh!",
+    "std": "Oi, oi, oi, oi, oi, oi, oi, oi, oi, oi!",
+    "words": [
+     {
+      "w": "Oi",
+      "p": ",",
+      "base": "oi",
+      "he": "oh"
+     },
+     {
+      "w": "oi",
+      "p": ",",
+      "base": "oi",
+      "he": "oh"
+     },
+     {
+      "w": "oi",
+      "p": ",",
+      "base": "oi",
+      "he": "oh"
+     },
+     {
+      "w": "oi",
+      "p": ",",
+      "base": "oi",
+      "he": "oh"
+     },
+     {
+      "w": "oi",
+      "p": ",",
+      "base": "oi",
+      "he": "oh"
+     },
+     {
+      "w": "oi",
+      "p": ",",
+      "base": "oi",
+      "he": "oh"
+     },
+     {
+      "w": "oi",
+      "p": ",",
+      "base": "oi",
+      "he": "oh"
+     },
+     {
+      "w": "oi",
+      "p": ",",
+      "base": "oi",
+      "he": "oh"
+     },
+     {
+      "w": "oi",
+      "p": ",",
+      "base": "oi",
+      "he": "oh"
+     },
+     {
+      "w": "oi",
+      "p": "!",
+      "base": "oi",
+      "he": "oh"
+     }
+    ]
+   },
+   {
+    "start": 870.35,
+    "end": 872.35,
+    "fi": "Aivan hyvät herrat, anteeksi, että häiritsen.",
+    "he": "Quite right gentlemen, sorry that I'm disturbing.",
+    "std": "Aivan hyvät herrat, anteeksi, että häiritsen.",
+    "words": [
+     {
+      "w": "Aivan",
+      "p": "",
+      "base": "aivan",
+      "he": "quite"
+     },
+     {
+      "w": "hyvät",
+      "p": "",
+      "base": "hyvä",
+      "he": "good (plural nominative)"
+     },
+     {
+      "w": "herrat",
+      "p": ",",
+      "base": "herra",
+      "he": "gentlemen (plural nominative)"
+     },
+     {
+      "w": "anteeksi",
+      "p": ",",
+      "base": "anteeksi",
+      "he": "sorry"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "häiritsen",
+      "p": ".",
+      "base": "häiritä",
+      "he": "I'm disturbing"
+     }
+    ]
+   },
+   {
+    "start": 872.35,
+    "end": 877.35,
+    "fi": "Hieno tie, on oikein hienoa, oikein kivaa. Kiitos, kiitos tiestä. Kiitos.",
+    "he": "Fine road, it's really fine, really nice. Thanks, thanks for the road. Thanks.",
+    "std": "Hieno tie, on oikein hienoa, oikein kivaa. Kiitos, kiitos tiestä. Kiitos.",
+    "words": [
+     {
+      "w": "Hieno",
+      "p": "",
+      "base": "hieno",
+      "he": "fine"
+     },
+     {
+      "w": "tie",
+      "p": ",",
+      "base": "tie",
+      "he": "road"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "oikein",
+      "p": "",
+      "base": "oikein",
+      "he": "really"
+     },
+     {
+      "w": "hienoa",
+      "p": ",",
+      "base": "hieno",
+      "he": "fine (partitive)"
+     },
+     {
+      "w": "oikein",
+      "p": "",
+      "base": "oikein",
+      "he": "really"
+     },
+     {
+      "w": "kivaa",
+      "p": ".",
+      "base": "kiva",
+      "he": "nice (partitive)"
+     },
+     {
+      "w": "Kiitos",
+      "p": ",",
+      "base": "kiitos",
+      "he": "thanks"
+     },
+     {
+      "w": "kiitos",
+      "p": "",
+      "base": "kiitos",
+      "he": "thanks"
+     },
+     {
+      "w": "tiestä",
+      "p": ".",
+      "base": "tie",
+      "he": "for the road (elative)"
+     },
+     {
+      "w": "Kiitos",
+      "p": ".",
+      "base": "kiitos",
+      "he": "thanks"
+     }
+    ]
+   },
+   {
+    "start": 877.35,
+    "end": 879.35,
+    "fi": "Mistä te tänne tulitte? Mun tie!",
+    "he": "Where did you guys come here? My road!",
+    "std": "Mistä te tänne tulitte? Mun tie!",
+    "words": [
+     {
+      "w": "Mistä",
+      "p": "",
+      "base": "mistä",
+      "he": "from where"
+     },
+     {
+      "w": "te",
+      "p": "",
+      "base": "te",
+      "he": "you"
+     },
+     {
+      "w": "tänne",
+      "p": "",
+      "base": "tänne",
+      "he": "here"
+     },
+     {
+      "w": "tulitte",
+      "p": "?",
+      "base": "tulla",
+      "he": "came"
+     },
+     {
+      "w": "Mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial possessive form)"
+     },
+     {
+      "w": "tie",
+      "p": "!",
+      "base": "tie",
+      "he": "road"
+     }
+    ]
+   },
+   {
+    "start": 879.35,
+    "end": 883.35,
+    "fi": "Saisinko täyden bensatankin, kiitos?",
+    "he": "Could I get a full gas tank, please?",
+    "std": "Saisinko täyden bensatankin, kiitos?",
+    "words": [
+     {
+      "w": "Saisinko",
+      "p": "",
+      "base": "saada",
+      "he": "could I get"
+     },
+     {
+      "w": "täyden",
+      "p": "",
+      "base": "täysi",
+      "he": "full (genitive)"
+     },
+     {
+      "w": "bensatankin",
+      "p": ",",
+      "base": "bensatankki",
+      "he": "gas tank (genitive)"
+     },
+     {
+      "w": "kiitos",
+      "p": "?",
+      "base": "kiitos",
+      "he": "please"
+     }
+    ]
+   },
+   {
+    "start": 883.35,
+    "end": 885.35,
+    "fi": "Mitä niin ei voi käyttää?",
+    "he": "What cannot be used?",
+    "std": "Mitä niin ei voi käyttää?",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "cannot"
+     },
+     {
+      "w": "voi",
+      "p": "",
+      "base": "voin",
+      "he": "can"
+     },
+     {
+      "w": "käyttää",
+      "p": "?",
+      "base": "käyttää",
+      "he": "use"
+     }
+    ]
+   },
+   {
+    "start": 885.35,
+    "end": 887.35,
+    "fi": "Täytyy varastaa uusi auto.",
+    "he": "Must steal a new car.",
+    "std": "Täytyy varastaa uusi auto.",
+    "words": [
+     {
+      "w": "Täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "varastaa",
+      "p": "",
+      "base": "varastaa",
+      "he": "steal"
+     },
+     {
+      "w": "uusi",
+      "p": "",
+      "base": "uusi",
+      "he": "new"
+     },
+     {
+      "w": "auto",
+      "p": ".",
+      "base": "auto",
+      "he": "car"
+     }
+    ]
+   },
+   {
+    "start": 887.35,
+    "end": 889.35,
+    "fi": "Kiitos, näkemiin.",
+    "he": "Thank you, goodbye.",
+    "std": "Kiitos, näkemiin.",
+    "words": [
+     {
+      "w": "Kiitos",
+      "p": ",",
+      "base": "kiitos",
+      "he": "thank you"
+     },
+     {
+      "w": "näkemiin",
+      "p": ".",
+      "base": "nähdä",
+      "he": "goodbye"
+     }
+    ]
+   },
+   {
+    "start": 889.35,
+    "end": 891.35,
+    "fi": "Oh my god, mä en huomannu sitä mattoa.",
+    "he": "Oh my god, I didn't notice that rug.",
+    "std": "Oh my god, minä en huomannut sitä mattoa.",
+    "words": [
+     {
+      "w": "Oh",
+      "p": "",
+      "base": "Oh",
+      "he": "Oh"
+     },
+     {
+      "w": "my",
+      "p": "",
+      "base": "my",
+      "he": "my"
+     },
+     {
+      "w": "god",
+      "p": ",",
+      "base": "god",
+      "he": "god"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "huomannu",
+      "p": "",
+      "base": "huomata",
+      "he": "noticed (colloquial participle)"
+     },
+     {
+      "w": "sitä",
+      "p": "",
+      "base": "se",
+      "he": "that (partitive)"
+     },
+     {
+      "w": "mattoa",
+      "p": ".",
+      "base": "matto",
+      "he": "rug (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 891.35,
+    "end": 895.27,
+    "fi": "Älä nyt tuu siihen tielle!",
+    "he": "Don't come into the road now!",
+    "std": "Älä nyt tule siihen tielle!",
+    "words": [
+     {
+      "w": "Älä",
+      "p": "",
+      "base": "ei",
+      "he": "don't (imperative negative)"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "tuu",
+      "p": "",
+      "base": "tulla",
+      "he": "come (colloquial)"
+     },
+     {
+      "w": "siihen",
+      "p": "",
+      "base": "se",
+      "he": "to that (illative)"
+     },
+     {
+      "w": "tielle",
+      "p": "!",
+      "base": "tie",
+      "he": "road (allative/illative)"
+     }
+    ]
+   },
+   {
+    "start": 895.27,
+    "end": 897.27,
+    "fi": "En mä tiedä yhtään, mihin mennään!",
+    "he": "I have no idea where we are going!",
+    "std": "En minä tiedä yhtään, mihin mennään!",
+    "words": [
+     {
+      "w": "En",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "tiedä",
+      "p": "",
+      "base": "tietää",
+      "he": "know"
+     },
+     {
+      "w": "yhtään",
+      "p": ",",
+      "base": "yhtään",
+      "he": "at all"
+     },
+     {
+      "w": "mihin",
+      "p": "",
+      "base": "mihin",
+      "he": "where to"
+     },
+     {
+      "w": "mennään",
+      "p": "!",
+      "base": "mennä",
+      "he": "are going (passive)"
+     }
+    ]
+   },
+   {
+    "start": 897.27,
+    "end": 898.27,
+    "fi": "Mitä mä teen?",
+    "he": "What am I doing?",
+    "std": "Mitä minä teen?",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "teen",
+      "p": "?",
+      "base": "tehdä",
+      "he": "do"
+     }
+    ]
+   },
+   {
+    "start": 898.27,
+    "end": 900.27,
+    "fi": "No, no, no, no, no, no, no, no, no!",
+    "he": "No, no, no, no, no, no, no, no, no!",
+    "std": "No, no, no, no, no, no, no, no, no!",
+    "words": [
+     {
+      "w": "No",
+      "p": ",",
+      "base": "no",
+      "he": "no"
+     },
+     {
+      "w": "no",
+      "p": ",",
+      "base": "no",
+      "he": "no"
+     },
+     {
+      "w": "no",
+      "p": ",",
+      "base": "no",
+      "he": "no"
+     },
+     {
+      "w": "no",
+      "p": ",",
+      "base": "no",
+      "he": "no"
+     },
+     {
+      "w": "no",
+      "p": ",",
+      "base": "no",
+      "he": "no"
+     },
+     {
+      "w": "no",
+      "p": ",",
+      "base": "no",
+      "he": "no"
+     },
+     {
+      "w": "no",
+      "p": ",",
+      "base": "no",
+      "he": "no"
+     },
+     {
+      "w": "no",
+      "p": ",",
+      "base": "no",
+      "he": "no"
+     },
+     {
+      "w": "no",
+      "p": "!",
+      "base": "no",
+      "he": "no"
+     }
+    ]
+   },
+   {
+    "start": 903.27,
+    "end": 907.27,
+    "fi": "All right, mitäs tota? Okei, tosta yksi. No okei, mun on pakko nyt herätää. Moro!",
+    "he": "All right, what about um? Okay, one from there. Well okay, I have to wake up now. Bye!",
+    "std": "All right, mitäs tuota? Okei, tuosta yksi. No okei, minun on pakko nyt herätä. Moro!",
+    "words": [
+     {
+      "w": "All",
+      "p": "",
+      "base": "All",
+      "he": "All"
+     },
+     {
+      "w": "right",
+      "p": ",",
+      "base": "right",
+      "he": "right"
+     },
+     {
+      "w": "mitäs",
+      "p": "",
+      "base": "mikä",
+      "he": "what about (partitive with -s)"
+     },
+     {
+      "w": "tota",
+      "p": "?",
+      "base": "tuo",
+      "he": "um (partitive)"
+     },
+     {
+      "w": "Okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "tosta",
+      "p": "",
+      "base": "tuosta",
+      "he": "from there"
+     },
+     {
+      "w": "yksi",
+      "p": ".",
+      "base": "yksi",
+      "he": "one"
+     },
+     {
+      "w": "No",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "I (genitive, colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "have to"
+     },
+     {
+      "w": "pakko",
+      "p": "",
+      "base": "pakko",
+      "he": "must"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "herätää",
+      "p": ".",
+      "base": "herätä",
+      "he": "wake up (colloquial spelling)"
+     },
+     {
+      "w": "Moro",
+      "p": "!",
+      "base": "moro",
+      "he": "bye"
+     }
+    ]
+   },
+   {
+    "start": 911.27,
+    "end": 912.27,
+    "fi": "Thank you.",
+    "he": "Thank you.",
+    "std": "Thank you.",
+    "words": [
+     {
+      "w": "Thank",
+      "p": "",
+      "base": "Thank",
+      "he": "Thank"
+     },
+     {
+      "w": "you",
+      "p": ".",
+      "base": "you",
+      "he": "you"
+     }
+    ]
+   },
+   {
+    "start": 914.27,
+    "end": 916.27,
+    "fi": "It's corn!",
+    "he": "It's corn!",
+    "std": "It's corn!",
+    "words": [
+     {
+      "w": "It's",
+      "p": "",
+      "base": "It's",
+      "he": "It's"
+     },
+     {
+      "w": "corn",
+      "p": "!",
+      "base": "corn",
+      "he": "corn"
+     }
+    ]
+   },
+   {
+    "start": 917.27,
+    "end": 919.27,
+    "fi": "Puut kaatuille.",
+    "he": "Trees have fallen.",
+    "std": "Puut kaatuille.",
+    "words": [
+     {
+      "w": "Puut",
+      "p": "",
+      "base": "puu",
+      "he": "trees (nominative plural)"
+     },
+     {
+      "w": "kaatuille",
+      "p": ".",
+      "base": "kaatua",
+      "he": "have fallen (dialectal)"
+     }
+    ]
+   },
+   {
+    "start": 919.27,
+    "end": 921.27,
+    "fi": "Nyt on aika epädoivasta.",
+    "he": "[unclear transcription] Now it's time to do something.",
+    "std": "Nyt on aika...",
+    "words": [
+     {
+      "w": "Nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (third-person singular)"
+     },
+     {
+      "w": "aika",
+      "p": "",
+      "base": "aika",
+      "he": "time"
+     },
+     {
+      "w": "epädoivasta",
+      "p": ".",
+      "base": "epädoivasta",
+      "he": "[unclear]"
+     }
+    ]
+   },
+   {
+    "start": 921.27,
+    "end": 922.27,
+    "fi": "Ei, ei, ei, jälä kippaa!",
+    "he": "No, no, no, don't tip over!",
+    "std": "Ei, ei, ei, älä kippaa!",
+    "words": [
+     {
+      "w": "Ei",
+      "p": ",",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "ei",
+      "p": ",",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "ei",
+      "p": ",",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "jälä",
+      "p": "",
+      "base": "älä",
+      "he": "don't (negative imperative)"
+     },
+     {
+      "w": "kippaa",
+      "p": "!",
+      "base": "kippata",
+      "he": "tip over (imperative)"
+     }
+    ]
+   },
+   {
+    "start": 922.27,
+    "end": 924.27,
+    "fi": "Motherfucker!",
+    "he": "Motherfucker!",
+    "std": "Motherfucker!",
+    "words": [
+     {
+      "w": "Motherfucker",
+      "p": "!",
+      "base": "Motherfucker",
+      "he": "Motherfucker"
+     }
+    ]
+   },
+   {
+    "start": 926.27,
+    "end": 928.27,
+    "fi": "Mistä te tulitte?",
+    "he": "Where did you come from?",
+    "std": "Mistä te tulitte?",
+    "words": [
+     {
+      "w": "Mistä",
+      "p": "",
+      "base": "mistä",
+      "he": "where from (elative)"
+     },
+     {
+      "w": "te",
+      "p": "",
+      "base": "sinä",
+      "he": "you (plural, nominative)"
+     },
+     {
+      "w": "tulitte",
+      "p": "?",
+      "base": "tulla",
+      "he": "came (second-person plural past)"
+     }
+    ]
+   },
+   {
+    "start": 928.27,
+    "end": 934.22,
+    "fi": "Kato, it's coming down, baby!",
+    "he": "Look, it's coming down, baby!",
+    "std": "Katso, it's coming down, baby!",
+    "words": [
+     {
+      "w": "Kato",
+      "p": ",",
+      "base": "katsoa",
+      "he": "look (imperative / colloquial stem)"
+     },
+     {
+      "w": "it's",
+      "p": "",
+      "base": "it's",
+      "he": "it's"
+     },
+     {
+      "w": "coming",
+      "p": "",
+      "base": "coming",
+      "he": "coming"
+     },
+     {
+      "w": "down",
+      "p": ",",
+      "base": "down",
+      "he": "down"
+     },
+     {
+      "w": "baby",
+      "p": "!",
+      "base": "baby",
+      "he": "baby"
+     }
+    ]
+   },
+   {
+    "start": 934.22,
+    "end": 938.22,
+    "fi": "All right, nyt on mun chanssi. Nyt mun tarvii vaan ajoneuvo. Ja sit mun täytyy kadota.",
+    "he": "All right, now is my chance. Now I just need a vehicle. And then I need to disappear.",
+    "std": "All right, nyt on mun chanssi. Nyt mun tarvii vaan ajoneuvo. Ja sit mun täytyy kadota.",
+    "words": [
+     {
+      "w": "All",
+      "p": "",
+      "base": "All",
+      "he": "All"
+     },
+     {
+      "w": "right",
+      "p": ",",
+      "base": "right",
+      "he": "right"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (third-person singular)"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial genitive)"
+     },
+     {
+      "w": "chanssi",
+      "p": ".",
+      "base": "chanssi",
+      "he": "chance"
+     },
+     {
+      "w": "Nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial genitive)"
+     },
+     {
+      "w": "tarvii",
+      "p": "",
+      "base": "tarvita",
+      "he": "need (colloquial)"
+     },
+     {
+      "w": "vaan",
+      "p": "",
+      "base": "vaan",
+      "he": "just"
+     },
+     {
+      "w": "ajoneuvo",
+      "p": ".",
+      "base": "ajoneuvo",
+      "he": "vehicle"
+     },
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then (colloquial)"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "I / my (colloquial genitive)"
+     },
+     {
+      "w": "täytyy",
+      "p": "",
+      "base": "täytyä",
+      "he": "must"
+     },
+     {
+      "w": "kadota",
+      "p": ".",
+      "base": "kadota",
+      "he": "disappear"
+     }
+    ]
+   },
+   {
+    "start": 938.22,
+    "end": 944.22,
+    "fi": "Mistä helvetistä? Teitä tuli taas 274!",
+    "he": "Where the hell from? There came another 274 of you!",
+    "std": "Mistä helvetistä? Teitä tuli taas 274!",
+    "words": [
+     {
+      "w": "Mistä",
+      "p": "",
+      "base": "mistä",
+      "he": "where from (elative)"
+     },
+     {
+      "w": "helvetistä",
+      "p": "?",
+      "base": "helvetti",
+      "he": "hell (elative)"
+     },
+     {
+      "w": "Teitä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (partitive plural)"
+     },
+     {
+      "w": "tuli",
+      "p": "",
+      "base": "tulla",
+      "he": "came (third-person singular past)"
+     },
+     {
+      "w": "taas",
+      "p": "",
+      "base": "taas",
+      "he": "again"
+     },
+     {
+      "w": "274",
+      "p": "!",
+      "base": "274",
+      "he": "274"
+     }
+    ]
+   },
+   {
+    "start": 944.22,
+    "end": 946.22,
+    "fi": "Good lord!",
+    "he": "Good lord!",
+    "std": "Good lord!",
+    "words": [
+     {
+      "w": "Good",
+      "p": "",
+      "base": "Good",
+      "he": "Good"
+     },
+     {
+      "w": "lord",
+      "p": "!",
+      "base": "lord",
+      "he": "lord"
+     }
+    ]
+   },
+   {
+    "start": 946.22,
+    "end": 952.79,
+    "fi": "Mistä näitä sikiä? For the love of god!",
+    "he": "Where do these keep breeding from? For the love of god!",
+    "std": "Mistä näitä sikiää? For the love of god!",
+    "words": [
+     {
+      "w": "Mistä",
+      "p": "",
+      "base": "mistä",
+      "he": "where from (elative)"
+     },
+     {
+      "w": "näitä",
+      "p": "",
+      "base": "tämä",
+      "he": "these (partitive plural)"
+     },
+     {
+      "w": "sikiä",
+      "p": "?",
+      "base": "sikiää",
+      "he": "breed / spawn"
+     },
+     {
+      "w": "For",
+      "p": "",
+      "base": "For",
+      "he": "For"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "love",
+      "p": "",
+      "base": "love",
+      "he": "love"
+     },
+     {
+      "w": "of",
+      "p": "",
+      "base": "of",
+      "he": "of"
+     },
+     {
+      "w": "god",
+      "p": "!",
+      "base": "god",
+      "he": "god"
+     }
+    ]
+   },
+   {
+    "start": 952.79,
+    "end": 960.9,
+    "fi": "Okei, Mr. Rambo. Joku on katollakin ilmeisesti.",
+    "he": "Okay, Mr. Rambo. Someone is on the roof apparently.",
+    "std": "Okei, Mr. Rambo. Joku on katollakin ilmeisesti.",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "Mr",
+      "p": ".",
+      "base": "Mr",
+      "he": "Mr"
+     },
+     {
+      "w": "Rambo",
+      "p": ".",
+      "base": "Rambo",
+      "he": "Rambo"
+     },
+     {
+      "w": "Joku",
+      "p": "",
+      "base": "joku",
+      "he": "someone"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (third-person singular)"
+     },
+     {
+      "w": "katollakin",
+      "p": "",
+      "base": "katto",
+      "he": "roof (adessive + clitic)"
+     },
+     {
+      "w": "ilmeisesti",
+      "p": ".",
+      "base": "ilmeisesti",
+      "he": "apparently"
+     }
+    ]
+   },
+   {
+    "start": 960.9,
+    "end": 962.9,
+    "fi": "Air support en route!",
+    "he": "Air support en route!",
+    "std": "Air support en route!",
+    "words": [
+     {
+      "w": "Air",
+      "p": "",
+      "base": "Air",
+      "he": "Air"
+     },
+     {
+      "w": "support",
+      "p": "",
+      "base": "support",
+      "he": "support"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "en",
+      "he": "en"
+     },
+     {
+      "w": "route",
+      "p": "!",
+      "base": "route",
+      "he": "route"
+     }
+    ]
+   },
+   {
+    "start": 962.9,
+    "end": 963.9,
+    "fi": "On route!",
+    "he": "On route!",
+    "std": "On route!",
+    "words": [
+     {
+      "w": "On",
+      "p": "",
+      "base": "On",
+      "he": "On"
+     },
+     {
+      "w": "route",
+      "p": "!",
+      "base": "route",
+      "he": "route"
+     }
+    ]
+   },
+   {
+    "start": 963.9,
+    "end": 976.24,
+    "fi": "Nelly, maybe?",
+    "he": "Nelly, maybe?",
+    "std": "Nelly, maybe?",
+    "words": [
+     {
+      "w": "Nelly",
+      "p": ",",
+      "base": "Nelly",
+      "he": "Nelly"
+     },
+     {
+      "w": "maybe",
+      "p": "?",
+      "base": "maybe",
+      "he": "maybe"
+     }
+    ]
+   },
+   {
+    "start": 976.24,
+    "end": 978.24,
+    "fi": "Oh my god, mä pääsin pakoon!",
+    "he": "Oh my god, I escaped!",
+    "std": "Oh my god, minä pääsin pakoon!",
+    "words": [
+     {
+      "w": "Oh",
+      "p": "",
+      "base": "Oh",
+      "he": "Oh"
+     },
+     {
+      "w": "my",
+      "p": "",
+      "base": "my",
+      "he": "my"
+     },
+     {
+      "w": "god",
+      "p": ",",
+      "base": "god",
+      "he": "god"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "pääsin",
+      "p": "",
+      "base": "päästä",
+      "he": "managed (first-person singular past)"
+     },
+     {
+      "w": "pakoon",
+      "p": "!",
+      "base": "pakoon",
+      "he": "away / to escape"
+     }
+    ]
+   },
+   {
+    "start": 978.24,
+    "end": 980.24,
+    "fi": "Viimeinkin, holy shit!",
+    "he": "Finally, holy shit!",
+    "std": "Viimeinkin, holy shit!",
+    "words": [
+     {
+      "w": "Viimeinkin",
+      "p": ",",
+      "base": "viimeinkin",
+      "he": "finally"
+     },
+     {
+      "w": "holy",
+      "p": "",
+      "base": "holy",
+      "he": "holy"
+     },
+     {
+      "w": "shit",
+      "p": "!",
+      "base": "shit",
+      "he": "shit"
+     }
+    ]
+   },
+   {
+    "start": 983.77,
+    "end": 984.77,
+    "fi": "Lyman?",
+    "he": "Lyman?",
+    "std": "Lyman?",
+    "words": [
+     {
+      "w": "Lyman",
+      "p": "?",
+      "base": "Lyman",
+      "he": "Lyman"
+     }
+    ]
+   },
+   {
+    "start": 984.77,
+    "end": 986.77,
+    "fi": "I'm at the mud park. See you's coming too.",
+    "he": "I'm at the mud park. See you's coming too.",
+    "std": "I'm at the mud park. See you's coming too.",
+    "words": [
+     {
+      "w": "I'm",
+      "p": "",
+      "base": "I'm",
+      "he": "I'm"
+     },
+     {
+      "w": "at",
+      "p": "",
+      "base": "at",
+      "he": "at"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "mud",
+      "p": "",
+      "base": "mud",
+      "he": "mud"
+     },
+     {
+      "w": "park",
+      "p": ".",
+      "base": "park",
+      "he": "park"
+     },
+     {
+      "w": "See",
+      "p": "",
+      "base": "See",
+      "he": "See"
+     },
+     {
+      "w": "you's",
+      "p": "",
+      "base": "you's",
+      "he": "you's"
+     },
+     {
+      "w": "coming",
+      "p": "",
+      "base": "coming",
+      "he": "coming"
+     },
+     {
+      "w": "too",
+      "p": ".",
+      "base": "too",
+      "he": "too"
+     }
+    ]
+   },
+   {
+    "start": 986.77,
+    "end": 988.77,
+    "fi": "Hey, I'm glad you made it!",
+    "he": "Hey, I'm glad you made it!",
+    "std": "Hey, I'm glad you made it!",
+    "words": [
+     {
+      "w": "Hey",
+      "p": ",",
+      "base": "Hey",
+      "he": "Hey"
+     },
+     {
+      "w": "I'm",
+      "p": "",
+      "base": "I'm",
+      "he": "I'm"
+     },
+     {
+      "w": "glad",
+      "p": "",
+      "base": "glad",
+      "he": "glad"
+     },
+     {
+      "w": "you",
+      "p": "",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "made",
+      "p": "",
+      "base": "made",
+      "he": "made"
+     },
+     {
+      "w": "it",
+      "p": "!",
+      "base": "it",
+      "he": "it"
+     }
+    ]
+   },
+   {
+    "start": 988.77,
+    "end": 989.77,
+    "fi": "What?",
+    "he": "What?",
+    "std": "What?",
+    "words": [
+     {
+      "w": "What",
+      "p": "?",
+      "base": "What",
+      "he": "What"
+     }
+    ]
+   },
+   {
+    "start": 989.77,
+    "end": 997.6,
+    "fi": "Wanted levelit katos tosta vaan!",
+    "he": "The wanted levels just vanished like that!",
+    "std": "Wanted levelit katosivat tuosta vaan!",
+    "words": [
+     {
+      "w": "Wanted",
+      "p": "",
+      "base": "Wanted",
+      "he": "Wanted"
+     },
+     {
+      "w": "levelit",
+      "p": "",
+      "base": "leveli",
+      "he": "levels (colloquial nominative plural)"
+     },
+     {
+      "w": "katos",
+      "p": "",
+      "base": "kadota",
+      "he": "vanished (colloquial past)"
+     },
+     {
+      "w": "tosta",
+      "p": "",
+      "base": "tuo",
+      "he": "that (elative + clitic)"
+     },
+     {
+      "w": "vaan",
+      "p": "!",
+      "base": "vaan",
+      "he": "just"
+     }
+    ]
+   },
+   {
+    "start": 997.6,
+    "end": 1001.6,
+    "fi": "Koska mä sattumalt ajoin sinne, missä oli se satanan tehtävä?",
+    "he": "Because I accidentally drove to where that damn mission was?",
+    "std": "Koska minä sattumalta ajoin sinne, missä oli se satanan tehtävä?",
+    "words": [
+     {
+      "w": "Koska",
+      "p": "",
+      "base": "koska",
+      "he": "because"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "sattumalt",
+      "p": "",
+      "base": "sattumalta",
+      "he": "accidentally (colloquial form)"
+     },
+     {
+      "w": "ajoin",
+      "p": "",
+      "base": "ajaa",
+      "he": "drove (first-person singular past)"
+     },
+     {
+      "w": "sinne",
+      "p": ",",
+      "base": "sinne",
+      "he": "there"
+     },
+     {
+      "w": "missä",
+      "p": "",
+      "base": "missä",
+      "he": "where"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was (third-person singular past)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "that"
+     },
+     {
+      "w": "satanan",
+      "p": "",
+      "base": "saatana",
+      "he": "damn / satan's (genitive)"
+     },
+     {
+      "w": "tehtävä",
+      "p": "?",
+      "base": "tehtävä",
+      "he": "mission / task"
+     }
+    ]
+   },
+   {
+    "start": 1001.6,
+    "end": 1003.6,
+    "fi": "Oh my loa!",
+    "he": "Oh my lord!",
+    "std": "Oh my lord!",
+    "words": [
+     {
+      "w": "Oh",
+      "p": "",
+      "base": "Oh",
+      "he": "Oh"
+     },
+     {
+      "w": "my",
+      "p": "",
+      "base": "my",
+      "he": "my"
+     },
+     {
+      "w": "loa",
+      "p": "!",
+      "base": "loa",
+      "he": "lord"
+     }
+    ]
+   },
+   {
+    "start": 1003.6,
+    "end": 1006.6,
+    "fi": "Tsekakaa tää auto, minkä mä löysin, though!",
+    "he": "Check out this car I found, though!",
+    "std": "Tsekatkaas tämä auto, minkä minä löysin, though!",
+    "words": [
+     {
+      "w": "Tsekakaa",
+      "p": "",
+      "base": "tsekata",
+      "he": "check out (imperative plural)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "auto",
+      "p": ",",
+      "base": "auto",
+      "he": "car"
+     },
+     {
+      "w": "minkä",
+      "p": "",
+      "base": "mikä",
+      "he": "which (accusative/partitive)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "löysin",
+      "p": ",",
+      "base": "löytää",
+      "he": "found (first-person singular past)"
+     },
+     {
+      "w": "though",
+      "p": "!",
+      "base": "though",
+      "he": "though"
+     }
+    ]
+   },
+   {
+    "start": 1006.6,
+    "end": 1010.6,
+    "fi": "Kiitos, herra auto. Miks tääl on auto?",
+    "he": "Thank you, Mr. Car. Why is there a car here?",
+    "std": "Kiitos, herra auto. Miksi täällä on auto?",
+    "words": [
+     {
+      "w": "Kiitos",
+      "p": ",",
+      "base": "kiitos",
+      "he": "thanks"
+     },
+     {
+      "w": "herra",
+      "p": "",
+      "base": "herra",
+      "he": "mr / lord"
+     },
+     {
+      "w": "auto",
+      "p": ".",
+      "base": "auto",
+      "he": "car"
+     },
+     {
+      "w": "Miks",
+      "p": "",
+      "base": "miksi",
+      "he": "why (colloquial)"
+     },
+     {
+      "w": "tääl",
+      "p": "",
+      "base": "täällä",
+      "he": "here (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "auto",
+      "p": "?",
+      "base": "auto",
+      "he": "car"
+     }
+    ]
+   },
+   {
+    "start": 1010.6,
+    "end": 1016.6,
+    "fi": "Durn out! Durn out! Durn out! Durn out!",
+    "he": "Burn out! Burn out! Burn out! Burn out!",
+    "std": "Burn out! Burn out! Burn out! Burn out!",
+    "words": [
+     {
+      "w": "Durn",
+      "p": "",
+      "base": "Durn",
+      "he": "Burn"
+     },
+     {
+      "w": "out",
+      "p": "!",
+      "base": "out",
+      "he": "out"
+     },
+     {
+      "w": "Durn",
+      "p": "",
+      "base": "Durn",
+      "he": "Burn"
+     },
+     {
+      "w": "out",
+      "p": "!",
+      "base": "out",
+      "he": "out"
+     },
+     {
+      "w": "Durn",
+      "p": "",
+      "base": "Durn",
+      "he": "Burn"
+     },
+     {
+      "w": "out",
+      "p": "!",
+      "base": "out",
+      "he": "out"
+     },
+     {
+      "w": "Durn",
+      "p": "",
+      "base": "Durn",
+      "he": "Burn"
+     },
+     {
+      "w": "out",
+      "p": "!",
+      "base": "out",
+      "he": "out"
+     }
+    ]
+   },
+   {
+    "start": 1016.6,
+    "end": 1018.6,
+    "fi": "Oh my god!",
+    "he": "Oh my god!",
+    "std": "Oh my god!",
+    "words": [
+     {
+      "w": "Oh",
+      "p": "",
+      "base": "Oh",
+      "he": "Oh"
+     },
+     {
+      "w": "my",
+      "p": "",
+      "base": "my",
+      "he": "my"
+     },
+     {
+      "w": "god",
+      "p": "!",
+      "base": "god",
+      "he": "god"
+     }
+    ]
+   },
+   {
+    "start": 1018.6,
+    "end": 1023.6,
+    "fi": "Some folks are born, made way allergic. All the penis in my mouth, yeah!",
+    "he": "Some folks are born, made way allergic. All the penis in my mouth, yeah!",
+    "std": "Some folks are born, made way allergic. All the penis in my mouth, yeah!",
+    "words": [
+     {
+      "w": "Some",
+      "p": "",
+      "base": "Some",
+      "he": "Some"
+     },
+     {
+      "w": "folks",
+      "p": "",
+      "base": "folks",
+      "he": "folks"
+     },
+     {
+      "w": "are",
+      "p": "",
+      "base": "are",
+      "he": "are"
+     },
+     {
+      "w": "born",
+      "p": ",",
+      "base": "born",
+      "he": "born"
+     },
+     {
+      "w": "made",
+      "p": "",
+      "base": "made",
+      "he": "made"
+     },
+     {
+      "w": "way",
+      "p": "",
+      "base": "way",
+      "he": "way"
+     },
+     {
+      "w": "allergic",
+      "p": ".",
+      "base": "allergic",
+      "he": "allergic"
+     },
+     {
+      "w": "All",
+      "p": "",
+      "base": "All",
+      "he": "All"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "penis",
+      "p": "",
+      "base": "penis",
+      "he": "penis"
+     },
+     {
+      "w": "in",
+      "p": "",
+      "base": "in",
+      "he": "in"
+     },
+     {
+      "w": "my",
+      "p": "",
+      "base": "my",
+      "he": "my"
+     },
+     {
+      "w": "mouth",
+      "p": ",",
+      "base": "mouth",
+      "he": "mouth"
+     },
+     {
+      "w": "yeah",
+      "p": "!",
+      "base": "yeah",
+      "he": "yeah"
+     }
+    ]
+   },
+   {
+    "start": 1023.6,
+    "end": 1025.6,
+    "fi": "Tuo yks vetää tuolkin tosi kovaa!",
+    "he": "That one is driving really fast there too!",
+    "std": "Tuo yksi vetää tuollakin todella kovaa!",
+    "words": [
+     {
+      "w": "Tuo",
+      "p": "",
+      "base": "tuo",
+      "he": "that (nominative singular)"
+     },
+     {
+      "w": "yks",
+      "p": "",
+      "base": "yksi",
+      "he": "one (colloquial) (nominative singular)"
+     },
+     {
+      "w": "vetää",
+      "p": "",
+      "base": "vetää",
+      "he": "drives (third-person singular)"
+     },
+     {
+      "w": "tuolkin",
+      "p": "",
+      "base": "tuolla",
+      "he": "there (with clitic -kin) (inessive)"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really (adverb)"
+     },
+     {
+      "w": "kovaa",
+      "p": "!",
+      "base": "kovaa",
+      "he": "fast (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1025.6,
+    "end": 1028.6,
+    "fi": "Ei, mä en pysty pitää R2st kovempaa pohjas.",
+    "he": "No, I can't keep R2 pressed down any harder.",
+    "std": "Ei, minä en pysty pitämään R2:sta kovempaa pohjassa.",
+    "words": [
+     {
+      "w": "Ei",
+      "p": ",",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "not (first-person singular)"
+     },
+     {
+      "w": "pysty",
+      "p": "",
+      "base": "pystyä",
+      "he": "can (connegative)"
+     },
+     {
+      "w": "pitää",
+      "p": "",
+      "base": "pitää",
+      "he": "keep (first infinitive)"
+     },
+     {
+      "w": "R2st",
+      "p": "",
+      "base": "R2",
+      "he": "R2 (partitive)"
+     },
+     {
+      "w": "kovempaa",
+      "p": "",
+      "base": "kova",
+      "he": "harder (comparative partitive)"
+     },
+     {
+      "w": "pohjas",
+      "p": ".",
+      "base": "pohja",
+      "he": "down (inessive)"
+     }
+    ]
+   },
+   {
+    "start": 1028.6,
+    "end": 1030.6,
+    "fi": "Tuon kuulkaa semmonen juttu.",
+    "he": "That's, listen, sort of a thing.",
+    "std": "Tuohan on kuulkaa semmoinen juttu.",
+    "words": [
+     {
+      "w": "Tuon",
+      "p": "",
+      "base": "tuo",
+      "he": "that (genitive singular)"
+     },
+     {
+      "w": "kuulkaa",
+      "p": "",
+      "base": "kuulla",
+      "he": "listen (imperative plural)"
+     },
+     {
+      "w": "semmonen",
+      "p": "",
+      "base": "semmoinen",
+      "he": "sort of (nominative singular)"
+     },
+     {
+      "w": "juttu",
+      "p": ".",
+      "base": "juttu",
+      "he": "thing (nominative singular)"
+     }
+    ]
+   },
+   {
+    "start": 1030.6,
+    "end": 1035.6,
+    "fi": "No eihän tää sitte tappatu. Saadaan telos ittensä.",
+    "he": "Well, this isn't killing us yet. We're going to hurt ourselves.",
+    "std": "No eihän tämä sitten tapata. Saadaan telottua itsemme.",
+    "words": [
+     {
+      "w": "No",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "eihän",
+      "p": "",
+      "base": "ei",
+      "he": "not (with clitic -hän)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial) (nominative singular)"
+     },
+     {
+      "w": "sitte",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "tappatu",
+      "p": ".",
+      "base": "tappaa",
+      "he": "kill (colloquial) (indicative present)"
+     },
+     {
+      "w": "Saadaan",
+      "p": "",
+      "base": "saada",
+      "he": "we get (passive present)"
+     },
+     {
+      "w": "telos",
+      "p": "",
+      "base": "teloa",
+      "he": "hurt (colloquial) (past participle)"
+     },
+     {
+      "w": "ittensä",
+      "p": ".",
+      "base": "itse",
+      "he": "ourselves (illative with possessive suffix)"
+     }
+    ]
+   },
+   {
+    "start": 1035.6,
+    "end": 1037.6,
+    "fi": "Ah, mut sielt tulee joku auto täysilohi.",
+    "he": "Ah, but some car is coming from there at full speed.",
+    "std": "Ah, mutta sieltä tulee joku auto täysillä.",
+    "words": [
+     {
+      "w": "Ah",
+      "p": ",",
+      "base": "ah",
+      "he": "ah"
+     },
+     {
+      "w": "mut",
+      "p": "",
+      "base": "mutta",
+      "he": "but (colloquial)"
+     },
+     {
+      "w": "sielt",
+      "p": "",
+      "base": "sieltä",
+      "he": "from there (colloquial)"
+     },
+     {
+      "w": "tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "comes (third-person singular)"
+     },
+     {
+      "w": "joku",
+      "p": "",
+      "base": "joku",
+      "he": "some (nominative singular)"
+     },
+     {
+      "w": "auto",
+      "p": "",
+      "base": "auto",
+      "he": "car (nominative singular)"
+     },
+     {
+      "w": "täysilohi",
+      "p": ".",
+      "base": "täysi",
+      "he": "at full speed (colloquial compound)"
+     }
+    ]
+   },
+   {
+    "start": 1037.6,
+    "end": 1039.6,
+    "fi": "Aa, sekin menee pusikkoon, nice.",
+    "he": "Ah, it's going into the bushes too, nice.",
+    "std": "Aa, sekin menee pusikkoon, nice.",
+    "words": [
+     {
+      "w": "Aa",
+      "p": ",",
+      "base": "aa",
+      "he": "ah"
+     },
+     {
+      "w": "sekin",
+      "p": "",
+      "base": "se",
+      "he": "it (with clitic -kin) (nominative singular)"
+     },
+     {
+      "w": "menee",
+      "p": "",
+      "base": "mennä",
+      "he": "goes (third-person singular)"
+     },
+     {
+      "w": "pusikkoon",
+      "p": ",",
+      "base": "pusikko",
+      "he": "into the bushes (illative singular)"
+     },
+     {
+      "w": "nice",
+      "p": ".",
+      "base": "nice",
+      "he": "nice"
+     }
+    ]
+   },
+   {
+    "start": 1039.6,
+    "end": 1042.6,
+    "fi": "Täs on tämmönen keissi, et voittaja on se, joka pysyy pystyssä, eiks?",
+    "he": "Here's the kind of case where the winner is the one who stays upright, right?",
+    "std": "Tässä on tämmöinen keissi, että voittaja on se, joka pysyy pystyssä, eikö?",
+    "words": [
+     {
+      "w": "Täs",
+      "p": "",
+      "base": "tämä",
+      "he": "here (colloquial) (inessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (third-person singular)"
+     },
+     {
+      "w": "tämmönen",
+      "p": "",
+      "base": "tämmöinen",
+      "he": "this kind of (nominative singular)"
+     },
+     {
+      "w": "keissi",
+      "p": ",",
+      "base": "keissi",
+      "he": "case (nominative singular)"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "että",
+      "he": "that (colloquial)"
+     },
+     {
+      "w": "voittaja",
+      "p": "",
+      "base": "voittaja",
+      "he": "winner (nominative singular)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (third-person singular)"
+     },
+     {
+      "w": "se",
+      "p": ",",
+      "base": "se",
+      "he": "that (nominative singular)"
+     },
+     {
+      "w": "joka",
+      "p": "",
+      "base": "joka",
+      "he": "who (nominative singular)"
+     },
+     {
+      "w": "pysyy",
+      "p": "",
+      "base": "pysyä",
+      "he": "stays (third-person singular)"
+     },
+     {
+      "w": "pystyssä",
+      "p": ",",
+      "base": "pystyssä",
+      "he": "upright (inessive)"
+     },
+     {
+      "w": "eiks",
+      "p": "?",
+      "base": "eikö",
+      "he": "right? (colloquial contracted)"
+     }
+    ]
+   },
+   {
+    "start": 1042.6,
+    "end": 1043.6,
+    "fi": "Se on vähän semmoinen.",
+    "he": "It's a bit like that.",
+    "std": "Se on vähän semmoinen.",
+    "words": [
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "it (nominative singular)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (third-person singular)"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a bit"
+     },
+     {
+      "w": "semmoinen",
+      "p": ".",
+      "base": "semmoinen",
+      "he": "like that (nominative singular)"
+     }
+    ]
+   },
+   {
+    "start": 1043.6,
+    "end": 1049.38,
+    "fi": "Yee-haw! Winnings!",
+    "he": "Yee-haw! Winnings!",
+    "std": "Yee-haw! Winnings!",
+    "words": [
+     {
+      "w": "Yee-haw",
+      "p": "!",
+      "base": "Yee-haw",
+      "he": "Yee-haw"
+     },
+     {
+      "w": "Winnings",
+      "p": "!",
+      "base": "Winnings",
+      "he": "Winnings"
+     }
+    ]
+   },
+   {
+    "start": 1049.38,
+    "end": 1054.34,
+    "fi": "Mä en voinu kontrolloida sitä.",
+    "he": "I couldn't control it.",
+    "std": "Minä en voinut kontrolloida sitä.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "not (first-person singular)"
+     },
+     {
+      "w": "voinu",
+      "p": "",
+      "base": "voida",
+      "he": "could (past participle)"
+     },
+     {
+      "w": "kontrolloida",
+      "p": "",
+      "base": "kontrolloida",
+      "he": "control (first infinitive)"
+     },
+     {
+      "w": "sitä",
+      "p": ".",
+      "base": "se",
+      "he": "it (partitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 1054.34,
+    "end": 1057.34,
+    "fi": "Okei, voidaan lähtee täält. Tää oli ihan hirvittävää paskaa.",
+    "he": "Okay, we can leave from here. This was absolute crap.",
+    "std": "Okei, voidaan lähteä täältä. Tämä oli ihan hirvittävää paskaa.",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "voidaan",
+      "p": "",
+      "base": "voida",
+      "he": "we can (passive present)"
+     },
+     {
+      "w": "lähtee",
+      "p": "",
+      "base": "lähteä",
+      "he": "leave (first infinitive)"
+     },
+     {
+      "w": "täält",
+      "p": ".",
+      "base": "täältä",
+      "he": "from here (colloquial)"
+     },
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial) (nominative singular)"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was (third-person singular past)"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "completely"
+     },
+     {
+      "w": "hirvittävää",
+      "p": "",
+      "base": "hirvittävä",
+      "he": "horrible (partitive singular)"
+     },
+     {
+      "w": "paskaa",
+      "p": ".",
+      "base": "paska",
+      "he": "crap (partitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 1057.34,
+    "end": 1060.34,
+    "fi": "Aaaa, katoa ne halaa!",
+    "he": "Aaaa, look, they're hugging!",
+    "std": "Aaaa, katso, ne halaa!",
+    "words": [
+     {
+      "w": "Aaaa",
+      "p": ",",
+      "base": "aaaa",
+      "he": "ah"
+     },
+     {
+      "w": "katoa",
+      "p": "",
+      "base": "katsoa",
+      "he": "look (colloquial imperative)"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "ne",
+      "he": "they (colloquial) (nominative plural)"
+     },
+     {
+      "w": "halaa",
+      "p": "!",
+      "base": "halata",
+      "he": "hug (colloquial present)"
+     }
+    ]
+   },
+   {
+    "start": 1060.34,
+    "end": 1066.34,
+    "fi": "Ette ammu mun autoon! Mä oon käyny ampumaradalla, minä varoitan teitä.",
+    "he": "Don't shoot at my car! I've been to the shooting range, I'm warning you.",
+    "std": "Ette ammu minuun autoosi! Minä olen käynyt ampumaradalla, minä varoitan teitä.",
+    "words": [
+     {
+      "w": "Ette",
+      "p": "",
+      "base": "ei",
+      "he": "not (second-person plural)"
+     },
+     {
+      "w": "ammu",
+      "p": "",
+      "base": "ampua",
+      "he": "shoot (present plural)"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial possessive form)"
+     },
+     {
+      "w": "autoon",
+      "p": "!",
+      "base": "auto",
+      "he": "car (illative singular with possessive)"
+     },
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "oon",
+      "p": "",
+      "base": "olla",
+      "he": "have (first-person singular)"
+     },
+     {
+      "w": "käyny",
+      "p": "",
+      "base": "käydä",
+      "he": "been (past participle)"
+     },
+     {
+      "w": "ampumaradalla",
+      "p": ",",
+      "base": "ampumarata",
+      "he": "shooting range (adessive singular)"
+     },
+     {
+      "w": "minä",
+      "p": "",
+      "base": "minä",
+      "he": "I (nominative singular)"
+     },
+     {
+      "w": "varoitan",
+      "p": "",
+      "base": "varoittaa",
+      "he": "warn (first-person singular)"
+     },
+     {
+      "w": "teitä",
+      "p": ".",
+      "base": "sinä",
+      "he": "you (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 1066.34,
+    "end": 1069.34,
+    "fi": "Teille tulee käymään erittäin huonosti.",
+    "he": "You're going to have a very bad time.",
+    "std": "Teille tulee käymään erittäin huonosti.",
+    "words": [
+     {
+      "w": "Teille",
+      "p": "",
+      "base": "sinä",
+      "he": "you (allative plural)"
+     },
+     {
+      "w": "tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "will (third-person singular)"
+     },
+     {
+      "w": "käymään",
+      "p": "",
+      "base": "käydä",
+      "he": "turn out (third infinitive illative)"
+     },
+     {
+      "w": "erittäin",
+      "p": "",
+      "base": "erittäin",
+      "he": "extremely"
+     },
+     {
+      "w": "huonosti",
+      "p": ".",
+      "base": "huonosti",
+      "he": "badly"
+     }
+    ]
+   },
+   {
+    "start": 1070.34,
+    "end": 1078.06,
+    "fi": "Yeah, baby! You like my new toy? Signed and used!",
+    "he": "Yeah, baby! You like my new toy? Signed and used!",
+    "std": "Yeah, baby! You like my new toy? Signed and used!",
+    "words": [
+     {
+      "w": "Yeah",
+      "p": ",",
+      "base": "Yeah",
+      "he": "Yeah"
+     },
+     {
+      "w": "baby",
+      "p": "!",
+      "base": "baby",
+      "he": "baby"
+     },
+     {
+      "w": "You",
+      "p": "",
+      "base": "You",
+      "he": "You"
+     },
+     {
+      "w": "like",
+      "p": "",
+      "base": "like",
+      "he": "like"
+     },
+     {
+      "w": "my",
+      "p": "",
+      "base": "my",
+      "he": "my"
+     },
+     {
+      "w": "new",
+      "p": "",
+      "base": "new",
+      "he": "new"
+     },
+     {
+      "w": "toy",
+      "p": "?",
+      "base": "toy",
+      "he": "toy"
+     },
+     {
+      "w": "Signed",
+      "p": "",
+      "base": "Signed",
+      "he": "Signed"
+     },
+     {
+      "w": "and",
+      "p": "",
+      "base": "and",
+      "he": "and"
+     },
+     {
+      "w": "used",
+      "p": "!",
+      "base": "used",
+      "he": "used"
+     }
+    ]
+   },
+   {
+    "start": 1078.06,
+    "end": 1085.09,
+    "fi": "Come get some!",
+    "he": "Come get some!",
+    "std": "Come get some!",
+    "words": [
+     {
+      "w": "Come",
+      "p": "",
+      "base": "Come",
+      "he": "Come"
+     },
+     {
+      "w": "get",
+      "p": "",
+      "base": "get",
+      "he": "get"
+     },
+     {
+      "w": "some",
+      "p": "!",
+      "base": "some",
+      "he": "some"
+     }
+    ]
+   },
+   {
+    "start": 1100.11,
+    "end": 1101.11,
+    "fi": "Smoothie.",
+    "he": "Smoothie.",
+    "std": "Smoothie.",
+    "words": [
+     {
+      "w": "Smoothie",
+      "p": ".",
+      "base": "Smoothie",
+      "he": "Smoothie"
+     }
+    ]
+   },
+   {
+    "start": 1101.11,
+    "end": 1104.11,
+    "fi": "Mä tuun, mä tuun, mä tuun, mä tuun, mä tuun, mä tuun, mä tuun, mä tuun, mä tuun, mä tuun, mä tuun, mä tuun, mä tuun, mä tuun, mä tuun, mä tuun.",
+    "he": "I'm coming, I'm coming, I'm coming, I'm coming, I'm coming, I'm coming, I'm coming, I'm coming, I'm coming, I'm coming, I'm coming, I'm coming, I'm coming, I'm coming, I'm coming, I'm coming.",
+    "std": "Minä tulen, minä tulen, minä tulen, minä tulen, minä tulen, minä tulen, minä tulen, minä tulen, minä tulen, minä tulen, minä tulen, minä tulen, minä tulen, minä tulen, minä tulen, minä tulen.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "tuun",
+      "p": ",",
+      "base": "tulla",
+      "he": "am coming (colloquial first-person singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "tuun",
+      "p": ",",
+      "base": "tulla",
+      "he": "am coming (colloquial first-person singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "tuun",
+      "p": ",",
+      "base": "tulla",
+      "he": "am coming (colloquial first-person singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "tuun",
+      "p": ",",
+      "base": "tulla",
+      "he": "am coming (colloquial first-person singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "tuun",
+      "p": ",",
+      "base": "tulla",
+      "he": "am coming (colloquial first-person singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "tuun",
+      "p": ",",
+      "base": "tulla",
+      "he": "am coming (colloquial first-person singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "tuun",
+      "p": ",",
+      "base": "tulla",
+      "he": "am coming (colloquial first-person singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "tuun",
+      "p": ",",
+      "base": "tulla",
+      "he": "am coming (colloquial first-person singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "tuun",
+      "p": ",",
+      "base": "tulla",
+      "he": "am coming (colloquial first-person singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "tuun",
+      "p": ",",
+      "base": "tulla",
+      "he": "am coming (colloquial first-person singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "tuun",
+      "p": ",",
+      "base": "tulla",
+      "he": "am coming (colloquial first-person singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "tuun",
+      "p": ",",
+      "base": "tulla",
+      "he": "am coming (colloquial first-person singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "tuun",
+      "p": ",",
+      "base": "tulla",
+      "he": "am coming (colloquial first-person singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "tuun",
+      "p": ",",
+      "base": "tulla",
+      "he": "am coming (colloquial first-person singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "tuun",
+      "p": ",",
+      "base": "tulla",
+      "he": "am coming (colloquial first-person singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial) (nominative singular)"
+     },
+     {
+      "w": "tuun",
+      "p": ".",
+      "base": "tulla",
+      "he": "am coming (colloquial first-person singular)"
+     }
+    ]
+   },
+   {
+    "start": 1104.11,
+    "end": 1105.11,
+    "fi": "Takaapäin!",
+    "he": "From behind!",
+    "std": "Takaapäin!",
+    "words": [
+     {
+      "w": "Takaapäin",
+      "p": "!",
+      "base": "takaapäin",
+      "he": "from behind"
+     }
+    ]
+   },
+   {
+    "start": 1105.11,
+    "end": 1109.11,
+    "fi": "That's... ei, ei, ei, toi ei oo todellakaan se, mitä se toimii.",
+    "he": "That's... no, no, no, that's really not how it works.",
+    "std": "That's... ei, ei, ei, tuo ei ole todellakaan se, miten se toimii.",
+    "words": [
+     {
+      "w": "That's",
+      "p": "...",
+      "base": "That's",
+      "he": "That's"
+     },
+     {
+      "w": "ei",
+      "p": ",",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "ei",
+      "p": ",",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "ei",
+      "p": ",",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial) (nominative singular)"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not (third-person singular)"
+     },
+     {
+      "w": "oo",
+      "p": "",
+      "base": "olla",
+      "he": "is (colloquial connegative)"
+     },
+     {
+      "w": "todellakaan",
+      "p": "",
+      "base": "todellakaan",
+      "he": "really not"
+     },
+     {
+      "w": "se",
+      "p": ",",
+      "base": "se",
+      "he": "that (nominative singular)"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive singular)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it (nominative singular)"
+     },
+     {
+      "w": "toimii",
+      "p": ".",
+      "base": "toimia",
+      "he": "works (third-person singular)"
+     }
+    ]
+   },
+   {
+    "start": 1110.11,
+    "end": 1118.6,
+    "fi": "Ei, ei hätää, babe, babe, ei hätää. Meil on kakssytviis tonnia. Kyme yks turki matka sulle saadaan.",
+    "he": "No, no worries, babe, babe, no worries. We have twenty-five grand. We can get you one Turkey trip.",
+    "std": "Ei, ei hätää, babe, babe, ei hätää. Meillä on kaksikymmentäviisi tuhatta. Saamme sinulle yhden Turkin matkan.",
+    "words": [
+     {
+      "w": "Ei",
+      "p": ",",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "hätää",
+      "p": ",",
+      "base": "hätä",
+      "he": "worry (partitive singular)"
+     },
+     {
+      "w": "babe",
+      "p": ",",
+      "base": "babe",
+      "he": "babe"
+     },
+     {
+      "w": "babe",
+      "p": ",",
+      "base": "babe",
+      "he": "babe"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "hätää",
+      "p": ".",
+      "base": "hätä",
+      "he": "worry (partitive singular)"
+     },
+     {
+      "w": "Meil",
+      "p": "",
+      "base": "minä",
+      "he": "we (colloquial) (adessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "have (third-person singular)"
+     },
+     {
+      "w": "kakssytviis",
+      "p": "",
+      "base": "kaksikymmentäviisi",
+      "he": "twenty-five (colloquial)"
+     },
+     {
+      "w": "tonnia",
+      "p": ".",
+      "base": "tonni",
+      "he": "grand (partitive plural)"
+     },
+     {
+      "w": "Kyme",
+      "p": "",
+      "base": "Kyme",
+      "he": "[unclear transcription] (colloquial)"
+     },
+     {
+      "w": "yks",
+      "p": "",
+      "base": "yksi",
+      "he": "one (nominative singular)"
+     },
+     {
+      "w": "turki",
+      "p": "",
+      "base": "turki",
+      "he": "Turkey (colloquial genitive)"
+     },
+     {
+      "w": "matka",
+      "p": "",
+      "base": "matka",
+      "he": "trip (nominative singular)"
+     },
+     {
+      "w": "sulle",
+      "p": "",
+      "base": "sinä",
+      "he": "you (allative)"
+     },
+     {
+      "w": "saadaan",
+      "p": ".",
+      "base": "saada",
+      "he": "we get (passive present)"
+     }
+    ]
+   },
+   {
+    "start": 1118.6,
+    "end": 1119.6,
+    "fi": "Kyme yks turki matka sulle saadaan.",
+    "he": "We can get you one Turkey trip.",
+    "std": "Saamme sinulle yhden Turkin matkan.",
+    "words": [
+     {
+      "w": "Kyme",
+      "p": "",
+      "base": "Kyme",
+      "he": "[unclear transcription] (colloquial)"
+     },
+     {
+      "w": "yks",
+      "p": "",
+      "base": "yksi",
+      "he": "one (nominative singular)"
+     },
+     {
+      "w": "turki",
+      "p": "",
+      "base": "turki",
+      "he": "Turkey (colloquial genitive)"
+     },
+     {
+      "w": "matka",
+      "p": "",
+      "base": "matka",
+      "he": "trip (nominative singular)"
+     },
+     {
+      "w": "sulle",
+      "p": "",
+      "base": "sinä",
+      "he": "you (allative)"
+     },
+     {
+      "w": "saadaan",
+      "p": ".",
+      "base": "saada",
+      "he": "we get (passive present)"
+     }
+    ]
+   },
+   {
+    "start": 1119.6,
+    "end": 1121.6,
+    "fi": "Tulee yhden tubettajan, sillä on referenssikoodi.",
+    "he": "It comes from some YouTuber, he has a referral code.",
+    "std": "Tulee yhdeltä tubettajalta, sillä on referenssikoodi.",
+    "words": [
+     {
+      "w": "Tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "comes (third-person singular)"
+     },
+     {
+      "w": "yhden",
+      "p": "",
+      "base": "yksi",
+      "he": "one (elative singular)"
+     },
+     {
+      "w": "tubettajan",
+      "p": ",",
+      "base": "tubettaja",
+      "he": "YouTuber (elative singular)"
+     },
+     {
+      "w": "sillä",
+      "p": "",
+      "base": "se",
+      "he": "he (colloquial adessive with possessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has (third-person singular)"
+     },
+     {
+      "w": "referenssikoodi",
+      "p": ".",
+      "base": "referenssikoodi",
+      "he": "referral code (nominative singular)"
+     }
+    ]
+   },
+   {
+    "start": 1121.6,
+    "end": 1124.6,
+    "fi": "Tiettis, mitä täs tapahtuu nyt? Tutoriaali viimeinkin läpi.",
+    "he": "Dude, what's happening here now? Tutorial finally beaten.",
+    "std": "Tiedätkö, mitä tässä tapahtuu nyt? Tutoriaali vihdoin läpi.",
+    "words": [
+     {
+      "w": "Tiettis",
+      "p": ",",
+      "base": "tiettis",
+      "he": "dude (colloquial slang)"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive singular)"
+     },
+     {
+      "w": "täs",
+      "p": "",
+      "base": "tämä",
+      "he": "here (colloquial) (inessive)"
+     },
+     {
+      "w": "tapahtuu",
+      "p": "",
+      "base": "tapahtua",
+      "he": "happens (third-person singular)"
+     },
+     {
+      "w": "nyt",
+      "p": "?",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "Tutoriaali",
+      "p": "",
+      "base": "tutoriaali",
+      "he": "tutorial (nominative singular)"
+     },
+     {
+      "w": "viimeinkin",
+      "p": "",
+      "base": "viimeinkin",
+      "he": "finally"
+     },
+     {
+      "w": "läpi",
+      "p": ".",
+      "base": "läpi",
+      "he": "through"
+     }
+    ]
+   },
+   {
+    "start": 1124.6,
+    "end": 1126.6,
+    "fi": "This is Vice City, baby!",
+    "he": "This is Vice City, baby!",
+    "std": "This is Vice City, baby!",
+    "words": [
+     {
+      "w": "This",
+      "p": "",
+      "base": "This",
+      "he": "This"
+     },
+     {
+      "w": "is",
+      "p": "",
+      "base": "is",
+      "he": "is"
+     },
+     {
+      "w": "Vice",
+      "p": "",
+      "base": "Vice",
+      "he": "Vice"
+     },
+     {
+      "w": "City",
+      "p": ",",
+      "base": "City",
+      "he": "City"
+     },
+     {
+      "w": "baby",
+      "p": "!",
+      "base": "baby",
+      "he": "baby"
+     }
+    ]
+   },
+   {
+    "start": 1126.6,
+    "end": 1130.6,
+    "fi": "She big love bitch, I'm bigger. Dimes make little bitty bitches feel bitter. Mm, yeah.",
+    "he": "She big love bitch, I'm bigger. Dimes make little bitty bitches feel bitter. Mm, yeah.",
+    "std": "She big love bitch, I'm bigger. Dimes make little bitty bitches feel bitter. Mm, yeah.",
+    "words": [
+     {
+      "w": "She",
+      "p": "",
+      "base": "She",
+      "he": "She"
+     },
+     {
+      "w": "big",
+      "p": "",
+      "base": "big",
+      "he": "big"
+     },
+     {
+      "w": "love",
+      "p": "",
+      "base": "love",
+      "he": "love"
+     },
+     {
+      "w": "bitch",
+      "p": ",",
+      "base": "bitch",
+      "he": "bitch"
+     },
+     {
+      "w": "I'm",
+      "p": "",
+      "base": "I'm",
+      "he": "I'm"
+     },
+     {
+      "w": "bigger",
+      "p": ".",
+      "base": "bigger",
+      "he": "bigger"
+     },
+     {
+      "w": "Dimes",
+      "p": "",
+      "base": "Dimes",
+      "he": "Dimes"
+     },
+     {
+      "w": "make",
+      "p": "",
+      "base": "make",
+      "he": "make"
+     },
+     {
+      "w": "little",
+      "p": "",
+      "base": "little",
+      "he": "little"
+     },
+     {
+      "w": "bitty",
+      "p": "",
+      "base": "bitty",
+      "he": "bitty"
+     },
+     {
+      "w": "bitches",
+      "p": "",
+      "base": "bitches",
+      "he": "bitches"
+     },
+     {
+      "w": "feel",
+      "p": "",
+      "base": "feel",
+      "he": "feel"
+     },
+     {
+      "w": "bitter",
+      "p": ".",
+      "base": "bitter",
+      "he": "bitter"
+     },
+     {
+      "w": "Mm",
+      "p": ",",
+      "base": "Mm",
+      "he": "Mm"
+     },
+     {
+      "w": "yeah",
+      "p": ".",
+      "base": "yeah",
+      "he": "yeah"
+     }
+    ]
+   },
+   {
+    "start": 1130.6,
+    "end": 1133.6,
+    "fi": "Fuck em, I don't duck em. Kiss my asshole, come here, pucker.",
+    "he": "Fuck em, I don't duck em. Kiss my asshole, come here, pucker.",
+    "std": "Fuck em, I don't duck em. Kiss my asshole, come here, pucker.",
+    "words": [
+     {
+      "w": "Fuck",
+      "p": "",
+      "base": "Fuck",
+      "he": "Fuck"
+     },
+     {
+      "w": "em",
+      "p": ",",
+      "base": "em",
+      "he": "em"
+     },
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "don't",
+      "p": "",
+      "base": "don't",
+      "he": "don't"
+     },
+     {
+      "w": "duck",
+      "p": "",
+      "base": "duck",
+      "he": "duck"
+     },
+     {
+      "w": "em",
+      "p": ".",
+      "base": "em",
+      "he": "em"
+     },
+     {
+      "w": "Kiss",
+      "p": "",
+      "base": "Kiss",
+      "he": "Kiss"
+     },
+     {
+      "w": "my",
+      "p": "",
+      "base": "my",
+      "he": "my"
+     },
+     {
+      "w": "asshole",
+      "p": ",",
+      "base": "asshole",
+      "he": "asshole"
+     },
+     {
+      "w": "come",
+      "p": "",
+      "base": "come",
+      "he": "come"
+     },
+     {
+      "w": "here",
+      "p": ",",
+      "base": "here",
+      "he": "here"
+     },
+     {
+      "w": "pucker",
+      "p": ".",
+      "base": "pucker",
+      "he": "pucker"
+     }
+    ]
+   },
+   {
+    "start": 1133.6,
+    "end": 1134.6,
+    "fi": "How she fucking up the K-Wave?",
+    "he": "How she fucking up the K-Wave?",
+    "std": "How she fucking up the K-Wave?",
+    "words": [
+     {
+      "w": "How",
+      "p": "",
+      "base": "How",
+      "he": "How"
+     },
+     {
+      "w": "she",
+      "p": "",
+      "base": "she",
+      "he": "she"
+     },
+     {
+      "w": "fucking",
+      "p": "",
+      "base": "fucking",
+      "he": "fucking"
+     },
+     {
+      "w": "up",
+      "p": "",
+      "base": "up",
+      "he": "up"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "K-Wave",
+      "p": "?",
+      "base": "K-Wave",
+      "he": "K-Wave"
+     }
+    ]
+   },
+   {
+    "start": 1134.6,
+    "end": 1136.6,
+    "fi": "Fuck this fuck shit bitch ass.",
+    "he": "Fuck this fuck shit bitch ass.",
+    "std": "Fuck this fuck shit bitch ass.",
+    "words": [
+     {
+      "w": "Fuck",
+      "p": "",
+      "base": "Fuck",
+      "he": "Fuck"
+     },
+     {
+      "w": "this",
+      "p": "",
+      "base": "this",
+      "he": "this"
+     },
+     {
+      "w": "fuck",
+      "p": "",
+      "base": "fuck",
+      "he": "fuck"
+     },
+     {
+      "w": "shit",
+      "p": "",
+      "base": "shit",
+      "he": "shit"
+     },
+     {
+      "w": "bitch",
+      "p": "",
+      "base": "bitch",
+      "he": "bitch"
+     },
+     {
+      "w": "ass",
+      "p": ".",
+      "base": "ass",
+      "he": "ass"
+     }
+    ]
+   },
+   {
+    "start": 1136.6,
+    "end": 1137.6,
+    "fi": "N-sana.",
+    "he": "The N-word.",
+    "std": "N-sana.",
+    "words": [
+     {
+      "w": "N-sana",
+      "p": ".",
+      "base": "N-sana",
+      "he": "N-word (compound nominative)"
+     }
+    ]
+   },
+   {
+    "start": 1138.6,
+    "end": 1139.6,
+    "fi": "Eiks se oo hyvä biisi?",
+    "he": "Isn't it a good song?",
+    "std": "Eikö se ole hyvä biisi?",
+    "words": [
+     {
+      "w": "Eiks",
+      "p": "",
+      "base": "ei",
+      "he": "isn't (clitic)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "oo",
+      "p": "",
+      "base": "olla",
+      "he": "is (colloquial)"
+     },
+     {
+      "w": "hyvä",
+      "p": "",
+      "base": "hyvä",
+      "he": "good"
+     },
+     {
+      "w": "biisi",
+      "p": "?",
+      "base": "biisi",
+      "he": "song"
+     }
+    ]
+   },
+   {
+    "start": 1139.6,
+    "end": 1141.6,
+    "fi": "Eikä mun tarvi kuunnella tätä paskaa.",
+    "he": "And I don't have to listen to this crap.",
+    "std": "Eikä minun tarvitse kuunnella tätä paskaa.",
+    "words": [
+     {
+      "w": "Eikä",
+      "p": "",
+      "base": "eikä",
+      "he": "and not"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (genitive)"
+     },
+     {
+      "w": "tarvi",
+      "p": "",
+      "base": "tarvita",
+      "he": "need to"
+     },
+     {
+      "w": "kuunnella",
+      "p": "",
+      "base": "kuunnella",
+      "he": "listen"
+     },
+     {
+      "w": "tätä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (partitive)"
+     },
+     {
+      "w": "paskaa",
+      "p": ".",
+      "base": "paska",
+      "he": "crap (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1146.01,
+    "end": 1147.01,
+    "fi": "Kuts holes ass, nyt!",
+    "he": "Cut his ass, now!",
+    "std": "Cut holes ass, nyt!",
+    "words": [
+     {
+      "w": "Kuts",
+      "p": "",
+      "base": "Kuts",
+      "he": "Cut"
+     },
+     {
+      "w": "holes",
+      "p": "",
+      "base": "holes",
+      "he": "holes"
+     },
+     {
+      "w": "ass",
+      "p": ",",
+      "base": "ass",
+      "he": "ass"
+     },
+     {
+      "w": "nyt",
+      "p": "!",
+      "base": "nyt",
+      "he": "now"
+     }
+    ]
+   },
+   {
+    "start": 1147.01,
+    "end": 1148.01,
+    "fi": "Come on!",
+    "he": "Come on!",
+    "std": "Come on!",
+    "words": [
+     {
+      "w": "Come",
+      "p": "",
+      "base": "Come",
+      "he": "Come"
+     },
+     {
+      "w": "on",
+      "p": "!",
+      "base": "on",
+      "he": "on"
+     }
+    ]
+   },
+   {
+    "start": 1148.01,
+    "end": 1149.01,
+    "fi": "Mind your P's and Q's, don't eat em, ma.",
+    "he": "Mind your P's and Q's, don't eat 'em, ma.",
+    "std": "Mind your P's and Q's, don't eat em, ma.",
+    "words": [
+     {
+      "w": "Mind",
+      "p": "",
+      "base": "Mind",
+      "he": "Mind"
+     },
+     {
+      "w": "your",
+      "p": "",
+      "base": "your",
+      "he": "your"
+     },
+     {
+      "w": "P's",
+      "p": "",
+      "base": "P's",
+      "he": "P's"
+     },
+     {
+      "w": "and",
+      "p": "",
+      "base": "and",
+      "he": "and"
+     },
+     {
+      "w": "Q's",
+      "p": ",",
+      "base": "Q's",
+      "he": "Q's"
+     },
+     {
+      "w": "don't",
+      "p": "",
+      "base": "don't",
+      "he": "don't"
+     },
+     {
+      "w": "eat",
+      "p": "",
+      "base": "eat",
+      "he": "eat"
+     },
+     {
+      "w": "em",
+      "p": ",",
+      "base": "em",
+      "he": "em"
+     },
+     {
+      "w": "ma",
+      "p": ".",
+      "base": "ma",
+      "he": "ma"
+     }
+    ]
+   },
+   {
+    "start": 1149.01,
+    "end": 1150.01,
+    "fi": "Yo!",
+    "he": "Yo!",
+    "std": "Yo!",
+    "words": [
+     {
+      "w": "Yo",
+      "p": "!",
+      "base": "Yo",
+      "he": "Yo"
+     }
+    ]
+   },
+   {
+    "start": 1150.01,
+    "end": 1151.01,
+    "fi": "What's happening, young blood?",
+    "he": "What's happening, young blood?",
+    "std": "What's happening, young blood?",
+    "words": [
+     {
+      "w": "What's",
+      "p": "",
+      "base": "What's",
+      "he": "What's"
+     },
+     {
+      "w": "happening",
+      "p": ",",
+      "base": "happening",
+      "he": "happening"
+     },
+     {
+      "w": "young",
+      "p": "",
+      "base": "young",
+      "he": "young"
+     },
+     {
+      "w": "blood",
+      "p": "?",
+      "base": "blood",
+      "he": "blood"
+     }
+    ]
+   },
+   {
+    "start": 1151.01,
+    "end": 1152.01,
+    "fi": "Shit ain't shit, man.",
+    "he": "Shit ain't shit, man.",
+    "std": "Shit ain't shit, man.",
+    "words": [
+     {
+      "w": "Shit",
+      "p": "",
+      "base": "Shit",
+      "he": "Shit"
+     },
+     {
+      "w": "ain't",
+      "p": "",
+      "base": "ain't",
+      "he": "ain't"
+     },
+     {
+      "w": "shit",
+      "p": ",",
+      "base": "shit",
+      "he": "shit"
+     },
+     {
+      "w": "man",
+      "p": ".",
+      "base": "man",
+      "he": "man"
+     }
+    ]
+   },
+   {
+    "start": 1152.01,
+    "end": 1153.01,
+    "fi": "How you been out there?",
+    "he": "How you been out there?",
+    "std": "How you been out there?",
+    "words": [
+     {
+      "w": "How",
+      "p": "",
+      "base": "How",
+      "he": "How"
+     },
+     {
+      "w": "you",
+      "p": "",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "been",
+      "p": "",
+      "base": "been",
+      "he": "been"
+     },
+     {
+      "w": "out",
+      "p": "",
+      "base": "out",
+      "he": "out"
+     },
+     {
+      "w": "there",
+      "p": "?",
+      "base": "there",
+      "he": "there"
+     }
+    ]
+   },
+   {
+    "start": 1153.01,
+    "end": 1155.01,
+    "fi": "I've been aight. What's good with you, though, dawg?",
+    "he": "I've been aight. What's good with you, though, dawg?",
+    "std": "I've been aight. What's good with you, though, dawg?",
+    "words": [
+     {
+      "w": "I've",
+      "p": "",
+      "base": "I've",
+      "he": "I've"
+     },
+     {
+      "w": "been",
+      "p": "",
+      "base": "been",
+      "he": "been"
+     },
+     {
+      "w": "aight",
+      "p": ".",
+      "base": "aight",
+      "he": "aight"
+     },
+     {
+      "w": "What's",
+      "p": "",
+      "base": "What's",
+      "he": "What's"
+     },
+     {
+      "w": "good",
+      "p": "",
+      "base": "good",
+      "he": "good"
+     },
+     {
+      "w": "with",
+      "p": "",
+      "base": "with",
+      "he": "with"
+     },
+     {
+      "w": "you",
+      "p": ",",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "though",
+      "p": ",",
+      "base": "though",
+      "he": "though"
+     },
+     {
+      "w": "dawg",
+      "p": "?",
+      "base": "dawg",
+      "he": "dawg"
+     }
+    ]
+   },
+   {
+    "start": 1155.01,
+    "end": 1158.01,
+    "fi": "Blessed, highly favored, bruh. I didn't expect...",
+    "he": "Blessed, highly favored, bruh. I didn't expect...",
+    "std": "Blessed, highly favored, bruh. I didn't expect...",
+    "words": [
+     {
+      "w": "Blessed",
+      "p": ",",
+      "base": "Blessed",
+      "he": "Blessed"
+     },
+     {
+      "w": "highly",
+      "p": "",
+      "base": "highly",
+      "he": "highly"
+     },
+     {
+      "w": "favored",
+      "p": ",",
+      "base": "favored",
+      "he": "favored"
+     },
+     {
+      "w": "bruh",
+      "p": ".",
+      "base": "bruh",
+      "he": "bruh"
+     },
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "didn't",
+      "p": "",
+      "base": "didn't",
+      "he": "didn't"
+     },
+     {
+      "w": "expect",
+      "p": "...",
+      "base": "expect",
+      "he": "expect"
+     }
+    ]
+   },
+   {
+    "start": 1159.01,
+    "end": 1161.01,
+    "fi": "Missä kaikki valkoihoiset on?",
+    "he": "Where are all the white people?",
+    "std": "Missä kaikki valkoihoiset ovat?",
+    "words": [
+     {
+      "w": "Missä",
+      "p": "",
+      "base": "missä",
+      "he": "where"
+     },
+     {
+      "w": "kaikki",
+      "p": "",
+      "base": "kaikki",
+      "he": "all"
+     },
+     {
+      "w": "valkoihoiset",
+      "p": "",
+      "base": "valkoihoinen",
+      "he": "white people (plural nominative)"
+     },
+     {
+      "w": "on",
+      "p": "?",
+      "base": "olla",
+      "he": "are"
+     }
+    ]
+   },
+   {
+    "start": 1161.01,
+    "end": 1165.01,
+    "fi": "In the apartment, Lucia lies on the floor with one foot braced on the couch cushion.",
+    "he": "In the apartment, Lucia lies on the floor with one foot braced on the couch cushion.",
+    "std": "In the apartment, Lucia lies on the floor with one foot braced on the couch cushion.",
+    "words": [
+     {
+      "w": "In",
+      "p": "",
+      "base": "In",
+      "he": "In"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "apartment",
+      "p": ",",
+      "base": "apartment",
+      "he": "apartment"
+     },
+     {
+      "w": "Lucia",
+      "p": "",
+      "base": "Lucia",
+      "he": "Lucia"
+     },
+     {
+      "w": "lies",
+      "p": "",
+      "base": "lies",
+      "he": "lies"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "on",
+      "he": "on"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "floor",
+      "p": "",
+      "base": "floor",
+      "he": "floor"
+     },
+     {
+      "w": "with",
+      "p": "",
+      "base": "with",
+      "he": "with"
+     },
+     {
+      "w": "one",
+      "p": "",
+      "base": "one",
+      "he": "one"
+     },
+     {
+      "w": "foot",
+      "p": "",
+      "base": "foot",
+      "he": "foot"
+     },
+     {
+      "w": "braced",
+      "p": "",
+      "base": "braced",
+      "he": "braced"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "on",
+      "he": "on"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "couch",
+      "p": "",
+      "base": "couch",
+      "he": "couch"
+     },
+     {
+      "w": "cushion",
+      "p": ".",
+      "base": "cushion",
+      "he": "cushion"
+     }
+    ]
+   },
+   {
+    "start": 1165.01,
+    "end": 1167.01,
+    "fi": "She pushes her ass off the ground.",
+    "he": "She pushes her ass off the ground.",
+    "std": "She pushes her ass off the ground.",
+    "words": [
+     {
+      "w": "She",
+      "p": "",
+      "base": "She",
+      "he": "She"
+     },
+     {
+      "w": "pushes",
+      "p": "",
+      "base": "pushes",
+      "he": "pushes"
+     },
+     {
+      "w": "her",
+      "p": "",
+      "base": "her",
+      "he": "her"
+     },
+     {
+      "w": "ass",
+      "p": "",
+      "base": "ass",
+      "he": "ass"
+     },
+     {
+      "w": "off",
+      "p": "",
+      "base": "off",
+      "he": "off"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "ground",
+      "p": ".",
+      "base": "ground",
+      "he": "ground"
+     }
+    ]
+   },
+   {
+    "start": 1169.01,
+    "end": 1171.01,
+    "fi": "Mä pistin audiodescriptionit päälle.",
+    "he": "I turned on the audio descriptions.",
+    "std": "Minä pistin audiodescriptionit päälle.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "pistin",
+      "p": "",
+      "base": "panna",
+      "he": "put / turned on (past)"
+     },
+     {
+      "w": "audiodescriptionit",
+      "p": "",
+      "base": "audiodescription",
+      "he": "audio descriptions (partitive plural)"
+     },
+     {
+      "w": "päälle",
+      "p": ".",
+      "base": "päälle",
+      "he": "on"
+     }
+    ]
+   },
+   {
+    "start": 1171.01,
+    "end": 1173.01,
+    "fi": "Tekee tästä kieltämätön kummasta kuunnellusta.",
+    "he": "[unclear transcription] Makes this an undeniable strange listen.",
+    "std": "Tekee tästä kieltämättä kummallista kuunneltavaa.",
+    "words": [
+     {
+      "w": "Tekee",
+      "p": "",
+      "base": "tehdä",
+      "he": "makes"
+     },
+     {
+      "w": "tästä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (elative)"
+     },
+     {
+      "w": "kieltämätön",
+      "p": "",
+      "base": "kieltämätön",
+      "he": "undeniable (misheard/malformed)"
+     },
+     {
+      "w": "kummasta",
+      "p": "",
+      "base": "kumma",
+      "he": "strange (partitive form error)"
+     },
+     {
+      "w": "kuunnellusta",
+      "p": ".",
+      "base": "kuunneltu",
+      "he": "listened (partitive form error)"
+     }
+    ]
+   },
+   {
+    "start": 1173.01,
+    "end": 1177.01,
+    "fi": "Tekee tästä vähän sellaisen luontodokkarimaisen kokemuksen.",
+    "he": "It makes this a bit of a nature documentary-like experience.",
+    "std": "Tekee tästä vähän sellaisen luontodokumenttimaisen kokemuksen.",
+    "words": [
+     {
+      "w": "Tekee",
+      "p": "",
+      "base": "tehdä",
+      "he": "makes"
+     },
+     {
+      "w": "tästä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (elative)"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a bit"
+     },
+     {
+      "w": "sellaisen",
+      "p": "",
+      "base": "sellainen",
+      "he": "such a (genitive)"
+     },
+     {
+      "w": "luontodokkarimaisen",
+      "p": "",
+      "base": "luontodokkarimainen",
+      "he": "nature documentary-like (genitive)"
+     },
+     {
+      "w": "kokemuksen",
+      "p": ".",
+      "base": "kokemus",
+      "he": "experience (genitive)"
+     }
+    ]
+   },
+   {
+    "start": 1177.01,
+    "end": 1179.01,
+    "fi": "It's very unlikely you have anything I'd be interested in.",
+    "he": "It's very unlikely you have anything I'd be interested in.",
+    "std": "It's very unlikely you have anything I'd be interested in.",
+    "words": [
+     {
+      "w": "It's",
+      "p": "",
+      "base": "It's",
+      "he": "It's"
+     },
+     {
+      "w": "very",
+      "p": "",
+      "base": "very",
+      "he": "very"
+     },
+     {
+      "w": "unlikely",
+      "p": "",
+      "base": "unlikely",
+      "he": "unlikely"
+     },
+     {
+      "w": "you",
+      "p": "",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "have",
+      "p": "",
+      "base": "have",
+      "he": "have"
+     },
+     {
+      "w": "anything",
+      "p": "",
+      "base": "anything",
+      "he": "anything"
+     },
+     {
+      "w": "I'd",
+      "p": "",
+      "base": "I'd",
+      "he": "I'd"
+     },
+     {
+      "w": "be",
+      "p": "",
+      "base": "be",
+      "he": "be"
+     },
+     {
+      "w": "interested",
+      "p": "",
+      "base": "interested",
+      "he": "interested"
+     },
+     {
+      "w": "in",
+      "p": ".",
+      "base": "in",
+      "he": "in"
+     }
+    ]
+   },
+   {
+    "start": 1179.01,
+    "end": 1180.01,
+    "fi": "I didn't want you to check her out.",
+    "he": "I didn't want you to check her out.",
+    "std": "I didn't want you to check her out.",
+    "words": [
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "didn't",
+      "p": "",
+      "base": "didn't",
+      "he": "didn't"
+     },
+     {
+      "w": "want",
+      "p": "",
+      "base": "want",
+      "he": "want"
+     },
+     {
+      "w": "you",
+      "p": "",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "to",
+      "p": "",
+      "base": "to",
+      "he": "to"
+     },
+     {
+      "w": "check",
+      "p": "",
+      "base": "check",
+      "he": "check"
+     },
+     {
+      "w": "her",
+      "p": "",
+      "base": "her",
+      "he": "her"
+     },
+     {
+      "w": "out",
+      "p": ".",
+      "base": "out",
+      "he": "out"
+     }
+    ]
+   },
+   {
+    "start": 1180.01,
+    "end": 1182.01,
+    "fi": "Jason holds up the case.",
+    "he": "Jason holds up the case.",
+    "std": "Jason holds up the case.",
+    "words": [
+     {
+      "w": "Jason",
+      "p": "",
+      "base": "Jason",
+      "he": "Jason"
+     },
+     {
+      "w": "holds",
+      "p": "",
+      "base": "holds",
+      "he": "holds"
+     },
+     {
+      "w": "up",
+      "p": "",
+      "base": "up",
+      "he": "up"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "case",
+      "p": ".",
+      "base": "case",
+      "he": "case"
+     }
+    ]
+   },
+   {
+    "start": 1182.01,
+    "end": 1183.01,
+    "fi": "One moment.",
+    "he": "One moment.",
+    "std": "One moment.",
+    "words": [
+     {
+      "w": "One",
+      "p": "",
+      "base": "One",
+      "he": "One"
+     },
+     {
+      "w": "moment",
+      "p": ".",
+      "base": "moment",
+      "he": "moment"
+     }
+    ]
+   },
+   {
+    "start": 1183.01,
+    "end": 1185.01,
+    "fi": "They follow the pert white woman away.",
+    "he": "They follow the pert white woman away.",
+    "std": "They follow the pert white woman away.",
+    "words": [
+     {
+      "w": "They",
+      "p": "",
+      "base": "They",
+      "he": "They"
+     },
+     {
+      "w": "follow",
+      "p": "",
+      "base": "follow",
+      "he": "follow"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "pert",
+      "p": "",
+      "base": "pert",
+      "he": "pert"
+     },
+     {
+      "w": "white",
+      "p": "",
+      "base": "white",
+      "he": "white"
+     },
+     {
+      "w": "woman",
+      "p": "",
+      "base": "woman",
+      "he": "woman"
+     },
+     {
+      "w": "away",
+      "p": ".",
+      "base": "away",
+      "he": "away"
+     }
+    ]
+   },
+   {
+    "start": 1185.01,
+    "end": 1186.01,
+    "fi": "Next door.",
+    "he": "Next door.",
+    "std": "Next door.",
+    "words": [
+     {
+      "w": "Next",
+      "p": "",
+      "base": "Next",
+      "he": "Next"
+     },
+     {
+      "w": "door",
+      "p": ".",
+      "base": "door",
+      "he": "door"
+     }
+    ]
+   },
+   {
+    "start": 1186.01,
+    "end": 1187.01,
+    "fi": "In an office.",
+    "he": "In an office.",
+    "std": "In an office.",
+    "words": [
+     {
+      "w": "In",
+      "p": "",
+      "base": "In",
+      "he": "In"
+     },
+     {
+      "w": "an",
+      "p": "",
+      "base": "an",
+      "he": "an"
+     },
+     {
+      "w": "office",
+      "p": ".",
+      "base": "office",
+      "he": "office"
+     }
+    ]
+   },
+   {
+    "start": 1187.01,
+    "end": 1192.01,
+    "fi": "Mä haluun huomauttaa, että se on tosi tärkeää aina mainita tässä esimerkiksi, että nyt tää tyyppi oli white.",
+    "he": "I want to point out that it is really important to always mention here, for example, that now this guy was white.",
+    "std": "Minä haluan huomauttaa, että se on todella tärkeää aina mainita tässä esimerkiksi, että nyt tämä tyyppi oli valkoinen.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "haluun",
+      "p": "",
+      "base": "haluta",
+      "he": "want (colloquial)"
+     },
+     {
+      "w": "huomauttaa",
+      "p": ",",
+      "base": "huomauttaa",
+      "he": "point out"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "tärkeää",
+      "p": "",
+      "base": "tärkeä",
+      "he": "important"
+     },
+     {
+      "w": "aina",
+      "p": "",
+      "base": "aina",
+      "he": "always"
+     },
+     {
+      "w": "mainita",
+      "p": "",
+      "base": "mainita",
+      "he": "mention"
+     },
+     {
+      "w": "tässä",
+      "p": "",
+      "base": "tässä",
+      "he": "here"
+     },
+     {
+      "w": "esimerkiksi",
+      "p": ",",
+      "base": "esimerkiksi",
+      "he": "for example"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "tyyppi",
+      "p": "",
+      "base": "tyyppi",
+      "he": "guy"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was (past)"
+     },
+     {
+      "w": "white",
+      "p": ".",
+      "base": "white",
+      "he": "white"
+     }
+    ]
+   },
+   {
+    "start": 1192.01,
+    "end": 1193.01,
+    "fi": "Leave.",
+    "he": "Leave.",
+    "std": "Leave.",
+    "words": [
+     {
+      "w": "Leave",
+      "p": ".",
+      "base": "Leave",
+      "he": "Leave"
+     }
+    ]
+   },
+   {
+    "start": 1193.01,
+    "end": 1194.01,
+    "fi": "We're leaving, lady.",
+    "he": "We're leaving, lady.",
+    "std": "We're leaving, lady.",
+    "words": [
+     {
+      "w": "We're",
+      "p": "",
+      "base": "We're",
+      "he": "We're"
+     },
+     {
+      "w": "leaving",
+      "p": ",",
+      "base": "leaving",
+      "he": "leaving"
+     },
+     {
+      "w": "lady",
+      "p": ".",
+      "base": "lady",
+      "he": "lady"
+     }
+    ]
+   },
+   {
+    "start": 1194.01,
+    "end": 1197.01,
+    "fi": "They storm outside. The white Englishman follows.",
+    "he": "They storm outside. The white Englishman follows.",
+    "std": "They storm outside. The white Englishman follows.",
+    "words": [
+     {
+      "w": "They",
+      "p": "",
+      "base": "They",
+      "he": "They"
+     },
+     {
+      "w": "storm",
+      "p": "",
+      "base": "storm",
+      "he": "storm"
+     },
+     {
+      "w": "outside",
+      "p": ".",
+      "base": "outside",
+      "he": "outside"
+     },
+     {
+      "w": "The",
+      "p": "",
+      "base": "The",
+      "he": "The"
+     },
+     {
+      "w": "white",
+      "p": "",
+      "base": "white",
+      "he": "white"
+     },
+     {
+      "w": "Englishman",
+      "p": "",
+      "base": "Englishman",
+      "he": "Englishman"
+     },
+     {
+      "w": "follows",
+      "p": ".",
+      "base": "follows",
+      "he": "follows"
+     }
+    ]
+   },
+   {
+    "start": 1198.01,
+    "end": 1199.01,
+    "fi": "I say!",
+    "he": "I say!",
+    "std": "I say!",
+    "words": [
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "say",
+      "p": "!",
+      "base": "say",
+      "he": "say"
+     }
+    ]
+   },
+   {
+    "start": 1200.01,
+    "end": 1202.01,
+    "fi": "He should be around here somewhere.",
+    "he": "He should be around here somewhere.",
+    "std": "He should be around here somewhere.",
+    "words": [
+     {
+      "w": "He",
+      "p": "",
+      "base": "He",
+      "he": "He"
+     },
+     {
+      "w": "should",
+      "p": "",
+      "base": "should",
+      "he": "should"
+     },
+     {
+      "w": "be",
+      "p": "",
+      "base": "be",
+      "he": "be"
+     },
+     {
+      "w": "around",
+      "p": "",
+      "base": "around",
+      "he": "around"
+     },
+     {
+      "w": "here",
+      "p": "",
+      "base": "here",
+      "he": "here"
+     },
+     {
+      "w": "somewhere",
+      "p": ".",
+      "base": "somewhere",
+      "he": "somewhere"
+     }
+    ]
+   },
+   {
+    "start": 1202.01,
+    "end": 1204.01,
+    "fi": "They walk into the bare-bones structure.",
+    "he": "They walk into the bare-bones structure.",
+    "std": "They walk into the bare-bones structure.",
+    "words": [
+     {
+      "w": "They",
+      "p": "",
+      "base": "They",
+      "he": "They"
+     },
+     {
+      "w": "walk",
+      "p": "",
+      "base": "walk",
+      "he": "walk"
+     },
+     {
+      "w": "into",
+      "p": "",
+      "base": "into",
+      "he": "into"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "bare-bones",
+      "p": "",
+      "base": "bare-bones",
+      "he": "bare-bones"
+     },
+     {
+      "w": "structure",
+      "p": ".",
+      "base": "structure",
+      "he": "structure"
+     }
+    ]
+   },
+   {
+    "start": 1204.01,
+    "end": 1205.01,
+    "fi": "They leave.",
+    "he": "They leave.",
+    "std": "They leave.",
+    "words": [
+     {
+      "w": "They",
+      "p": "",
+      "base": "They",
+      "he": "They"
+     },
+     {
+      "w": "leave",
+      "p": ".",
+      "base": "leave",
+      "he": "leave"
+     }
+    ]
+   },
+   {
+    "start": 1205.01,
+    "end": 1206.01,
+    "fi": "Big Mike!",
+    "he": "Big Mike!",
+    "std": "Big Mike!",
+    "words": [
+     {
+      "w": "Big",
+      "p": "",
+      "base": "Big",
+      "he": "Big"
+     },
+     {
+      "w": "Mike",
+      "p": "!",
+      "base": "Mike",
+      "he": "Mike"
+     }
+    ]
+   },
+   {
+    "start": 1206.01,
+    "end": 1207.01,
+    "fi": "A black man.",
+    "he": "A black man.",
+    "std": "A black man.",
+    "words": [
+     {
+      "w": "A",
+      "p": "",
+      "base": "A",
+      "he": "A"
+     },
+     {
+      "w": "black",
+      "p": "",
+      "base": "black",
+      "he": "black"
+     },
+     {
+      "w": "man",
+      "p": ".",
+      "base": "man",
+      "he": "man"
+     }
+    ]
+   },
+   {
+    "start": 1207.01,
+    "end": 1208.01,
+    "fi": "What'd they do, dawg?",
+    "he": "What'd they do, dawg?",
+    "std": "What'd they do, dawg?",
+    "words": [
+     {
+      "w": "What'd",
+      "p": "",
+      "base": "What'd",
+      "he": "What'd"
+     },
+     {
+      "w": "they",
+      "p": "",
+      "base": "they",
+      "he": "they"
+     },
+     {
+      "w": "do",
+      "p": ",",
+      "base": "do",
+      "he": "do"
+     },
+     {
+      "w": "dawg",
+      "p": "?",
+      "base": "dawg",
+      "he": "dawg"
+     }
+    ]
+   },
+   {
+    "start": 1212.98,
+    "end": 1214.98,
+    "fi": "Lucia joins Jason in the shower.",
+    "he": "Lucia joins Jason in the shower.",
+    "std": "Lucia joins Jason in the shower.",
+    "words": [
+     {
+      "w": "Lucia",
+      "p": "",
+      "base": "Lucia",
+      "he": "Lucia"
+     },
+     {
+      "w": "joins",
+      "p": "",
+      "base": "joins",
+      "he": "joins"
+     },
+     {
+      "w": "Jason",
+      "p": "",
+      "base": "Jason",
+      "he": "Jason"
+     },
+     {
+      "w": "in",
+      "p": "",
+      "base": "in",
+      "he": "in"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "shower",
+      "p": ".",
+      "base": "shower",
+      "he": "shower"
+     }
+    ]
+   },
+   {
+    "start": 1214.98,
+    "end": 1216.98,
+    "fi": "They gaze at each other.",
+    "he": "They gaze at each other.",
+    "std": "They gaze at each other.",
+    "words": [
+     {
+      "w": "They",
+      "p": "",
+      "base": "They",
+      "he": "They"
+     },
+     {
+      "w": "gaze",
+      "p": "",
+      "base": "gaze",
+      "he": "gaze"
+     },
+     {
+      "w": "at",
+      "p": "",
+      "base": "at",
+      "he": "at"
+     },
+     {
+      "w": "each",
+      "p": "",
+      "base": "each",
+      "he": "each"
+     },
+     {
+      "w": "other",
+      "p": ".",
+      "base": "other",
+      "he": "other"
+     }
+    ]
+   },
+   {
+    "start": 1216.98,
+    "end": 1218.98,
+    "fi": "They straight at each other.",
+    "he": "They stare right at each other.",
+    "std": "He katsovat suoraan toisiinsa.",
+    "words": [
+     {
+      "w": "They",
+      "p": "",
+      "base": "They",
+      "he": "They"
+     },
+     {
+      "w": "straight",
+      "p": "",
+      "base": "straight",
+      "he": "straight"
+     },
+     {
+      "w": "at",
+      "p": "",
+      "base": "at",
+      "he": "at"
+     },
+     {
+      "w": "each",
+      "p": "",
+      "base": "each",
+      "he": "each"
+     },
+     {
+      "w": "other",
+      "p": ".",
+      "base": "other",
+      "he": "other"
+     }
+    ]
+   },
+   {
+    "start": 1218.98,
+    "end": 1220.98,
+    "fi": "Miksei täs oo ass-slap vaihtoehtoo?",
+    "he": "Why isn't there an ass-slap option?",
+    "std": "Miksi täällä ei ole ass-slap-vaihtoehtoa?",
+    "words": [
+     {
+      "w": "Miksei",
+      "p": "",
+      "base": "miksei",
+      "he": "why not"
+     },
+     {
+      "w": "täs",
+      "p": "",
+      "base": "tämä",
+      "he": "here (inessive)"
+     },
+     {
+      "w": "oo",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "ass-slap",
+      "p": "",
+      "base": "ass-slap",
+      "he": "ass-slap"
+     },
+     {
+      "w": "vaihtoehtoo",
+      "p": "?",
+      "base": "vaihtoehto",
+      "he": "option (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1220.98,
+    "end": 1222.98,
+    "fi": "Siis ihan aidon oikeesti.",
+    "he": "Like, for real.",
+    "std": "Siis ihan aidoin oikeesti.",
+    "words": [
+     {
+      "w": "Siis",
+      "p": "",
+      "base": "siis",
+      "he": "I mean"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "quite"
+     },
+     {
+      "w": "aidon",
+      "p": "",
+      "base": "aito",
+      "he": "genuine (genitive)"
+     },
+     {
+      "w": "oikeesti",
+      "p": ".",
+      "base": "oikeesti",
+      "he": "really"
+     }
+    ]
+   },
+   {
+    "start": 1222.98,
+    "end": 1224.98,
+    "fi": "Mikä ihmeen parisuhde semmonen on?",
+    "he": "What kind of a relationship is that?",
+    "std": "Mikä ihmeen parisuhde semmoinen on?",
+    "words": [
+     {
+      "w": "Mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "what"
+     },
+     {
+      "w": "ihmeen",
+      "p": "",
+      "base": "ihmeen",
+      "he": "on earth"
+     },
+     {
+      "w": "parisuhde",
+      "p": "",
+      "base": "parisuhde",
+      "he": "relationship"
+     },
+     {
+      "w": "semmonen",
+      "p": "",
+      "base": "semmoinen",
+      "he": "that kind of"
+     },
+     {
+      "w": "on",
+      "p": "?",
+      "base": "olla",
+      "he": "is"
+     }
+    ]
+   },
+   {
+    "start": 1224.98,
+    "end": 1230.98,
+    "fi": "Mujo laittaa piukat, jouka pöksyt jalkaan ja sä et slappaa se assi joka kerta kun sä meet sen ohi.",
+    "he": "Your woman puts on tight, hot pants and you don't slap her ass every time you walk past her.",
+    "std": "Muija laittaa piukat, kuumat pöksyt jalkaan ja sä et slappaa sen assia joka kerta kun sä meet sen ohi.",
+    "words": [
+     {
+      "w": "Mujo",
+      "p": "",
+      "base": "muija",
+      "he": "woman (slang)"
+     },
+     {
+      "w": "laittaa",
+      "p": "",
+      "base": "laittaa",
+      "he": "puts"
+     },
+     {
+      "w": "piukat",
+      "p": ",",
+      "base": "piukka",
+      "he": "tight (plural partitive)"
+     },
+     {
+      "w": "jouka",
+      "p": "",
+      "base": "jouka",
+      "he": "[unclear transcription]"
+     },
+     {
+      "w": "pöksyt",
+      "p": "",
+      "base": "pöksyt",
+      "he": "pants"
+     },
+     {
+      "w": "jalkaan",
+      "p": "",
+      "base": "jalka",
+      "he": "into foot/leg (illative)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sä",
+      "he": "you"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "ei",
+      "he": "don't (negative auxiliary)"
+     },
+     {
+      "w": "slappaa",
+      "p": "",
+      "base": "slapata",
+      "he": "slap"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "her (genitive)"
+     },
+     {
+      "w": "assi",
+      "p": "",
+      "base": "ass",
+      "he": "ass (partitive)"
+     },
+     {
+      "w": "joka",
+      "p": "",
+      "base": "joka",
+      "he": "every"
+     },
+     {
+      "w": "kerta",
+      "p": "",
+      "base": "kerta",
+      "he": "time"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sä",
+      "he": "you"
+     },
+     {
+      "w": "meet",
+      "p": "",
+      "base": "mennä",
+      "he": "go"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "her (genitive)"
+     },
+     {
+      "w": "ohi",
+      "p": ".",
+      "base": "ohi",
+      "he": "past"
+     }
+    ]
+   },
+   {
+    "start": 1230.98,
+    "end": 1231.98,
+    "fi": "Ihan vitun fake.",
+    "he": "So fucking fake.",
+    "std": "Ihan vitun fake.",
+    "words": [
+     {
+      "w": "Ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "totally"
+     },
+     {
+      "w": "vitun",
+      "p": "",
+      "base": "vitun",
+      "he": "fucking"
+     },
+     {
+      "w": "fake",
+      "p": ".",
+      "base": "fake",
+      "he": "fake"
+     }
+    ]
+   },
+   {
+    "start": 1231.98,
+    "end": 1232.98,
+    "fi": "Can I help you?",
+    "he": "Can I help you?",
+    "std": "Can I help you?",
+    "words": [
+     {
+      "w": "Can",
+      "p": "",
+      "base": "Can",
+      "he": "Can"
+     },
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "help",
+      "p": "",
+      "base": "help",
+      "he": "help"
+     },
+     {
+      "w": "you",
+      "p": "?",
+      "base": "you",
+      "he": "you"
+     }
+    ]
+   },
+   {
+    "start": 1232.98,
+    "end": 1233.98,
+    "fi": "Can I hel...",
+    "he": "Can I hel...",
+    "std": "Can I hel...",
+    "words": [
+     {
+      "w": "Can",
+      "p": "",
+      "base": "Can",
+      "he": "Can"
+     },
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "hel",
+      "p": "...",
+      "base": "hel",
+      "he": "hel"
+     }
+    ]
+   },
+   {
+    "start": 1233.98,
+    "end": 1236.98,
+    "fi": "Sit se kysyy, can I help you?",
+    "he": "Then she asks, can I help you?",
+    "std": "Sitten se kysyy, can I help you?",
+    "words": [
+     {
+      "w": "Sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "she"
+     },
+     {
+      "w": "kysyy",
+      "p": ",",
+      "base": "kysyä",
+      "he": "asks"
+     },
+     {
+      "w": "can",
+      "p": "",
+      "base": "can",
+      "he": "can"
+     },
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "help",
+      "p": "",
+      "base": "help",
+      "he": "help"
+     },
+     {
+      "w": "you",
+      "p": "?",
+      "base": "you",
+      "he": "you"
+     }
+    ]
+   },
+   {
+    "start": 1236.98,
+    "end": 1238.98,
+    "fi": "Niinku mä olisin joku vitun tuntematon.",
+    "he": "Like I'm some fucking stranger.",
+    "std": "Niinku mä olisin joku vitun tuntematon.",
+    "words": [
+     {
+      "w": "Niinku",
+      "p": "",
+      "base": "niinku",
+      "he": "like"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "olisin",
+      "p": "",
+      "base": "olla",
+      "he": "would be"
+     },
+     {
+      "w": "joku",
+      "p": "",
+      "base": "joku",
+      "he": "some"
+     },
+     {
+      "w": "vitun",
+      "p": "",
+      "base": "vitun",
+      "he": "fucking"
+     },
+     {
+      "w": "tuntematon",
+      "p": ".",
+      "base": "tuntematon",
+      "he": "stranger"
+     }
+    ]
+   },
+   {
+    "start": 1238.98,
+    "end": 1240.98,
+    "fi": "Siis tää satanan dynamiikka ei toimi ollenkaan.",
+    "he": "I mean, this fucking dynamic doesn't work at all.",
+    "std": "Siis tää saatanan dynamiikka ei toimi ollenkaan.",
+    "words": [
+     {
+      "w": "Siis",
+      "p": "",
+      "base": "siis",
+      "he": "I mean"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "satanan",
+      "p": "",
+      "base": "saatana",
+      "he": "damn (genitive)"
+     },
+     {
+      "w": "dynamiikka",
+      "p": "",
+      "base": "dynamiikka",
+      "he": "dynamics"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "doesn't"
+     },
+     {
+      "w": "toimi",
+      "p": "",
+      "base": "toimia",
+      "he": "work"
+     },
+     {
+      "w": "ollenkaan",
+      "p": ".",
+      "base": "ollenkaan",
+      "he": "at all"
+     }
+    ]
+   },
+   {
+    "start": 1240.98,
+    "end": 1241.98,
+    "fi": "Sairaista.",
+    "he": "Of the sick ones.",
+    "std": "Sairaista.",
+    "words": [
+     {
+      "w": "Sairaista",
+      "p": ".",
+      "base": "sairas",
+      "he": "sick one (elative plural)"
+     }
+    ]
+   },
+   {
+    "start": 1241.98,
+    "end": 1243.98,
+    "fi": "Kiinteistövälittäjätehtävä.",
+    "he": "Real estate agent task.",
+    "std": "Kiinteistövälittäjätehtävä.",
+    "words": [
+     {
+      "w": "Kiinteistövälittäjätehtävä",
+      "p": ".",
+      "base": "kiinteistövälittäjätehtävä",
+      "he": "real estate agent task"
+     }
+    ]
+   },
+   {
+    "start": 1243.98,
+    "end": 1245.98,
+    "fi": "Grove Street.",
+    "he": "Grove Street.",
+    "std": "Grove Street.",
+    "words": [
+     {
+      "w": "Grove",
+      "p": "",
+      "base": "Grove",
+      "he": "Grove"
+     },
+     {
+      "w": "Street",
+      "p": ".",
+      "base": "Street",
+      "he": "Street"
+     }
+    ]
+   },
+   {
+    "start": 1245.98,
+    "end": 1247.98,
+    "fi": "Home.",
+    "he": "Home.",
+    "std": "Home.",
+    "words": [
+     {
+      "w": "Home",
+      "p": ".",
+      "base": "Home",
+      "he": "Home"
+     }
+    ]
+   },
+   {
+    "start": 1247.98,
+    "end": 1249.98,
+    "fi": "Vähän AI-muokattu kuva tai jotain.",
+    "he": "A slightly AI-edited picture or something.",
+    "std": "Vähän AI-muokattu kuva tai jotain.",
+    "words": [
+     {
+      "w": "Vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a little"
+     },
+     {
+      "w": "AI-muokattu",
+      "p": "",
+      "base": "AI-muokattu",
+      "he": "AI-edited"
+     },
+     {
+      "w": "kuva",
+      "p": "",
+      "base": "kuva",
+      "he": "picture"
+     },
+     {
+      "w": "tai",
+      "p": "",
+      "base": "tai",
+      "he": "or"
+     },
+     {
+      "w": "jotain",
+      "p": ".",
+      "base": "jotain",
+      "he": "something"
+     }
+    ]
+   },
+   {
+    "start": 1251.98,
+    "end": 1252.98,
+    "fi": "That's a smell.",
+    "he": "That's a smell.",
+    "std": "That's a smell.",
+    "words": [
+     {
+      "w": "That's",
+      "p": "",
+      "base": "That's",
+      "he": "That's"
+     },
+     {
+      "w": "a",
+      "p": "",
+      "base": "a",
+      "he": "a"
+     },
+     {
+      "w": "smell",
+      "p": ".",
+      "base": "smell",
+      "he": "smell"
+     }
+    ]
+   },
+   {
+    "start": 1252.98,
+    "end": 1254.98,
+    "fi": "Oikeesti aikamoinen remppakooda.",
+    "he": "Really quite a renovation project.",
+    "std": "Oikeesti aikamoinen remppakohde.",
+    "words": [
+     {
+      "w": "Oikeesti",
+      "p": "",
+      "base": "oikeesti",
+      "he": "really"
+     },
+     {
+      "w": "aikamoinen",
+      "p": "",
+      "base": "aikamoinen",
+      "he": "quite a"
+     },
+     {
+      "w": "remppakooda",
+      "p": ".",
+      "base": "remppakooda",
+      "he": "renovation project (misspelled)"
+     }
+    ]
+   },
+   {
+    "start": 1254.98,
+    "end": 1256.98,
+    "fi": "Uskaltaaks näis huonees kattoo.",
+    "he": "Do you dare to look in these rooms.",
+    "std": "Uskaltaako näissä huoneissa katsoa.",
+    "words": [
+     {
+      "w": "Uskaltaaks",
+      "p": "",
+      "base": "uskaltaa",
+      "he": "dare (colloquial)"
+     },
+     {
+      "w": "näis",
+      "p": "",
+      "base": "tämä",
+      "he": "these (inessive plural)"
+     },
+     {
+      "w": "huonees",
+      "p": "",
+      "base": "huone",
+      "he": "room (inessive plural)"
+     },
+     {
+      "w": "kattoo",
+      "p": ".",
+      "base": "katsoa",
+      "he": "look"
+     }
+    ]
+   },
+   {
+    "start": 1256.98,
+    "end": 1258.98,
+    "fi": "Kusinen batja. Mieti sä oot ilmoiseks.",
+    "he": "A crappy shack. Imagine you're getting it for free.",
+    "std": "Kusinen maja. Mieti, sä oot ilmaiseks.",
+    "words": [
+     {
+      "w": "Kusinen",
+      "p": "",
+      "base": "kusinen",
+      "he": "crappy"
+     },
+     {
+      "w": "batja",
+      "p": ".",
+      "base": "batja",
+      "he": "shack (slang/misspelled)"
+     },
+     {
+      "w": "Mieti",
+      "p": "",
+      "base": "miettiä",
+      "he": "imagine"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sä",
+      "he": "you"
+     },
+     {
+      "w": "oot",
+      "p": "",
+      "base": "olla",
+      "he": "are"
+     },
+     {
+      "w": "ilmoiseks",
+      "p": ".",
+      "base": "ilmainen",
+      "he": "for free (translative)"
+     }
+    ]
+   },
+   {
+    "start": 1258.98,
+    "end": 1261.98,
+    "fi": "Se on jännä et kiinteistövälittäjä ei nää potentiaalia täs.",
+    "he": "It's funny that the real estate agent doesn't see potential in this.",
+    "std": "Se on jännä että kiinteistövälittäjä ei nää potentiaalia tässä.",
+    "words": [
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "jännä",
+      "p": "",
+      "base": "jännä",
+      "he": "funny"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "kiinteistövälittäjä",
+      "p": "",
+      "base": "kiinteistövälittäjä",
+      "he": "real estate agent"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "doesn't"
+     },
+     {
+      "w": "nää",
+      "p": "",
+      "base": "nähdä",
+      "he": "see"
+     },
+     {
+      "w": "potentiaalia",
+      "p": "",
+      "base": "potentiaali",
+      "he": "potential (partitive)"
+     },
+     {
+      "w": "täs",
+      "p": ".",
+      "base": "tämä",
+      "he": "this (inessive)"
+     }
+    ]
+   },
+   {
+    "start": 1261.98,
+    "end": 1263.98,
+    "fi": "Ilmasii renkait.",
+    "he": "Free tires.",
+    "std": "Ilmaisia renkaita.",
+    "words": [
+     {
+      "w": "Ilmasii",
+      "p": "",
+      "base": "ilmainen",
+      "he": "free (partitive plural)"
+     },
+     {
+      "w": "renkait",
+      "p": ".",
+      "base": "rengas",
+      "he": "tire (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 1263.98,
+    "end": 1264.98,
+    "fi": "Vanteit.",
+    "he": "Rims.",
+    "std": "Vanteita.",
+    "words": [
+     {
+      "w": "Vanteit",
+      "p": ".",
+      "base": "vanne",
+      "he": "rim (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 1264.98,
+    "end": 1266.98,
+    "fi": "Sähän tehdään rahat takasin äkkiä.",
+    "he": "We'll make the money back quickly.",
+    "std": "Säähän teemme rahat takaisin äkkiä.",
+    "words": [
+     {
+      "w": "Sähän",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial clitic)"
+     },
+     {
+      "w": "tehdään",
+      "p": "",
+      "base": "tehdä",
+      "he": "we make (passive)"
+     },
+     {
+      "w": "rahat",
+      "p": "",
+      "base": "raha",
+      "he": "money (plural object)"
+     },
+     {
+      "w": "takasin",
+      "p": "",
+      "base": "takaisin",
+      "he": "back"
+     },
+     {
+      "w": "äkkiä",
+      "p": ".",
+      "base": "äkkiä",
+      "he": "quickly"
+     }
+    ]
+   },
+   {
+    "start": 1266.98,
+    "end": 1268.98,
+    "fi": "Tää on GTA-tehtävä vai toi?",
+    "he": "Is this a GTA mission or that one?",
+    "std": "Tämä on GTA-tehtävä vai tuo?",
+    "words": [
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "GTA-tehtävä",
+      "p": "",
+      "base": "GTA-tehtävä",
+      "he": "GTA mission"
+     },
+     {
+      "w": "vai",
+      "p": "",
+      "base": "vai",
+      "he": "or"
+     },
+     {
+      "w": "toi",
+      "p": "?",
+      "base": "tuo",
+      "he": "that"
+     }
+    ]
+   },
+   {
+    "start": 1268.98,
+    "end": 1270.98,
+    "fi": "Oh shit, let's go baby!",
+    "he": "Oh shit, let's go baby!",
+    "std": "Oh shit, let's go baby!",
+    "words": [
+     {
+      "w": "Oh",
+      "p": "",
+      "base": "Oh",
+      "he": "Oh"
+     },
+     {
+      "w": "shit",
+      "p": ",",
+      "base": "shit",
+      "he": "shit"
+     },
+     {
+      "w": "let's",
+      "p": "",
+      "base": "let's",
+      "he": "let's"
+     },
+     {
+      "w": "go",
+      "p": "",
+      "base": "go",
+      "he": "go"
+     },
+     {
+      "w": "baby",
+      "p": "!",
+      "base": "baby",
+      "he": "baby"
+     }
+    ]
+   },
+   {
+    "start": 1270.98,
+    "end": 1272.98,
+    "fi": "Demolition!",
+    "he": "Demolition!",
+    "std": "Demolition!",
+    "words": [
+     {
+      "w": "Demolition",
+      "p": "!",
+      "base": "Demolition",
+      "he": "Demolition"
+     }
+    ]
+   },
+   {
+    "start": 1272.98,
+    "end": 1275.98,
+    "fi": "Ai mä aattelin, mä aina ennen ikkunat kaimeriikki.",
+    "he": "[unclear transcription] I thought, I always before windows...",
+    "std": "Ai minä ajattelin, minä aina ennen ikkunat...",
+    "words": [
+     {
+      "w": "Ai",
+      "p": "",
+      "base": "ai",
+      "he": "oh"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "aattelin",
+      "p": ",",
+      "base": "ajatella",
+      "he": "thought (past)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "aina",
+      "p": "",
+      "base": "aina",
+      "he": "always"
+     },
+     {
+      "w": "ennen",
+      "p": "",
+      "base": "ennen",
+      "he": "before"
+     },
+     {
+      "w": "ikkunat",
+      "p": "",
+      "base": "ikkuna",
+      "he": "windows"
+     },
+     {
+      "w": "kaimeriikki",
+      "p": ".",
+      "base": "kaimeriikki",
+      "he": "[unclear]"
+     }
+    ]
+   },
+   {
+    "start": 1275.98,
+    "end": 1277.98,
+    "fi": "Indestructible house.",
+    "he": "Indestructible house.",
+    "std": "Indestructible house.",
+    "words": [
+     {
+      "w": "Indestructible",
+      "p": "",
+      "base": "Indestructible",
+      "he": "Indestructible"
+     },
+     {
+      "w": "house",
+      "p": ".",
+      "base": "house",
+      "he": "house"
+     }
+    ]
+   },
+   {
+    "start": 1277.98,
+    "end": 1278.98,
+    "fi": "Onko teillä Kanal Blues?",
+    "he": "Do you have Kanal Blues?",
+    "std": "Onko teillä Kanal Blues?",
+    "words": [
+     {
+      "w": "Onko",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "teillä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (plural/formal adessive)"
+     },
+     {
+      "w": "Kanal",
+      "p": "",
+      "base": "Kanal",
+      "he": "Kanal"
+     },
+     {
+      "w": "Blues",
+      "p": "?",
+      "base": "Blues",
+      "he": "Blues"
+     }
+    ]
+   },
+   {
+    "start": 1278.98,
+    "end": 1280.98,
+    "fi": "Ei oo enää. Hihi!",
+    "he": "There isn't anymore. Hehe!",
+    "std": "Ei ole enää. Hihi!",
+    "words": [
+     {
+      "w": "Ei",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "oo",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "enää",
+      "p": ".",
+      "base": "enää",
+      "he": "anymore"
+     },
+     {
+      "w": "Hihi",
+      "p": "!",
+      "base": "hihi",
+      "he": "hehe"
+     }
+    ]
+   },
+   {
+    "start": 1282.98,
+    "end": 1284.98,
+    "fi": "Auto katollaan.",
+    "he": "Car on its roof.",
+    "std": "Auto katollaan.",
+    "words": [
+     {
+      "w": "Auto",
+      "p": "",
+      "base": "auto",
+      "he": "car"
+     },
+     {
+      "w": "katollaan",
+      "p": ".",
+      "base": "katto",
+      "he": "on its roof (adessive)"
+     }
+    ]
+   },
+   {
+    "start": 1284.98,
+    "end": 1286.98,
+    "fi": "What the fuck?",
+    "he": "What the fuck?",
+    "std": "What the fuck?",
+    "words": [
+     {
+      "w": "What",
+      "p": "",
+      "base": "What",
+      "he": "What"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "fuck",
+      "p": "?",
+      "base": "fuck",
+      "he": "fuck"
+     }
+    ]
+   },
+   {
+    "start": 1286.98,
+    "end": 1288.98,
+    "fi": "Any fucking day now.",
+    "he": "Any fucking day now.",
+    "std": "Any fucking day now.",
+    "words": [
+     {
+      "w": "Any",
+      "p": "",
+      "base": "Any",
+      "he": "Any"
+     },
+     {
+      "w": "fucking",
+      "p": "",
+      "base": "fucking",
+      "he": "fucking"
+     },
+     {
+      "w": "day",
+      "p": "",
+      "base": "day",
+      "he": "day"
+     },
+     {
+      "w": "now",
+      "p": ".",
+      "base": "now",
+      "he": "now"
+     }
+    ]
+   },
+   {
+    "start": 1288.98,
+    "end": 1290.98,
+    "fi": "Mitä tässä on tapahtu?",
+    "he": "What happened here?",
+    "std": "Mitä tässä on tapahtunut?",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "tässä",
+      "p": "",
+      "base": "tämä",
+      "he": "here (inessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has"
+     },
+     {
+      "w": "tapahtu",
+      "p": "?",
+      "base": "tapahtua",
+      "he": "happened (colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1290.98,
+    "end": 1292.98,
+    "fi": "Siis kauanko sillä menee?",
+    "he": "Like, how long does it take him/her?",
+    "std": "Siis kauanko sillä menee?",
+    "words": [
+     {
+      "w": "Siis",
+      "p": "",
+      "base": "siis",
+      "he": "I mean"
+     },
+     {
+      "w": "kauanko",
+      "p": "",
+      "base": "kauanko",
+      "he": "how long"
+     },
+     {
+      "w": "sillä",
+      "p": "",
+      "base": "se",
+      "he": "it/he/she (adessive)"
+     },
+     {
+      "w": "menee",
+      "p": "?",
+      "base": "mennä",
+      "he": "takes"
+     }
+    ]
+   },
+   {
+    "start": 1292.98,
+    "end": 1294.98,
+    "fi": "Mitä kun mä menen tänne näin?",
+    "he": "What when I go here like this?",
+    "std": "Mitä kun minä menen tänne näin?",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "menen",
+      "p": "",
+      "base": "mennä",
+      "he": "go"
+     },
+     {
+      "w": "tänne",
+      "p": "",
+      "base": "tänne",
+      "he": "here"
+     },
+     {
+      "w": "näin",
+      "p": "?",
+      "base": "näin",
+      "he": "like this"
+     }
+    ]
+   },
+   {
+    "start": 1294.98,
+    "end": 1296.98,
+    "fi": "Haloo!",
+    "he": "Hello!",
+    "std": "Haloo!",
+    "words": [
+     {
+      "w": "Haloo",
+      "p": "!",
+      "base": "haloo",
+      "he": "hello"
+     }
+    ]
+   },
+   {
+    "start": 1296.98,
+    "end": 1298.98,
+    "fi": "80 euroa.",
+    "he": "80 euros.",
+    "std": "80 euroa.",
+    "words": [
+     {
+      "w": "80",
+      "p": "",
+      "base": "80",
+      "he": "80"
+     },
+     {
+      "w": "euroa",
+      "p": ".",
+      "base": "euro",
+      "he": "euros (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1298.98,
+    "end": 1299.98,
+    "fi": "13 vuotta.",
+    "he": "13 years.",
+    "std": "13 vuotta.",
+    "words": [
+     {
+      "w": "13",
+      "p": "",
+      "base": "13",
+      "he": "13"
+     },
+     {
+      "w": "vuotta",
+      "p": ".",
+      "base": "vuosi",
+      "he": "years (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1299.98,
+    "end": 1300.98,
+    "fi": "Kato!",
+    "he": "Look!",
+    "std": "Katso!",
+    "words": [
+     {
+      "w": "Kato",
+      "p": "!",
+      "base": "katsoa",
+      "he": "look (imperative)"
+     }
+    ]
+   },
+   {
+    "start": 1300.98,
+    "end": 1302.98,
+    "fi": "What the fuck man, where is man?",
+    "he": "What the fuck man, where is man?",
+    "std": "What the fuck man, where is man?",
+    "words": [
+     {
+      "w": "What",
+      "p": "",
+      "base": "What",
+      "he": "What"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "fuck",
+      "p": "",
+      "base": "fuck",
+      "he": "fuck"
+     },
+     {
+      "w": "man",
+      "p": ",",
+      "base": "man",
+      "he": "man"
+     },
+     {
+      "w": "where",
+      "p": "",
+      "base": "where",
+      "he": "where"
+     },
+     {
+      "w": "is",
+      "p": "",
+      "base": "is",
+      "he": "is"
+     },
+     {
+      "w": "man",
+      "p": "?",
+      "base": "man",
+      "he": "man"
+     }
+    ]
+   },
+   {
+    "start": 1302.98,
+    "end": 1305.98,
+    "fi": "Is this the right way?",
+    "he": "Is this the right way?",
+    "std": "Is this the right way?",
+    "words": [
+     {
+      "w": "Is",
+      "p": "",
+      "base": "Is",
+      "he": "Is"
+     },
+     {
+      "w": "this",
+      "p": "",
+      "base": "this",
+      "he": "this"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "right",
+      "p": "",
+      "base": "right",
+      "he": "right"
+     },
+     {
+      "w": "way",
+      "p": "?",
+      "base": "way",
+      "he": "way"
+     }
+    ]
+   },
+   {
+    "start": 1305.98,
+    "end": 1306.98,
+    "fi": "Lucy, baby.",
+    "he": "Lucy, baby.",
+    "std": "Lucy, baby.",
+    "words": [
+     {
+      "w": "Lucy",
+      "p": ",",
+      "base": "Lucy",
+      "he": "Lucy"
+     },
+     {
+      "w": "baby",
+      "p": ".",
+      "base": "baby",
+      "he": "baby"
+     }
+    ]
+   },
+   {
+    "start": 1306.98,
+    "end": 1307.98,
+    "fi": "Babe.",
+    "he": "Babe.",
+    "std": "Babe.",
+    "words": [
+     {
+      "w": "Babe",
+      "p": ".",
+      "base": "Babe",
+      "he": "Babe"
+     }
+    ]
+   },
+   {
+    "start": 1307.98,
+    "end": 1309.98,
+    "fi": "Nääksä ton sillan? Muistataksä ton sillan?",
+    "he": "Do you see that bridge? Do you remember that bridge?",
+    "std": "Näätkö sinä ton sillan? Muistatko sinä ton sillan?",
+    "words": [
+     {
+      "w": "Nääksä",
+      "p": "",
+      "base": "nähdä",
+      "he": "do you see (+you)"
+     },
+     {
+      "w": "ton",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial genitive)"
+     },
+     {
+      "w": "sillan",
+      "p": "?",
+      "base": "silta",
+      "he": "bridge (genitive)"
+     },
+     {
+      "w": "Muistataksä",
+      "p": "",
+      "base": "muistaa",
+      "he": "do you remember (+you)"
+     },
+     {
+      "w": "ton",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial genitive)"
+     },
+     {
+      "w": "sillan",
+      "p": "?",
+      "base": "silta",
+      "he": "bridge (genitive)"
+     }
+    ]
+   },
+   {
+    "start": 1309.98,
+    "end": 1312.98,
+    "fi": "Muistataksä kun se ei liikkunu ja me oltiin siin puoli tuntii? Hyvä.",
+    "he": "Remember when it didn't move and we were there for half an hour? Good.",
+    "std": "Muistatko kun se ei liikkunut ja me oltiin siinä puoli tuntia? Hyvä.",
+    "words": [
+     {
+      "w": "Muistataksä",
+      "p": "",
+      "base": "muistaa",
+      "he": "do you remember (+you)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "liikkunu",
+      "p": "",
+      "base": "liikkua",
+      "he": "moved (past negative)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "me",
+      "p": "",
+      "base": "me",
+      "he": "we"
+     },
+     {
+      "w": "oltiin",
+      "p": "",
+      "base": "olla",
+      "he": "were (colloquial)"
+     },
+     {
+      "w": "siin",
+      "p": "",
+      "base": "se",
+      "he": "there (inessive)"
+     },
+     {
+      "w": "puoli",
+      "p": "",
+      "base": "puoli",
+      "he": "half"
+     },
+     {
+      "w": "tuntii",
+      "p": "?",
+      "base": "tunti",
+      "he": "hours (partitive plural)"
+     },
+     {
+      "w": "Hyvä",
+      "p": ".",
+      "base": "hyvä",
+      "he": "good"
+     }
+    ]
+   },
+   {
+    "start": 1312.98,
+    "end": 1314.98,
+    "fi": "Is this the right way?",
+    "he": "Is this the right way?",
+    "std": "Is this the right way?",
+    "words": [
+     {
+      "w": "Is",
+      "p": "",
+      "base": "Is",
+      "he": "Is"
+     },
+     {
+      "w": "this",
+      "p": "",
+      "base": "this",
+      "he": "this"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "right",
+      "p": "",
+      "base": "right",
+      "he": "right"
+     },
+     {
+      "w": "way",
+      "p": "?",
+      "base": "way",
+      "he": "way"
+     }
+    ]
+   },
+   {
+    "start": 1314.98,
+    "end": 1316.98,
+    "fi": "Pretty sure this is the wrong way.",
+    "he": "Pretty sure this is the wrong way.",
+    "std": "Pretty sure this is the wrong way.",
+    "words": [
+     {
+      "w": "Pretty",
+      "p": "",
+      "base": "Pretty",
+      "he": "Pretty"
+     },
+     {
+      "w": "sure",
+      "p": "",
+      "base": "sure",
+      "he": "sure"
+     },
+     {
+      "w": "this",
+      "p": "",
+      "base": "this",
+      "he": "this"
+     },
+     {
+      "w": "is",
+      "p": "",
+      "base": "is",
+      "he": "is"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "wrong",
+      "p": "",
+      "base": "wrong",
+      "he": "wrong"
+     },
+     {
+      "w": "way",
+      "p": ".",
+      "base": "way",
+      "he": "way"
+     }
+    ]
+   },
+   {
+    "start": 1318.98,
+    "end": 1320.98,
+    "fi": "Sweetie, not now.",
+    "he": "Sweetie, not now.",
+    "std": "Sweetie, not now.",
+    "words": [
+     {
+      "w": "Sweetie",
+      "p": ",",
+      "base": "Sweetie",
+      "he": "Sweetie"
+     },
+     {
+      "w": "not",
+      "p": "",
+      "base": "not",
+      "he": "not"
+     },
+     {
+      "w": "now",
+      "p": ".",
+      "base": "now",
+      "he": "now"
+     }
+    ]
+   },
+   {
+    "start": 1320.98,
+    "end": 1327.88,
+    "fi": "So, why we meeting for dinner?",
+    "he": "So, why we meeting for dinner?",
+    "std": "So, why we meeting for dinner?",
+    "words": [
+     {
+      "w": "So",
+      "p": ",",
+      "base": "So",
+      "he": "So"
+     },
+     {
+      "w": "why",
+      "p": "",
+      "base": "why",
+      "he": "why"
+     },
+     {
+      "w": "we",
+      "p": "",
+      "base": "we",
+      "he": "we"
+     },
+     {
+      "w": "meeting",
+      "p": "",
+      "base": "meeting",
+      "he": "meeting"
+     },
+     {
+      "w": "for",
+      "p": "",
+      "base": "for",
+      "he": "for"
+     },
+     {
+      "w": "dinner",
+      "p": "?",
+      "base": "dinner",
+      "he": "dinner"
+     }
+    ]
+   },
+   {
+    "start": 1327.88,
+    "end": 1328.88,
+    "fi": "You good, babe?",
+    "he": "You good, babe?",
+    "std": "You good, babe?",
+    "words": [
+     {
+      "w": "You",
+      "p": "",
+      "base": "You",
+      "he": "You"
+     },
+     {
+      "w": "good",
+      "p": ",",
+      "base": "good",
+      "he": "good"
+     },
+     {
+      "w": "babe",
+      "p": "?",
+      "base": "babe",
+      "he": "babe"
+     }
+    ]
+   },
+   {
+    "start": 1328.88,
+    "end": 1329.88,
+    "fi": "Yeah.",
+    "he": "Yeah.",
+    "std": "Yeah.",
+    "words": [
+     {
+      "w": "Yeah",
+      "p": ".",
+      "base": "Yeah",
+      "he": "Yeah"
+     }
+    ]
+   },
+   {
+    "start": 1330.88,
+    "end": 1331.88,
+    "fi": "Yeah.",
+    "he": "Yeah.",
+    "std": "Yeah.",
+    "words": [
+     {
+      "w": "Yeah",
+      "p": ".",
+      "base": "yeah",
+      "he": "yeah"
+     }
+    ]
+   },
+   {
+    "start": 1331.88,
+    "end": 1333.88,
+    "fi": "Mulla on kaksi juomaa, huom.",
+    "he": "I have two drinks, note.",
+    "std": "Minulla on kaksi juomaa, huom.",
+    "words": [
+     {
+      "w": "Mulla",
+      "p": "",
+      "base": "minä",
+      "he": "I (adessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "kaksi",
+      "p": "",
+      "base": "kaksi",
+      "he": "two"
+     },
+     {
+      "w": "juomaa",
+      "p": ",",
+      "base": "juoma",
+      "he": "drinks (partitive)"
+     },
+     {
+      "w": "huom",
+      "p": ".",
+      "base": "huomautus",
+      "he": "note"
+     }
+    ]
+   },
+   {
+    "start": 1333.88,
+    "end": 1335.88,
+    "fi": "Minulla on kaksi juomaa.",
+    "he": "I have two drinks.",
+    "std": "Minulla on kaksi juomaa.",
+    "words": [
+     {
+      "w": "Minulla",
+      "p": "",
+      "base": "minä",
+      "he": "I (adessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "kaksi",
+      "p": "",
+      "base": "kaksi",
+      "he": "two"
+     },
+     {
+      "w": "juomaa",
+      "p": ".",
+      "base": "juoma",
+      "he": "drinks (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1335.88,
+    "end": 1338.88,
+    "fi": "Iguanaa ei näy missään eikä iguaniakaan.",
+    "he": "The iguana is nowhere to be seen nor even any iguana.",
+    "std": "Iguanaa ei näy missään eikä iguaniakaan.",
+    "words": [
+     {
+      "w": "Iguanaa",
+      "p": "",
+      "base": "iguana",
+      "he": "iguana (partitive)"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "näy",
+      "p": "",
+      "base": "näkyä",
+      "he": "visible"
+     },
+     {
+      "w": "missään",
+      "p": "",
+      "base": "missä",
+      "he": "anywhere (inessive)"
+     },
+     {
+      "w": "eikä",
+      "p": "",
+      "base": "eikä",
+      "he": "nor"
+     },
+     {
+      "w": "iguaniakaan",
+      "p": ".",
+      "base": "iguana",
+      "he": "iguana either (partitive + kl-clitic)"
+     }
+    ]
+   },
+   {
+    "start": 1338.88,
+    "end": 1345.88,
+    "fi": "I will have the surf and turf rare and the lady will have the oyster.",
+    "he": "I will have the surf and turf rare and the lady will have the oyster.",
+    "std": "I will have the surf and turf rare and the lady will have the oyster.",
+    "words": [
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "will",
+      "p": "",
+      "base": "will",
+      "he": "will"
+     },
+     {
+      "w": "have",
+      "p": "",
+      "base": "have",
+      "he": "have"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "surf",
+      "p": "",
+      "base": "surf",
+      "he": "surf"
+     },
+     {
+      "w": "and",
+      "p": "",
+      "base": "and",
+      "he": "and"
+     },
+     {
+      "w": "turf",
+      "p": "",
+      "base": "turf",
+      "he": "turf"
+     },
+     {
+      "w": "rare",
+      "p": "",
+      "base": "rare",
+      "he": "rare"
+     },
+     {
+      "w": "and",
+      "p": "",
+      "base": "and",
+      "he": "and"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "lady",
+      "p": "",
+      "base": "lady",
+      "he": "lady"
+     },
+     {
+      "w": "will",
+      "p": "",
+      "base": "will",
+      "he": "will"
+     },
+     {
+      "w": "have",
+      "p": "",
+      "base": "have",
+      "he": "have"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "oyster",
+      "p": ".",
+      "base": "oyster",
+      "he": "oyster"
+     }
+    ]
+   },
+   {
+    "start": 1345.88,
+    "end": 1348.88,
+    "fi": "Grand Theft Dinner for Yuku.",
+    "he": "Grand Theft Dinner for Yuku.",
+    "std": "Grand Theft Dinner for Yuku.",
+    "words": [
+     {
+      "w": "Grand",
+      "p": "",
+      "base": "Grand",
+      "he": "Grand"
+     },
+     {
+      "w": "Theft",
+      "p": "",
+      "base": "Theft",
+      "he": "Theft"
+     },
+     {
+      "w": "Dinner",
+      "p": "",
+      "base": "Dinner",
+      "he": "Dinner"
+     },
+     {
+      "w": "for",
+      "p": "",
+      "base": "for",
+      "he": "for"
+     },
+     {
+      "w": "Yuku",
+      "p": ".",
+      "base": "Yuku",
+      "he": "Yuku"
+     }
+    ]
+   },
+   {
+    "start": 1348.88,
+    "end": 1356.32,
+    "fi": "Mitä vittua tämä on?",
+    "he": "What the fuck is this?",
+    "std": "Mitä vittua tämä on?",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "vittua",
+      "p": "",
+      "base": "vittu",
+      "he": "fuck (partitive)"
+     },
+     {
+      "w": "tämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "on",
+      "p": "?",
+      "base": "olla",
+      "he": "is"
+     }
+    ]
+   },
+   {
+    "start": 1356.32,
+    "end": 1364.1,
+    "fi": "Tää on tämmöstä niinku tosi paskaa larppaamista.",
+    "he": "This is like really shitty LARPing.",
+    "std": "Tämä on tällaista niinku tosi paskaa larppaamista.",
+    "words": [
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tämmöstä",
+      "p": "",
+      "base": "tällainen",
+      "he": "this kind of (partitive colloquial)"
+     },
+     {
+      "w": "niinku",
+      "p": "",
+      "base": "niinku",
+      "he": "like"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "paskaa",
+      "p": "",
+      "base": "paska",
+      "he": "shitty (partitive)"
+     },
+     {
+      "w": "larppaamista",
+      "p": ".",
+      "base": "larppaaminen",
+      "he": "LARPing (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1364.1,
+    "end": 1368.1,
+    "fi": "Sitten ne niinku ottaa drinkit, sitten ne niinku, ja sitten ne niinku.",
+    "he": "Then they like take drinks, then they like, and then they like.",
+    "std": "Sitten ne niinku ottaa drinkit, sitten ne niinku, ja sitten ne niinku.",
+    "words": [
+     {
+      "w": "Sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "ne",
+      "he": "they (colloquial)"
+     },
+     {
+      "w": "niinku",
+      "p": "",
+      "base": "niinku",
+      "he": "like"
+     },
+     {
+      "w": "ottaa",
+      "p": "",
+      "base": "ottaa",
+      "he": "take"
+     },
+     {
+      "w": "drinkit",
+      "p": ",",
+      "base": "drinkki",
+      "he": "drinks (plural nominative / accusative)"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "ne",
+      "he": "they (colloquial)"
+     },
+     {
+      "w": "niinku",
+      "p": ",",
+      "base": "niinku",
+      "he": "like"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "ne",
+      "he": "they (colloquial)"
+     },
+     {
+      "w": "niinku",
+      "p": ".",
+      "base": "niinku",
+      "he": "like"
+     }
+    ]
+   },
+   {
+    "start": 1368.1,
+    "end": 1370.1,
+    "fi": "Oh my god, wow.",
+    "he": "Oh my god, wow.",
+    "std": "Voi jumala, wow.",
+    "words": [
+     {
+      "w": "Oh",
+      "p": "",
+      "base": "Oh",
+      "he": "Oh"
+     },
+     {
+      "w": "my",
+      "p": "",
+      "base": "my",
+      "he": "my"
+     },
+     {
+      "w": "god",
+      "p": ",",
+      "base": "god",
+      "he": "god"
+     },
+     {
+      "w": "wow",
+      "p": ".",
+      "base": "wow",
+      "he": "wow"
+     }
+    ]
+   },
+   {
+    "start": 1370.1,
+    "end": 1372.1,
+    "fi": "Wow, oh my god.",
+    "he": "Wow, oh my god.",
+    "std": "Wow, voi jumala.",
+    "words": [
+     {
+      "w": "Wow",
+      "p": ",",
+      "base": "Wow",
+      "he": "Wow"
+     },
+     {
+      "w": "oh",
+      "p": "",
+      "base": "oh",
+      "he": "oh"
+     },
+     {
+      "w": "my",
+      "p": "",
+      "base": "my",
+      "he": "my"
+     },
+     {
+      "w": "god",
+      "p": ".",
+      "base": "god",
+      "he": "god"
+     }
+    ]
+   },
+   {
+    "start": 1372.1,
+    "end": 1374.1,
+    "fi": "Oh, you are so sexy.",
+    "he": "Oh, you are so sexy.",
+    "std": "Voi, olet niin seksikäs.",
+    "words": [
+     {
+      "w": "Oh",
+      "p": ",",
+      "base": "Oh",
+      "he": "Oh"
+     },
+     {
+      "w": "you",
+      "p": "",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "are",
+      "p": "",
+      "base": "are",
+      "he": "are"
+     },
+     {
+      "w": "so",
+      "p": "",
+      "base": "so",
+      "he": "so"
+     },
+     {
+      "w": "sexy",
+      "p": ".",
+      "base": "sexy",
+      "he": "sexy"
+     }
+    ]
+   },
+   {
+    "start": 1374.1,
+    "end": 1376.1,
+    "fi": "Can I touch your inner thigh?",
+    "he": "Can I touch your inner thigh?",
+    "std": "Voinko koskettaa sisäreittänne?",
+    "words": [
+     {
+      "w": "Can",
+      "p": "",
+      "base": "Can",
+      "he": "Can"
+     },
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "touch",
+      "p": "",
+      "base": "touch",
+      "he": "touch"
+     },
+     {
+      "w": "your",
+      "p": "",
+      "base": "your",
+      "he": "your"
+     },
+     {
+      "w": "inner",
+      "p": "",
+      "base": "inner",
+      "he": "inner"
+     },
+     {
+      "w": "thigh",
+      "p": "?",
+      "base": "thigh",
+      "he": "thigh"
+     }
+    ]
+   },
+   {
+    "start": 1376.1,
+    "end": 1379.1,
+    "fi": "Mut joo, GTA 6 Online tulee olemaan peak.",
+    "he": "But yeah, GTA 6 Online is going to be peak.",
+    "std": "Mutta joo, GTA 6 Online tulee olemaan huippua.",
+    "words": [
+     {
+      "w": "Mut",
+      "p": "",
+      "base": "mutta",
+      "he": "but (colloquial)"
+     },
+     {
+      "w": "joo",
+      "p": ",",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "GTA",
+      "p": "",
+      "base": "GTA",
+      "he": "GTA"
+     },
+     {
+      "w": "6",
+      "p": "",
+      "base": "6",
+      "he": "6"
+     },
+     {
+      "w": "Online",
+      "p": "",
+      "base": "Online",
+      "he": "Online"
+     },
+     {
+      "w": "tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "comes"
+     },
+     {
+      "w": "olemaan",
+      "p": "",
+      "base": "olla",
+      "he": "to be"
+     },
+     {
+      "w": "peak",
+      "p": ".",
+      "base": "peak",
+      "he": "peak"
+     }
+    ]
+   },
+   {
+    "start": 1379.1,
+    "end": 1381.1,
+    "fi": "Musta tuntuu et se on se, missä se kontentti tulee olemaan.",
+    "he": "I feel like that's the one where the content is going to be.",
+    "std": "Minusta tuntuu, että se on se, missä sisältö tulee olemaan.",
+    "words": [
+     {
+      "w": "Musta",
+      "p": "",
+      "base": "minä",
+      "he": "I (essive, colloquial)"
+     },
+     {
+      "w": "tuntuu",
+      "p": "",
+      "base": "tuntua",
+      "he": "feels"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "että",
+      "he": "that (colloquial)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "se",
+      "p": ",",
+      "base": "se",
+      "he": "the one"
+     },
+     {
+      "w": "missä",
+      "p": "",
+      "base": "mikä",
+      "he": "where (inessive)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "the"
+     },
+     {
+      "w": "kontentti",
+      "p": "",
+      "base": "kontentti",
+      "he": "content (colloquial)"
+     },
+     {
+      "w": "tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "comes"
+     },
+     {
+      "w": "olemaan",
+      "p": ".",
+      "base": "olla",
+      "he": "to be"
+     }
+    ]
+   },
+   {
+    "start": 1382.1,
+    "end": 1383.1,
+    "fi": "Okei.",
+    "he": "Okay.",
+    "std": "Okei.",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ".",
+      "base": "okei",
+      "he": "okay"
+     }
+    ]
+   },
+   {
+    "start": 1383.1,
+    "end": 1385.1,
+    "fi": "Mitä vittua toi teki?",
+    "he": "What the fuck did that do?",
+    "std": "Mitä vittua tuo teki?",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "vittua",
+      "p": "",
+      "base": "vittu",
+      "he": "fuck (partitive)"
+     },
+     {
+      "w": "toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial)"
+     },
+     {
+      "w": "teki",
+      "p": "?",
+      "base": "tehdä",
+      "he": "did"
+     }
+    ]
+   },
+   {
+    "start": 1396.68,
+    "end": 1397.68,
+    "fi": "Onks sul kans?",
+    "he": "Do you have one too?",
+    "std": "Onko sinullakin?",
+    "words": [
+     {
+      "w": "Onks",
+      "p": "",
+      "base": "olla",
+      "he": "is (with -ks- question clitic)"
+     },
+     {
+      "w": "sul",
+      "p": "",
+      "base": "sinä",
+      "he": "you (adessive, colloquial)"
+     },
+     {
+      "w": "kans",
+      "p": "?",
+      "base": "kanssa",
+      "he": "too (colloquial short form)"
+     }
+    ]
+   },
+   {
+    "start": 1398.68,
+    "end": 1399.68,
+    "fi": "Mikäs auto mun piti ottaa?",
+    "he": "What car was I supposed to take?",
+    "std": "Mikä auto minun pitikään ottaa?",
+    "words": [
+     {
+      "w": "Mikäs",
+      "p": "",
+      "base": "mikä",
+      "he": "what (with -s clitic)"
+     },
+     {
+      "w": "auto",
+      "p": "",
+      "base": "auto",
+      "he": "car"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "I (genitive, colloquial)"
+     },
+     {
+      "w": "piti",
+      "p": "",
+      "base": "pitää",
+      "he": "had to"
+     },
+     {
+      "w": "ottaa",
+      "p": "?",
+      "base": "ottaa",
+      "he": "take"
+     }
+    ]
+   },
+   {
+    "start": 1399.68,
+    "end": 1401.68,
+    "fi": "Täällä on ku vähän kaikenlaisia autoja.",
+    "he": "There are like all kinds of cars here.",
+    "std": "Täällä on vähän kaikenlaisia autoja.",
+    "words": [
+     {
+      "w": "Täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "ku",
+      "p": "",
+      "base": "kun",
+      "he": "like (colloquial short form)"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a bit"
+     },
+     {
+      "w": "kaikenlaisia",
+      "p": "",
+      "base": "kaikenlainen",
+      "he": "all kinds of (plural partitive)"
+     },
+     {
+      "w": "autoja",
+      "p": ".",
+      "base": "auto",
+      "he": "cars (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1401.68,
+    "end": 1403.68,
+    "fi": "Mites mä tuun tekemään sen tehtävän joskus toista?",
+    "he": "How am I going to do that mission sometime else?",
+    "std": "Miten minä tulen tekemään sen tehtävän joskus toiste?",
+    "words": [
+     {
+      "w": "Mites",
+      "p": "",
+      "base": "miten",
+      "he": "how (colloquial)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "tuun",
+      "p": "",
+      "base": "tulla",
+      "he": "will"
+     },
+     {
+      "w": "tekemään",
+      "p": "",
+      "base": "tehdä",
+      "he": "doing"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "that (genitive / accusative)"
+     },
+     {
+      "w": "tehtävän",
+      "p": "",
+      "base": "tehtävä",
+      "he": "mission (genitive / accusative)"
+     },
+     {
+      "w": "joskus",
+      "p": "",
+      "base": "joskus",
+      "he": "sometime"
+     },
+     {
+      "w": "toista",
+      "p": "?",
+      "base": "toinen",
+      "he": "other time (partitive, colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1403.68,
+    "end": 1404.68,
+    "fi": "Noin.",
+    "he": "There.",
+    "std": "Noin.",
+    "words": [
+     {
+      "w": "Noin",
+      "p": ".",
+      "base": "noin",
+      "he": "there"
+     }
+    ]
+   },
+   {
+    "start": 1406.68,
+    "end": 1408.68,
+    "fi": "Mielestäni tää on paljon siistempi auto. Mä otan tän.",
+    "he": "I think this is a much cooler car. I'm taking this one.",
+    "std": "Mielestäni tämä on paljon siistimpi auto. Minä otan tämän.",
+    "words": [
+     {
+      "w": "Mielestäni",
+      "p": "",
+      "base": "mieli",
+      "he": "in my opinion (partitive + possessive suffix)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "paljon",
+      "p": "",
+      "base": "paljon",
+      "he": "much"
+     },
+     {
+      "w": "siistempi",
+      "p": "",
+      "base": "siisti",
+      "he": "cooler (comparative)"
+     },
+     {
+      "w": "auto",
+      "p": ".",
+      "base": "auto",
+      "he": "car"
+     },
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "otan",
+      "p": "",
+      "base": "ottaa",
+      "he": "take"
+     },
+     {
+      "w": "tän",
+      "p": ".",
+      "base": "tämä",
+      "he": "this (colloquial partitive/genitive)"
+     }
+    ]
+   },
+   {
+    "start": 1408.68,
+    "end": 1409.68,
+    "fi": "Verittäin seksikäs.",
+    "he": "Very sexy.",
+    "std": "Erittäin seksikäs.",
+    "words": [
+     {
+      "w": "Verittäin",
+      "p": "",
+      "base": "verittäin",
+      "he": "very (typo in source)"
+     },
+     {
+      "w": "seksikäs",
+      "p": ".",
+      "base": "seksikäs",
+      "he": "sexy"
+     }
+    ]
+   },
+   {
+    "start": 1409.68,
+    "end": 1412.68,
+    "fi": "Oh shit, let's go baby!",
+    "he": "Oh shit, let's go baby!",
+    "std": "Oh shit, let's go baby!",
+    "words": [
+     {
+      "w": "Oh",
+      "p": "",
+      "base": "Oh",
+      "he": "Oh"
+     },
+     {
+      "w": "shit",
+      "p": ",",
+      "base": "shit",
+      "he": "shit"
+     },
+     {
+      "w": "let's",
+      "p": "",
+      "base": "let's",
+      "he": "let's"
+     },
+     {
+      "w": "go",
+      "p": "",
+      "base": "go",
+      "he": "go"
+     },
+     {
+      "w": "baby",
+      "p": "!",
+      "base": "baby",
+      "he": "baby"
+     }
+    ]
+   },
+   {
+    "start": 1412.68,
+    "end": 1417.18,
+    "fi": "Miettikää kun näkisitte tollasen jossain Helsingin keskustassa.",
+    "he": "Imagine if you saw something like that somewhere in downtown Helsinki.",
+    "std": "Miettikää, kun näkisitte sellaisen jossain Helsingin keskustassa.",
+    "words": [
+     {
+      "w": "Miettikää",
+      "p": "",
+      "base": "miettiä",
+      "he": "imagine (imperative plural)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "näkisitte",
+      "p": "",
+      "base": "nähdä",
+      "he": "would see (conditional plural 2)"
+     },
+     {
+      "w": "tollasen",
+      "p": "",
+      "base": "tuollainen",
+      "he": "that kind of (colloquial partitive)"
+     },
+     {
+      "w": "jossain",
+      "p": "",
+      "base": "jossain",
+      "he": "somewhere"
+     },
+     {
+      "w": "Helsingin",
+      "p": "",
+      "base": "Helsinki",
+      "he": "Helsinki (genitive)"
+     },
+     {
+      "w": "keskustassa",
+      "p": ".",
+      "base": "keskusta",
+      "he": "downtown (inessive)"
+     }
+    ]
+   },
+   {
+    "start": 1417.18,
+    "end": 1420.18,
+    "fi": "Jotenkin Joku pestää pari kierrasta onitsii ja lähtee.",
+    "he": "[unclear transcription] Somehow someone washes a couple of laps and leaves.",
+    "std": "[unclear transcription] Jotenkin joku pesee pari kierrosta onitsii ja lähtee.",
+    "words": [
+     {
+      "w": "Jotenkin",
+      "p": "",
+      "base": "jotenkin",
+      "he": "[unclear transcription] somehow"
+     },
+     {
+      "w": "Joku",
+      "p": "",
+      "base": "joku",
+      "he": "someone"
+     },
+     {
+      "w": "pestää",
+      "p": "",
+      "base": "pestä",
+      "he": "washes"
+     },
+     {
+      "w": "pari",
+      "p": "",
+      "base": "pari",
+      "he": "couple"
+     },
+     {
+      "w": "kierrasta",
+      "p": "",
+      "base": "kierros",
+      "he": "laps (partitive plural)"
+     },
+     {
+      "w": "onitsii",
+      "p": "",
+      "base": "onitsii",
+      "he": "onitsii"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "lähtee",
+      "p": ".",
+      "base": "lähteä",
+      "he": "leaves"
+     }
+    ]
+   },
+   {
+    "start": 1420.18,
+    "end": 1424.18,
+    "fi": "Revi napti ensin, listen to it howlin' low.",
+    "he": "Revi napti ensin, listen to it howlin' low.",
+    "std": "Revi napti ensin, listen to it howlin' low.",
+    "words": [
+     {
+      "w": "Revi",
+      "p": "",
+      "base": "revi",
+      "he": "tear"
+     },
+     {
+      "w": "napti",
+      "p": "",
+      "base": "napti",
+      "he": "napti"
+     },
+     {
+      "w": "ensin",
+      "p": ",",
+      "base": "ensin",
+      "he": "first"
+     },
+     {
+      "w": "listen",
+      "p": "",
+      "base": "listen",
+      "he": "listen"
+     },
+     {
+      "w": "to",
+      "p": "",
+      "base": "to",
+      "he": "to"
+     },
+     {
+      "w": "it",
+      "p": "",
+      "base": "it",
+      "he": "it"
+     },
+     {
+      "w": "howlin'",
+      "p": "",
+      "base": "howlin'",
+      "he": "howlin'"
+     },
+     {
+      "w": "low",
+      "p": ".",
+      "base": "low",
+      "he": "low"
+     }
+    ]
+   },
+   {
+    "start": 1424.18,
+    "end": 1425.18,
+    "fi": "Holy shit.",
+    "he": "Holy shit.",
+    "std": "Pyhä paskainen.",
+    "words": [
+     {
+      "w": "Holy",
+      "p": "",
+      "base": "holy",
+      "he": "holy"
+     },
+     {
+      "w": "shit",
+      "p": ".",
+      "base": "shit",
+      "he": "shit"
+     }
+    ]
+   },
+   {
+    "start": 1425.18,
+    "end": 1429.18,
+    "fi": "Rubber under tension, begging you to touch and go.",
+    "he": "Rubber under tension, begging you to touch and go.",
+    "std": "Rubber under tension, begging you to touch and go.",
+    "words": [
+     {
+      "w": "Rubber",
+      "p": "",
+      "base": "rubber",
+      "he": "rubber"
+     },
+     {
+      "w": "under",
+      "p": "",
+      "base": "under",
+      "he": "under"
+     },
+     {
+      "w": "tension",
+      "p": ",",
+      "base": "tension",
+      "he": "tension"
+     },
+     {
+      "w": "begging",
+      "p": "",
+      "base": "begging",
+      "he": "begging"
+     },
+     {
+      "w": "you",
+      "p": "",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "to",
+      "p": "",
+      "base": "to",
+      "he": "to"
+     },
+     {
+      "w": "touch",
+      "p": "",
+      "base": "touch",
+      "he": "touch"
+     },
+     {
+      "w": "and",
+      "p": "",
+      "base": "and",
+      "he": "and"
+     },
+     {
+      "w": "go",
+      "p": ".",
+      "base": "go",
+      "he": "go"
+     }
+    ]
+   },
+   {
+    "start": 1429.18,
+    "end": 1432.18,
+    "fi": "Highway to the...",
+    "he": "Highway to the...",
+    "std": "Highway to the...",
+    "words": [
+     {
+      "w": "Highway",
+      "p": "",
+      "base": "Highway",
+      "he": "Highway"
+     },
+     {
+      "w": "to",
+      "p": "",
+      "base": "to",
+      "he": "to"
+     },
+     {
+      "w": "the",
+      "p": "...",
+      "base": "the",
+      "he": "the"
+     }
+    ]
+   },
+   {
+    "start": 1432.18,
+    "end": 1434.18,
+    "fi": "Jätski auto!",
+    "he": "Ice cream truck!",
+    "std": "Jäätelöauto!",
+    "words": [
+     {
+      "w": "Jätski",
+      "p": "",
+      "base": "jätski",
+      "he": "ice cream (colloquial)"
+     },
+     {
+      "w": "auto",
+      "p": "!",
+      "base": "auto",
+      "he": "car"
+     }
+    ]
+   },
+   {
+    "start": 1434.18,
+    "end": 1439.18,
+    "fi": "Ilmeisesti tää sitoo mut nyt tähän tehtävään, mikä tarkottaa sitä et siellä on pollarit sit paikaltaan jotain.",
+    "he": "Apparently this binds me to this task now, which means that there are cops there from somewhere.",
+    "std": "Ilmeisesti tää sidoo mut nyt tähän tehtävään, mikä tarkoittaa sitä, että siellä on poliisit sit paikaltaan jotain.",
+    "words": [
+     {
+      "w": "Ilmeisesti",
+      "p": "",
+      "base": "ilmeisesti",
+      "he": "apparently"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "sitoo",
+      "p": "",
+      "base": "sitoa",
+      "he": "binds (present)"
+     },
+     {
+      "w": "mut",
+      "p": "",
+      "base": "minä",
+      "he": "me (object, colloquial)"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "tähän",
+      "p": "",
+      "base": "tämä",
+      "he": "to this (illative, colloquial)"
+     },
+     {
+      "w": "tehtävään",
+      "p": ",",
+      "base": "tehtävä",
+      "he": "task (illative)"
+     },
+     {
+      "w": "mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "which"
+     },
+     {
+      "w": "tarkottaa",
+      "p": "",
+      "base": "tarkoittaa",
+      "he": "means (colloquial)"
+     },
+     {
+      "w": "sitä",
+      "p": "",
+      "base": "se",
+      "he": "it (partitive)"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "että",
+      "he": "that (colloquial)"
+     },
+     {
+      "w": "siellä",
+      "p": "",
+      "base": "siellä",
+      "he": "there"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "pollarit",
+      "p": "",
+      "base": "polliisi",
+      "he": "cops (colloquial)"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then (colloquial)"
+     },
+     {
+      "w": "paikaltaan",
+      "p": "",
+      "base": "paikaltaan",
+      "he": "from somewhere (partitive)"
+     },
+     {
+      "w": "jotain",
+      "p": ".",
+      "base": "jotain",
+      "he": "something"
+     }
+    ]
+   },
+   {
+    "start": 1439.18,
+    "end": 1441.18,
+    "fi": "Tää vaikeuta vähän tätä tehtävää.",
+    "he": "This complicates this task a bit.",
+    "std": "Tämä vaikeuttaa vähän tätä tehtävää.",
+    "words": [
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "vaikeuta",
+      "p": "",
+      "base": "vaikeuttaa",
+      "he": "complicates (colloquial)"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a little"
+     },
+     {
+      "w": "tätä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (partitive, colloquial)"
+     },
+     {
+      "w": "tehtävää",
+      "p": ".",
+      "base": "tehtävä",
+      "he": "task (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1441.18,
+    "end": 1444.18,
+    "fi": "Täällä vaan lenkillä XD, XDDD, XD.",
+    "he": "Just out for a run XD, XDDD, XD.",
+    "std": "Täällä vaan lenkillä XD, XDDD, XD.",
+    "words": [
+     {
+      "w": "Täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "vaan",
+      "p": "",
+      "base": "vaan",
+      "he": "just"
+     },
+     {
+      "w": "lenkillä",
+      "p": "",
+      "base": "lenkki",
+      "he": "on a run (adessive)"
+     },
+     {
+      "w": "XD",
+      "p": ",",
+      "base": "XD",
+      "he": "XD"
+     },
+     {
+      "w": "XDDD",
+      "p": ",",
+      "base": "XDDD",
+      "he": "XDDD"
+     },
+     {
+      "w": "XD",
+      "p": ".",
+      "base": "XD",
+      "he": "XD"
+     }
+    ]
+   },
+   {
+    "start": 1444.18,
+    "end": 1447.18,
+    "fi": "Täällä lenkillä takaisinpäin, XDDD, DDDD.",
+    "he": "Here on a run back, XDDD, DDDD.",
+    "std": "Täällä lenkillä takaisinpäin, XDDD, DDDD.",
+    "words": [
+     {
+      "w": "Täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "lenkillä",
+      "p": "",
+      "base": "lenkki",
+      "he": "on a run (adessive)"
+     },
+     {
+      "w": "takaisinpäin",
+      "p": ",",
+      "base": "takaisinpäin",
+      "he": "backwards"
+     },
+     {
+      "w": "XDDD",
+      "p": ",",
+      "base": "XDDD",
+      "he": "XDDD"
+     },
+     {
+      "w": "DDDD",
+      "p": ".",
+      "base": "DDDD",
+      "he": "DDDD"
+     }
+    ]
+   },
+   {
+    "start": 1448.18,
+    "end": 1459.4,
+    "fi": "Okei, I will move this vehicle.",
+    "he": "Okei, I will move this vehicle.",
+    "std": "Okei, I will move this vehicle.",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "will",
+      "p": "",
+      "base": "will",
+      "he": "will"
+     },
+     {
+      "w": "move",
+      "p": "",
+      "base": "move",
+      "he": "move"
+     },
+     {
+      "w": "this",
+      "p": "",
+      "base": "this",
+      "he": "this"
+     },
+     {
+      "w": "vehicle",
+      "p": ".",
+      "base": "vehicle",
+      "he": "vehicle"
+     }
+    ]
+   },
+   {
+    "start": 1462.4,
+    "end": 1465.4,
+    "fi": "Okei, sorry, sorry, sorry. Mä muun vaan välittömästi tän vehiclein täältä.",
+    "he": "Okay, sorry, sorry, sorry. I'll just move this vehicle out of here immediately.",
+    "std": "Okei, sorry, sorry, sorry. Mä siirrän vaan välittömästi tän vehiclen täältä.",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "sorry",
+      "p": ",",
+      "base": "sorry",
+      "he": "sorry"
+     },
+     {
+      "w": "sorry",
+      "p": ",",
+      "base": "sorry",
+      "he": "sorry"
+     },
+     {
+      "w": "sorry",
+      "p": ".",
+      "base": "sorry",
+      "he": "sorry"
+     },
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "muun",
+      "p": "",
+      "base": "siirtää",
+      "he": "move (colloquial)"
+     },
+     {
+      "w": "vaan",
+      "p": "",
+      "base": "vaan",
+      "he": "just"
+     },
+     {
+      "w": "välittömästi",
+      "p": "",
+      "base": "välittömästi",
+      "he": "immediately"
+     },
+     {
+      "w": "tän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive, colloquial)"
+     },
+     {
+      "w": "vehiclein",
+      "p": "",
+      "base": "vehicle",
+      "he": "vehicle (colloquial inflected)"
+     },
+     {
+      "w": "täältä",
+      "p": ".",
+      "base": "täältä",
+      "he": "from here"
+     }
+    ]
+   },
+   {
+    "start": 1469.79,
+    "end": 1470.79,
+    "fi": "Mitä?!",
+    "he": "What?!",
+    "std": "Mitä?!",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "?!",
+      "base": "mikä",
+      "he": "what (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1470.79,
+    "end": 1472.79,
+    "fi": "13 vuotta by the way!",
+    "he": "13 years by the way!",
+    "std": "13 vuotta by the way!",
+    "words": [
+     {
+      "w": "13",
+      "p": "",
+      "base": "13",
+      "he": "13"
+     },
+     {
+      "w": "vuotta",
+      "p": "",
+      "base": "vuosi",
+      "he": "years (partitive)"
+     },
+     {
+      "w": "by",
+      "p": "",
+      "base": "by",
+      "he": "by"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "way",
+      "p": "!",
+      "base": "way",
+      "he": "way"
+     }
+    ]
+   },
+   {
+    "start": 1472.79,
+    "end": 1474.79,
+    "fi": "80 euroa by the way!",
+    "he": "80 euros by the way!",
+    "std": "80 euroa by the way!",
+    "words": [
+     {
+      "w": "80",
+      "p": "",
+      "base": "80",
+      "he": "80"
+     },
+     {
+      "w": "euroa",
+      "p": "",
+      "base": "euro",
+      "he": "euros (partitive)"
+     },
+     {
+      "w": "by",
+      "p": "",
+      "base": "by",
+      "he": "by"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "way",
+      "p": "!",
+      "base": "way",
+      "he": "way"
+     }
+    ]
+   },
+   {
+    "start": 1474.79,
+    "end": 1475.79,
+    "fi": "Kato, ne ei nähny.",
+    "he": "Look, they didn't see.",
+    "std": "Katso, ne ei nähnyt.",
+    "words": [
+     {
+      "w": "Kato",
+      "p": ",",
+      "base": "katsoa",
+      "he": "look (imperative, colloquial)"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "ne",
+      "he": "they (colloquial)"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not (negative verb)"
+     },
+     {
+      "w": "nähny",
+      "p": ".",
+      "base": "nähdä",
+      "he": "saw (past participle, colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1475.79,
+    "end": 1481.79,
+    "fi": "Mä menin sinne autoon, niin ne ajatteli et mä ajoin paikalle sillä autolla, joka oli jo siellä crime scenellä.",
+    "he": "I went into that car, so they thought I drove to the scene with that car which was already there at the crime scene.",
+    "std": "Mä menin sinne autoon, niin ne ajatteli, että mä ajoin paikalle sillä autolla, joka oli jo siellä crime scenellä.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "menin",
+      "p": "",
+      "base": "mennä",
+      "he": "went (past)"
+     },
+     {
+      "w": "sinne",
+      "p": "",
+      "base": "sinne",
+      "he": "there"
+     },
+     {
+      "w": "autoon",
+      "p": ",",
+      "base": "auto",
+      "he": "car (illative)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "ne",
+      "he": "they (colloquial)"
+     },
+     {
+      "w": "ajatteli",
+      "p": "",
+      "base": "ajatella",
+      "he": "thought (past, colloquial)"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "että",
+      "he": "that (colloquial)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "ajoin",
+      "p": "",
+      "base": "ajaa",
+      "he": "drove (past)"
+     },
+     {
+      "w": "paikalle",
+      "p": "",
+      "base": "paikka",
+      "he": "to the spot (allative)"
+     },
+     {
+      "w": "sillä",
+      "p": "",
+      "base": "se",
+      "he": "that (adessive)"
+     },
+     {
+      "w": "autolla",
+      "p": ",",
+      "base": "auto",
+      "he": "car (adessive)"
+     },
+     {
+      "w": "joka",
+      "p": "",
+      "base": "joka",
+      "he": "which"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was (past)"
+     },
+     {
+      "w": "jo",
+      "p": "",
+      "base": "jo",
+      "he": "already"
+     },
+     {
+      "w": "siellä",
+      "p": "",
+      "base": "siellä",
+      "he": "there"
+     },
+     {
+      "w": "crime",
+      "p": "",
+      "base": "crime",
+      "he": "crime"
+     },
+     {
+      "w": "scenellä",
+      "p": ".",
+      "base": "scene",
+      "he": "scene (adessive, colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1481.79,
+    "end": 1482.79,
+    "fi": "That's really funny.",
+    "he": "That's really funny.",
+    "std": "That's really funny.",
+    "words": [
+     {
+      "w": "That's",
+      "p": "",
+      "base": "That's",
+      "he": "That's"
+     },
+     {
+      "w": "really",
+      "p": "",
+      "base": "really",
+      "he": "really"
+     },
+     {
+      "w": "funny",
+      "p": ".",
+      "base": "funny",
+      "he": "funny"
+     }
+    ]
+   },
+   {
+    "start": 1482.79,
+    "end": 1485.79,
+    "fi": "Tsekakkaapa tämä side questi, minkä mä oon tehny.",
+    "he": "Check out this side quest that I've done.",
+    "std": "Tsekatkaa tämä side quest, minkä mä oon tehnyt.",
+    "words": [
+     {
+      "w": "Tsekakkaapa",
+      "p": "",
+      "base": "tsekata",
+      "he": "check out (imperative plural, colloquial)"
+     },
+     {
+      "w": "tämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "side",
+      "p": "",
+      "base": "side",
+      "he": "side"
+     },
+     {
+      "w": "questi",
+      "p": ",",
+      "base": "quest",
+      "he": "quest (colloquial)"
+     },
+     {
+      "w": "minkä",
+      "p": "",
+      "base": "mikä",
+      "he": "which (genitive/accusative)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "oon",
+      "p": "",
+      "base": "olla",
+      "he": "have (auxiliary, colloquial)"
+     },
+     {
+      "w": "tehny",
+      "p": ".",
+      "base": "tehdä",
+      "he": "done (past participle, colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1485.79,
+    "end": 1486.79,
+    "fi": "Jaa.",
+    "he": "Right.",
+    "std": "Jaa.",
+    "words": [
+     {
+      "w": "Jaa",
+      "p": ".",
+      "base": "jaa",
+      "he": "oh / right"
+     }
+    ]
+   },
+   {
+    "start": 1486.79,
+    "end": 1490.79,
+    "fi": "Te ehkä näitte tän siin yhdessä vaiheessa, ku mä pakenin poliisiin.",
+    "he": "You guys maybe saw this at one point when I was escaping the police.",
+    "std": "Te ehkä näitte tän siinä yhdessä vaiheessa, kun mä pakenin poliisia.",
+    "words": [
+     {
+      "w": "Te",
+      "p": "",
+      "base": "te",
+      "he": "you"
+     },
+     {
+      "w": "ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "maybe"
+     },
+     {
+      "w": "näitte",
+      "p": "",
+      "base": "nähdä",
+      "he": "saw (past)"
+     },
+     {
+      "w": "tän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "siin",
+      "p": "",
+      "base": "se",
+      "he": "in that (inessive, colloquial)"
+     },
+     {
+      "w": "yhdessä",
+      "p": "",
+      "base": "yksi",
+      "he": "one (adessive)"
+     },
+     {
+      "w": "vaiheessa",
+      "p": ",",
+      "base": "vaihe",
+      "he": "phase (inessive)"
+     },
+     {
+      "w": "ku",
+      "p": "",
+      "base": "kun",
+      "he": "when (colloquial)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "pakenin",
+      "p": "",
+      "base": "paeta",
+      "he": "escaped (past)"
+     },
+     {
+      "w": "poliisiin",
+      "p": ".",
+      "base": "poliisi",
+      "he": "police (illative, colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1490.79,
+    "end": 1491.79,
+    "fi": "Kuunnelkaa tätä vit.",
+    "he": "[unclear transcription] Listen to this vit.",
+    "std": "Kuunnelkaa tätä vit.",
+    "words": [
+     {
+      "w": "Kuunnelkaa",
+      "p": "",
+      "base": "kuunnella",
+      "he": "listen (imperative plural)"
+     },
+     {
+      "w": "tätä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (partitive)"
+     },
+     {
+      "w": "vit",
+      "p": ".",
+      "base": "vit",
+      "he": "vit (unclear)"
+     }
+    ]
+   },
+   {
+    "start": 1493.79,
+    "end": 1494.79,
+    "fi": "Pretty cool, haa?",
+    "he": "Pretty cool, ha?",
+    "std": "Pretty cool, häh?",
+    "words": [
+     {
+      "w": "Pretty",
+      "p": "",
+      "base": "Pretty",
+      "he": "Pretty"
+     },
+     {
+      "w": "cool",
+      "p": ",",
+      "base": "cool",
+      "he": "cool"
+     },
+     {
+      "w": "haa",
+      "p": "?",
+      "base": "haa",
+      "he": "huh"
+     }
+    ]
+   },
+   {
+    "start": 1495.79,
+    "end": 1500.9,
+    "fi": "Punainen peperoni!",
+    "he": "Red pepperoni!",
+    "std": "Punainen pepperoni!",
+    "words": [
+     {
+      "w": "Punainen",
+      "p": "",
+      "base": "punainen",
+      "he": "red"
+     },
+     {
+      "w": "peperoni",
+      "p": "!",
+      "base": "peperoni",
+      "he": "pepperoni"
+     }
+    ]
+   },
+   {
+    "start": 1500.9,
+    "end": 1503.9,
+    "fi": "Jos mä ikinä reissaan, niin musta tulee top racist tän kans.",
+    "he": "If I ever travel, I'll become a top racist with this.",
+    "std": "Jos mä ikinä reissaan, niin musta tulee top racist tän kanssa.",
+    "words": [
+     {
+      "w": "Jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "ikinä",
+      "p": "",
+      "base": "ikinä",
+      "he": "ever"
+     },
+     {
+      "w": "reissaan",
+      "p": ",",
+      "base": "reissata",
+      "he": "travel (present)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "then"
+     },
+     {
+      "w": "musta",
+      "p": "",
+      "base": "minä",
+      "he": "from me (elative, colloquial)"
+     },
+     {
+      "w": "tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "becomes (present)"
+     },
+     {
+      "w": "top",
+      "p": "",
+      "base": "top",
+      "he": "top"
+     },
+     {
+      "w": "racist",
+      "p": "",
+      "base": "racist",
+      "he": "racist"
+     },
+     {
+      "w": "tän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive, colloquial)"
+     },
+     {
+      "w": "kans",
+      "p": ".",
+      "base": "kanssa",
+      "he": "with (colloquial shortened)"
+     }
+    ]
+   },
+   {
+    "start": 1503.9,
+    "end": 1505.9,
+    "fi": "Tai siis, tai siis!",
+    "he": "Or like, or like!",
+    "std": "Tai siis, tai siis!",
+    "words": [
+     {
+      "w": "Tai",
+      "p": "",
+      "base": "tai",
+      "he": "or"
+     },
+     {
+      "w": "siis",
+      "p": ",",
+      "base": "siis",
+      "he": "I mean"
+     },
+     {
+      "w": "tai",
+      "p": "",
+      "base": "tai",
+      "he": "or"
+     },
+     {
+      "w": "siis",
+      "p": "!",
+      "base": "siis",
+      "he": "I mean"
+     }
+    ]
+   },
+   {
+    "start": 1505.9,
+    "end": 1511.9,
+    "fi": "Jos pelaatte GTA 6 ja sä haluutte sen vintage-auton, mikä tosiaan myi lähemmäs 19 000, niin te menette tota...",
+    "he": "If you play GTA 6 and you want that vintage car, which actually sold for close to 19,000, you go um...",
+    "std": "Jos pelaatte GTA 6 ja sä haluutte sen vintage-auton, mikä tosiaan myi lähemmäs 19 000, niin te menette tota...",
+    "words": [
+     {
+      "w": "Jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "pelaatte",
+      "p": "",
+      "base": "pelata",
+      "he": "play (present plural)"
+     },
+     {
+      "w": "GTA",
+      "p": "",
+      "base": "GTA",
+      "he": "GTA"
+     },
+     {
+      "w": "6",
+      "p": "",
+      "base": "6",
+      "he": "6"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial)"
+     },
+     {
+      "w": "haluutte",
+      "p": "",
+      "base": "haluta",
+      "he": "want (present plural, colloquial)"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "that (genitive)"
+     },
+     {
+      "w": "vintage-auton",
+      "p": ",",
+      "base": "vintage-auto",
+      "he": "vintage car (genitive)"
+     },
+     {
+      "w": "mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "which"
+     },
+     {
+      "w": "tosiaan",
+      "p": "",
+      "base": "tosiaan",
+      "he": "actually"
+     },
+     {
+      "w": "myi",
+      "p": "",
+      "base": "myydä",
+      "he": "sold (past)"
+     },
+     {
+      "w": "lähemmäs",
+      "p": "",
+      "base": "lähemmäs",
+      "he": "close to"
+     },
+     {
+      "w": "19",
+      "p": "",
+      "base": "19",
+      "he": "19"
+     },
+     {
+      "w": "000",
+      "p": ",",
+      "base": "000",
+      "he": "000"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "then"
+     },
+     {
+      "w": "te",
+      "p": "",
+      "base": "te",
+      "he": "you"
+     },
+     {
+      "w": "menette",
+      "p": "",
+      "base": "mennä",
+      "he": "go (present plural)"
+     },
+     {
+      "w": "tota",
+      "p": "...",
+      "base": "tota",
+      "he": "um (partitive, colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1511.9,
+    "end": 1514.9,
+    "fi": "Tossa on toi airfield, missä Kyle on. Tossa kohtaa. Toi talo.",
+    "he": "There is that airfield where Kyle is. Right there. That house.",
+    "std": "Tossa on toi airfield, missä Kyle on. Tossa kohtaa. Toi talo.",
+    "words": [
+     {
+      "w": "Tossa",
+      "p": "",
+      "base": "tuossa",
+      "he": "there (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial)"
+     },
+     {
+      "w": "airfield",
+      "p": ",",
+      "base": "airfield",
+      "he": "airfield"
+     },
+     {
+      "w": "missä",
+      "p": "",
+      "base": "missä",
+      "he": "where"
+     },
+     {
+      "w": "Kyle",
+      "p": "",
+      "base": "Kyle",
+      "he": "Kyle"
+     },
+     {
+      "w": "on",
+      "p": ".",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "Tossa",
+      "p": "",
+      "base": "tuossa",
+      "he": "there (colloquial)"
+     },
+     {
+      "w": "kohtaa",
+      "p": ".",
+      "base": "kohta",
+      "he": "at spot (inessive)"
+     },
+     {
+      "w": "Toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial)"
+     },
+     {
+      "w": "talo",
+      "p": ".",
+      "base": "talo",
+      "he": "house"
+     }
+    ]
+   },
+   {
+    "start": 1514.9,
+    "end": 1519.9,
+    "fi": "Ambrosian vasen. Siis sä voit vaan ajaa sisään tohon. Mennä sisään, ottaa se ja aja vittu.",
+    "he": "Ambrosia's left. I mean you can just drive in there. Go inside, take it and drive fuck.",
+    "std": "Ambrosian vasen. Siis sä voit vaan ajaa sisään tohon. Mennä sisään, ottaa se ja ajaa vittuun.",
+    "words": [
+     {
+      "w": "Ambrosian",
+      "p": "",
+      "base": "Ambrosia",
+      "he": "Ambrosia's (genitive)"
+     },
+     {
+      "w": "vasen",
+      "p": ".",
+      "base": "vasen",
+      "he": "left"
+     },
+     {
+      "w": "Siis",
+      "p": "",
+      "base": "siis",
+      "he": "I mean"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you"
+     },
+     {
+      "w": "voit",
+      "p": "",
+      "base": "voida",
+      "he": "can"
+     },
+     {
+      "w": "vaan",
+      "p": "",
+      "base": "vaan",
+      "he": "just"
+     },
+     {
+      "w": "ajaa",
+      "p": "",
+      "base": "ajaa",
+      "he": "drive"
+     },
+     {
+      "w": "sisään",
+      "p": "",
+      "base": "sisään",
+      "he": "inside"
+     },
+     {
+      "w": "tohon",
+      "p": ".",
+      "base": "tuohon",
+      "he": "in there (illative, colloquial)"
+     },
+     {
+      "w": "Mennä",
+      "p": "",
+      "base": "mennä",
+      "he": "go"
+     },
+     {
+      "w": "sisään",
+      "p": ",",
+      "base": "sisään",
+      "he": "inside"
+     },
+     {
+      "w": "ottaa",
+      "p": "",
+      "base": "ottaa",
+      "he": "take"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "aja",
+      "p": "",
+      "base": "ajaa",
+      "he": "drive (colloquial imperative)"
+     },
+     {
+      "w": "vittu",
+      "p": ".",
+      "base": "vittu",
+      "he": "the hell / fuck (illative, colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1519.9,
+    "end": 1521.9,
+    "fi": "You're welcome! Ilmaiset 19 000!",
+    "he": "You're welcome! Free 19,000!",
+    "std": "You're welcome! Ilmaiset 19 000!",
+    "words": [
+     {
+      "w": "You're",
+      "p": "",
+      "base": "You're",
+      "he": "You're"
+     },
+     {
+      "w": "welcome",
+      "p": "!",
+      "base": "welcome",
+      "he": "welcome"
+     },
+     {
+      "w": "Ilmaiset",
+      "p": "",
+      "base": "ilmainen",
+      "he": "free (plural nominative)"
+     },
+     {
+      "w": "19",
+      "p": "",
+      "base": "19",
+      "he": "19"
+     },
+     {
+      "w": "000",
+      "p": "!",
+      "base": "000",
+      "he": "000"
+     }
+    ]
+   },
+   {
+    "start": 1521.9,
+    "end": 1525.9,
+    "fi": "Prestigious club like the Jack of Hearts deserves a real rap on the motherfucking beat.",
+    "he": "Prestigious club like the Jack of Hearts deserves a real rap on the motherfucking beat.",
+    "std": "Prestigious club like the Jack of Hearts deserves a real rap on the motherfucking beat.",
+    "words": [
+     {
+      "w": "Prestigious",
+      "p": "",
+      "base": "Prestigious",
+      "he": "Prestigious"
+     },
+     {
+      "w": "club",
+      "p": "",
+      "base": "club",
+      "he": "club"
+     },
+     {
+      "w": "like",
+      "p": "",
+      "base": "like",
+      "he": "like"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "Jack",
+      "p": "",
+      "base": "Jack",
+      "he": "Jack"
+     },
+     {
+      "w": "of",
+      "p": "",
+      "base": "of",
+      "he": "of"
+     },
+     {
+      "w": "Hearts",
+      "p": "",
+      "base": "Hearts",
+      "he": "Hearts"
+     },
+     {
+      "w": "deserves",
+      "p": "",
+      "base": "deserves",
+      "he": "deserves"
+     },
+     {
+      "w": "a",
+      "p": "",
+      "base": "a",
+      "he": "a"
+     },
+     {
+      "w": "real",
+      "p": "",
+      "base": "real",
+      "he": "real"
+     },
+     {
+      "w": "rap",
+      "p": "",
+      "base": "rap",
+      "he": "rap"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "on",
+      "he": "on"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "motherfucking",
+      "p": "",
+      "base": "motherfucking",
+      "he": "motherfucking"
+     },
+     {
+      "w": "beat",
+      "p": ".",
+      "base": "beat",
+      "he": "beat"
+     }
+    ]
+   },
+   {
+    "start": 1525.9,
+    "end": 1526.9,
+    "fi": "Real rapper?",
+    "he": "Real rapper?",
+    "std": "Real rapper?",
+    "words": [
+     {
+      "w": "Real",
+      "p": "",
+      "base": "Real",
+      "he": "Real"
+     },
+     {
+      "w": "rapper",
+      "p": "?",
+      "base": "rapper",
+      "he": "rapper"
+     }
+    ]
+   },
+   {
+    "start": 1526.9,
+    "end": 1527.9,
+    "fi": "A real rap.",
+    "he": "A real rap.",
+    "std": "A real rap.",
+    "words": [
+     {
+      "w": "A",
+      "p": "",
+      "base": "A",
+      "he": "A"
+     },
+     {
+      "w": "real",
+      "p": "",
+      "base": "real",
+      "he": "real"
+     },
+     {
+      "w": "rap",
+      "p": ".",
+      "base": "rap",
+      "he": "rap"
+     }
+    ]
+   },
+   {
+    "start": 1527.9,
+    "end": 1528.9,
+    "fi": "Maybe when we write your raps.",
+    "he": "Maybe when we write your raps.",
+    "std": "Maybe when we write your raps.",
+    "words": [
+     {
+      "w": "Maybe",
+      "p": "",
+      "base": "Maybe",
+      "he": "Maybe"
+     },
+     {
+      "w": "when",
+      "p": "",
+      "base": "when",
+      "he": "when"
+     },
+     {
+      "w": "we",
+      "p": "",
+      "base": "we",
+      "he": "we"
+     },
+     {
+      "w": "write",
+      "p": "",
+      "base": "write",
+      "he": "write"
+     },
+     {
+      "w": "your",
+      "p": "",
+      "base": "your",
+      "he": "your"
+     },
+     {
+      "w": "raps",
+      "p": ".",
+      "base": "raps",
+      "he": "raps"
+     }
+    ]
+   },
+   {
+    "start": 1528.9,
+    "end": 1532.9,
+    "fi": "What y'all gonna do? Y'all gonna be behind me on stage or something twerking and shit?",
+    "he": "What y'all gonna do? Y'all gonna be behind me on stage or something twerking and shit?",
+    "std": "What y'all gonna do? Y'all gonna be behind me on stage or something twerking and shit?",
+    "words": [
+     {
+      "w": "What",
+      "p": "",
+      "base": "What",
+      "he": "What"
+     },
+     {
+      "w": "y'all",
+      "p": "",
+      "base": "y'all",
+      "he": "y'all"
+     },
+     {
+      "w": "gonna",
+      "p": "",
+      "base": "gonna",
+      "he": "gonna"
+     },
+     {
+      "w": "do",
+      "p": "?",
+      "base": "do",
+      "he": "do"
+     },
+     {
+      "w": "Y'all",
+      "p": "",
+      "base": "Y'all",
+      "he": "Y'all"
+     },
+     {
+      "w": "gonna",
+      "p": "",
+      "base": "gonna",
+      "he": "gonna"
+     },
+     {
+      "w": "be",
+      "p": "",
+      "base": "be",
+      "he": "be"
+     },
+     {
+      "w": "behind",
+      "p": "",
+      "base": "behind",
+      "he": "behind"
+     },
+     {
+      "w": "me",
+      "p": "",
+      "base": "me",
+      "he": "me"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "on",
+      "he": "on"
+     },
+     {
+      "w": "stage",
+      "p": "",
+      "base": "stage",
+      "he": "stage"
+     },
+     {
+      "w": "or",
+      "p": "",
+      "base": "or",
+      "he": "or"
+     },
+     {
+      "w": "something",
+      "p": "",
+      "base": "something",
+      "he": "something"
+     },
+     {
+      "w": "twerking",
+      "p": "",
+      "base": "twerking",
+      "he": "twerking"
+     },
+     {
+      "w": "and",
+      "p": "",
+      "base": "and",
+      "he": "and"
+     },
+     {
+      "w": "shit",
+      "p": "?",
+      "base": "shit",
+      "he": "shit"
+     }
+    ]
+   },
+   {
+    "start": 1532.9,
+    "end": 1534.9,
+    "fi": "Yo, go suck a baby dick.",
+    "he": "Yo, go suck a baby dick.",
+    "std": "Yo, go suck a baby dick.",
+    "words": [
+     {
+      "w": "Yo",
+      "p": ",",
+      "base": "Yo",
+      "he": "Yo"
+     },
+     {
+      "w": "go",
+      "p": "",
+      "base": "go",
+      "he": "go"
+     },
+     {
+      "w": "suck",
+      "p": "",
+      "base": "suck",
+      "he": "suck"
+     },
+     {
+      "w": "a",
+      "p": "",
+      "base": "a",
+      "he": "a"
+     },
+     {
+      "w": "baby",
+      "p": "",
+      "base": "baby",
+      "he": "baby"
+     },
+     {
+      "w": "dick",
+      "p": ".",
+      "base": "dick",
+      "he": "dick"
+     }
+    ]
+   },
+   {
+    "start": 1534.9,
+    "end": 1535.9,
+    "fi": "What the fuck you say to me, Jit?",
+    "he": "What the fuck you say to me, Jit?",
+    "std": "What the fuck you say to me, Jit?",
+    "words": [
+     {
+      "w": "What",
+      "p": "",
+      "base": "What",
+      "he": "What"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "fuck",
+      "p": "",
+      "base": "fuck",
+      "he": "fuck"
+     },
+     {
+      "w": "you",
+      "p": "",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "say",
+      "p": "",
+      "base": "say",
+      "he": "say"
+     },
+     {
+      "w": "to",
+      "p": "",
+      "base": "to",
+      "he": "to"
+     },
+     {
+      "w": "me",
+      "p": ",",
+      "base": "me",
+      "he": "me"
+     },
+     {
+      "w": "Jit",
+      "p": "?",
+      "base": "Jit",
+      "he": "Jit"
+     }
+    ]
+   },
+   {
+    "start": 1535.9,
+    "end": 1536.9,
+    "fi": "You hurt me.",
+    "he": "You hurt me.",
+    "std": "You hurt me.",
+    "words": [
+     {
+      "w": "You",
+      "p": "",
+      "base": "You",
+      "he": "You"
+     },
+     {
+      "w": "hurt",
+      "p": "",
+      "base": "hurt",
+      "he": "hurt"
+     },
+     {
+      "w": "me",
+      "p": ".",
+      "base": "me",
+      "he": "me"
+     }
+    ]
+   },
+   {
+    "start": 1536.9,
+    "end": 1538.9,
+    "fi": "Man, tighten up, Jit. What the fuck you talking about, man?",
+    "he": "Man, tighten up, Jit. What the fuck you talking about, man?",
+    "std": "Man, tighten up, Jit. What the fuck you talking about, man?",
+    "words": [
+     {
+      "w": "Man",
+      "p": ",",
+      "base": "Man",
+      "he": "Man"
+     },
+     {
+      "w": "tighten",
+      "p": "",
+      "base": "tighten",
+      "he": "tighten"
+     },
+     {
+      "w": "up",
+      "p": ",",
+      "base": "up",
+      "he": "up"
+     },
+     {
+      "w": "Jit",
+      "p": ".",
+      "base": "Jit",
+      "he": "Jit"
+     },
+     {
+      "w": "What",
+      "p": "",
+      "base": "What",
+      "he": "What"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "fuck",
+      "p": "",
+      "base": "fuck",
+      "he": "fuck"
+     },
+     {
+      "w": "you",
+      "p": "",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "talking",
+      "p": "",
+      "base": "talking",
+      "he": "talking"
+     },
+     {
+      "w": "about",
+      "p": ",",
+      "base": "about",
+      "he": "about"
+     },
+     {
+      "w": "man",
+      "p": "?",
+      "base": "man",
+      "he": "man"
+     }
+    ]
+   },
+   {
+    "start": 1539.9,
+    "end": 1546.9,
+    "fi": "Tilanne alkaa kyllä kulminoitumaan aika lailla tässä kulttuuririkkaassa ympäristössä.",
+    "he": "The situation is indeed starting to culminate quite a bit in this culturally rich environment.",
+    "std": "Tilanne alkaa kyllä kulminoitua aika lailla tässä kulttuuririkkaassa ympäristössä.",
+    "words": [
+     {
+      "w": "Tilanne",
+      "p": "",
+      "base": "tilanne",
+      "he": "situation"
+     },
+     {
+      "w": "alkaa",
+      "p": "",
+      "base": "alkaa",
+      "he": "starts"
+     },
+     {
+      "w": "kyllä",
+      "p": "",
+      "base": "kyllä",
+      "he": "indeed"
+     },
+     {
+      "w": "kulminoitumaan",
+      "p": "",
+      "base": "kulminoitua",
+      "he": "to culminate (colloquial ending)"
+     },
+     {
+      "w": "aika",
+      "p": "",
+      "base": "aika",
+      "he": "quite"
+     },
+     {
+      "w": "lailla",
+      "p": "",
+      "base": "lailla",
+      "he": "a bit (part of idiom)"
+     },
+     {
+      "w": "tässä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (inessive)"
+     },
+     {
+      "w": "kulttuuririkkaassa",
+      "p": "",
+      "base": "kulttuuririkas",
+      "he": "culturally rich (inessive)"
+     },
+     {
+      "w": "ympäristössä",
+      "p": ".",
+      "base": "ympäristö",
+      "he": "environment (inessive)"
+     }
+    ]
+   },
+   {
+    "start": 1546.9,
+    "end": 1548.9,
+    "fi": "Man, what your pussy ass?",
+    "he": "Man, what your pussy ass?",
+    "std": "Man, what your pussy ass?",
+    "words": [
+     {
+      "w": "Man",
+      "p": ",",
+      "base": "Man",
+      "he": "Man"
+     },
+     {
+      "w": "what",
+      "p": "",
+      "base": "what",
+      "he": "what"
+     },
+     {
+      "w": "your",
+      "p": "",
+      "base": "your",
+      "he": "your"
+     },
+     {
+      "w": "pussy",
+      "p": "",
+      "base": "pussy",
+      "he": "pussy"
+     },
+     {
+      "w": "ass",
+      "p": "?",
+      "base": "ass",
+      "he": "ass"
+     }
+    ]
+   },
+   {
+    "start": 1548.9,
+    "end": 1550.9,
+    "fi": "Fuck you. Fuck you too.",
+    "he": "Fuck you. Fuck you too.",
+    "std": "Fuck you. Fuck you too.",
+    "words": [
+     {
+      "w": "Fuck",
+      "p": "",
+      "base": "Fuck",
+      "he": "Fuck"
+     },
+     {
+      "w": "you",
+      "p": ".",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "Fuck",
+      "p": "",
+      "base": "Fuck",
+      "he": "Fuck"
+     },
+     {
+      "w": "you",
+      "p": "",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "too",
+      "p": ".",
+      "base": "too",
+      "he": "too"
+     }
+    ]
+   },
+   {
+    "start": 1550.9,
+    "end": 1552.9,
+    "fi": "Fuck your mammy.",
+    "he": "Fuck your mammy.",
+    "std": "Fuck your mammy.",
+    "words": [
+     {
+      "w": "Fuck",
+      "p": "",
+      "base": "Fuck",
+      "he": "Fuck"
+     },
+     {
+      "w": "your",
+      "p": "",
+      "base": "your",
+      "he": "your"
+     },
+     {
+      "w": "mammy",
+      "p": ".",
+      "base": "mammy",
+      "he": "mammy"
+     }
+    ]
+   },
+   {
+    "start": 1552.9,
+    "end": 1554.9,
+    "fi": "Bitch, snow your ass down!",
+    "he": "Bitch, snow your ass down!",
+    "std": "Bitch, snow your ass down!",
+    "words": [
+     {
+      "w": "Bitch",
+      "p": ",",
+      "base": "Bitch",
+      "he": "Bitch"
+     },
+     {
+      "w": "snow",
+      "p": "",
+      "base": "snow",
+      "he": "snow"
+     },
+     {
+      "w": "your",
+      "p": "",
+      "base": "your",
+      "he": "your"
+     },
+     {
+      "w": "ass",
+      "p": "",
+      "base": "ass",
+      "he": "ass"
+     },
+     {
+      "w": "down",
+      "p": "!",
+      "base": "down",
+      "he": "down"
+     }
+    ]
+   },
+   {
+    "start": 1554.9,
+    "end": 1556.9,
+    "fi": "Girl, you driving. Let's go!",
+    "he": "Girl, you driving. Let's go!",
+    "std": "Girl, you driving. Let's go!",
+    "words": [
+     {
+      "w": "Girl",
+      "p": ",",
+      "base": "Girl",
+      "he": "Girl"
+     },
+     {
+      "w": "you",
+      "p": "",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "driving",
+      "p": ".",
+      "base": "driving",
+      "he": "driving"
+     },
+     {
+      "w": "Let's",
+      "p": "",
+      "base": "Let's",
+      "he": "Let's"
+     },
+     {
+      "w": "go",
+      "p": "!",
+      "base": "go",
+      "he": "go"
+     }
+    ]
+   },
+   {
+    "start": 1556.9,
+    "end": 1558.9,
+    "fi": "Ai, mä oon osa tätä. Okei.",
+    "he": "Oh, I'm part of this. Okay.",
+    "std": "Ai, minä olen osa tätä. Okei.",
+    "words": [
+     {
+      "w": "Ai",
+      "p": ",",
+      "base": "ai",
+      "he": "oh"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "oon",
+      "p": "",
+      "base": "olla",
+      "he": "am (colloquial oon)"
+     },
+     {
+      "w": "osa",
+      "p": "",
+      "base": "osa",
+      "he": "part"
+     },
+     {
+      "w": "tätä",
+      "p": ".",
+      "base": "tämä",
+      "he": "this (partitive)"
+     },
+     {
+      "w": "Okei",
+      "p": ".",
+      "base": "okei",
+      "he": "okay"
+     }
+    ]
+   },
+   {
+    "start": 1558.9,
+    "end": 1560.9,
+    "fi": "When I say all that?",
+    "he": "When I say all that?",
+    "std": "When I say all that?",
+    "words": [
+     {
+      "w": "When",
+      "p": "",
+      "base": "When",
+      "he": "When"
+     },
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "say",
+      "p": "",
+      "base": "say",
+      "he": "say"
+     },
+     {
+      "w": "all",
+      "p": "",
+      "base": "all",
+      "he": "all"
+     },
+     {
+      "w": "that",
+      "p": "?",
+      "base": "that",
+      "he": "that"
+     }
+    ]
+   },
+   {
+    "start": 1560.9,
+    "end": 1561.9,
+    "fi": "Roxy!",
+    "he": "Roxy!",
+    "std": "Roxy!",
+    "words": [
+     {
+      "w": "Roxy",
+      "p": "!",
+      "base": "Roxy",
+      "he": "Roxy"
+     }
+    ]
+   },
+   {
+    "start": 1561.9,
+    "end": 1567.29,
+    "fi": "Vittu, ne puhuu vieläki.",
+    "he": "Damn, they're still talking.",
+    "std": "Vittu, ne puhuvat vieläkin.",
+    "words": [
+     {
+      "w": "Vittu",
+      "p": ",",
+      "base": "vittu",
+      "he": "damn"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "se",
+      "he": "they (colloquial plural ne)"
+     },
+     {
+      "w": "puhuu",
+      "p": "",
+      "base": "puhua",
+      "he": "are talking (colloquial puhuu)"
+     },
+     {
+      "w": "vieläki",
+      "p": ".",
+      "base": "vieläkin",
+      "he": "still (colloquial vieläki)"
+     }
+    ]
+   },
+   {
+    "start": 1568.29,
+    "end": 1575.29,
+    "fi": "No, GTA-pelissä me seurataan jotain mujaa, joka ylireagoi siihen, kun ei saanu mennä Staggelle performaa niiden paskaa.",
+    "he": "No, in the GTA game we're following some dude who overreacts to not being allowed to go on stage to perform their shit.",
+    "std": "No, GTA-pelissä me seurataan jotain miestä, joka ylireagoi siihen, kun ei saanut mennä stagelle performoimaan niiden paskaa.",
+    "words": [
+     {
+      "w": "No",
+      "p": ",",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "GTA-pelissä",
+      "p": "",
+      "base": "GTA-peli",
+      "he": "GTA game (inessive)"
+     },
+     {
+      "w": "me",
+      "p": "",
+      "base": "me",
+      "he": "we"
+     },
+     {
+      "w": "seurataan",
+      "p": "",
+      "base": "seurata",
+      "he": "are following (colloquial seurataan)"
+     },
+     {
+      "w": "jotain",
+      "p": "",
+      "base": "jokin",
+      "he": "some (partitive colloquial mujaa)"
+     },
+     {
+      "w": "mujaa",
+      "p": ",",
+      "base": "muija",
+      "he": "dude/guy (colloquial slang)"
+     },
+     {
+      "w": "joka",
+      "p": "",
+      "base": "joka",
+      "he": "who"
+     },
+     {
+      "w": "ylireagoi",
+      "p": "",
+      "base": "ylireagoida",
+      "he": "overreacts"
+     },
+     {
+      "w": "siihen",
+      "p": ",",
+      "base": "se",
+      "he": "that (illative)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "saanu",
+      "p": "",
+      "base": "saada",
+      "he": "got (past participle saanu)"
+     },
+     {
+      "w": "mennä",
+      "p": "",
+      "base": "mennä",
+      "he": "to go"
+     },
+     {
+      "w": "Staggelle",
+      "p": "",
+      "base": "stage",
+      "he": "stage (allative colloquial Staggelle)"
+     },
+     {
+      "w": "performaa",
+      "p": "",
+      "base": "performoida",
+      "he": "to perform (colloquial performaa)"
+     },
+     {
+      "w": "niiden",
+      "p": "",
+      "base": "ne",
+      "he": "their (colloquial niiden)"
+     },
+     {
+      "w": "paskaa",
+      "p": ".",
+      "base": "paska",
+      "he": "shit (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1575.29,
+    "end": 1577.29,
+    "fi": "Damn, me ei saatu sitä kiinni. Mennään hakeen burgeri.",
+    "he": "Damn, we didn't catch him. Let's go get a burger.",
+    "std": "Damn, me ei saatu sitä kiinni. Mennään hakemaan burgeri.",
+    "words": [
+     {
+      "w": "Damn",
+      "p": ",",
+      "base": "damn",
+      "he": "damn"
+     },
+     {
+      "w": "me",
+      "p": "",
+      "base": "me",
+      "he": "we"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "saatu",
+      "p": "",
+      "base": "saada",
+      "he": "got (passive past saatu)"
+     },
+     {
+      "w": "sitä",
+      "p": "",
+      "base": "se",
+      "he": "him/it (partitive)"
+     },
+     {
+      "w": "kiinni",
+      "p": ".",
+      "base": "kiinni",
+      "he": "caught"
+     },
+     {
+      "w": "Mennään",
+      "p": "",
+      "base": "mennä",
+      "he": "let's go (passive colloquial mennään)"
+     },
+     {
+      "w": "hakeen",
+      "p": "",
+      "base": "hakea",
+      "he": "to get (colloquial hakeen)"
+     },
+     {
+      "w": "burgeri",
+      "p": ".",
+      "base": "burgeri",
+      "he": "burger"
+     }
+    ]
+   },
+   {
+    "start": 1577.29,
+    "end": 1579.29,
+    "fi": "Number nine large.",
+    "he": "Number nine large.",
+    "std": "Number nine large.",
+    "words": [
+     {
+      "w": "Number",
+      "p": "",
+      "base": "Number",
+      "he": "Number"
+     },
+     {
+      "w": "nine",
+      "p": "",
+      "base": "nine",
+      "he": "nine"
+     },
+     {
+      "w": "large",
+      "p": ".",
+      "base": "large",
+      "he": "large"
+     }
+    ]
+   },
+   {
+    "start": 1579.29,
+    "end": 1580.29,
+    "fi": "Kolme comboa.",
+    "he": "Three combos.",
+    "std": "Kolme comboa.",
+    "words": [
+     {
+      "w": "Kolme",
+      "p": "",
+      "base": "kolme",
+      "he": "three"
+     },
+     {
+      "w": "comboa",
+      "p": ".",
+      "base": "combo",
+      "he": "combos (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1580.29,
+    "end": 1583.29,
+    "fi": "Three roosterburgers and three sprunks.",
+    "he": "Three roosterburgers and three sprunks.",
+    "std": "Three roosterburgers and three sprunks.",
+    "words": [
+     {
+      "w": "Three",
+      "p": "",
+      "base": "Three",
+      "he": "Three"
+     },
+     {
+      "w": "roosterburgers",
+      "p": "",
+      "base": "roosterburgers",
+      "he": "roosterburgers"
+     },
+     {
+      "w": "and",
+      "p": "",
+      "base": "and",
+      "he": "and"
+     },
+     {
+      "w": "three",
+      "p": "",
+      "base": "three",
+      "he": "three"
+     },
+     {
+      "w": "sprunks",
+      "p": ".",
+      "base": "sprunks",
+      "he": "sprunks"
+     }
+    ]
+   },
+   {
+    "start": 1583.29,
+    "end": 1585.29,
+    "fi": "You wanna make those cluckless?",
+    "he": "You wanna make those cluckless?",
+    "std": "You wanna make those cluckless?",
+    "words": [
+     {
+      "w": "You",
+      "p": "",
+      "base": "You",
+      "he": "You"
+     },
+     {
+      "w": "wanna",
+      "p": "",
+      "base": "wanna",
+      "he": "wanna"
+     },
+     {
+      "w": "make",
+      "p": "",
+      "base": "make",
+      "he": "make"
+     },
+     {
+      "w": "those",
+      "p": "",
+      "base": "those",
+      "he": "those"
+     },
+     {
+      "w": "cluckless",
+      "p": "?",
+      "base": "cluckless",
+      "he": "cluckless"
+     }
+    ]
+   },
+   {
+    "start": 1585.29,
+    "end": 1588.29,
+    "fi": "No, I do not. And two fries.",
+    "he": "No, I do not. And two fries.",
+    "std": "No, I do not. And two fries.",
+    "words": [
+     {
+      "w": "No",
+      "p": ",",
+      "base": "No",
+      "he": "No"
+     },
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "do",
+      "p": "",
+      "base": "do",
+      "he": "do"
+     },
+     {
+      "w": "not",
+      "p": ".",
+      "base": "not",
+      "he": "not"
+     },
+     {
+      "w": "And",
+      "p": "",
+      "base": "And",
+      "he": "And"
+     },
+     {
+      "w": "two",
+      "p": "",
+      "base": "two",
+      "he": "two"
+     },
+     {
+      "w": "fries",
+      "p": ".",
+      "base": "fries",
+      "he": "fries"
+     }
+    ]
+   },
+   {
+    "start": 1588.29,
+    "end": 1590.29,
+    "fi": "Here.",
+    "he": "Here.",
+    "std": "Here.",
+    "words": [
+     {
+      "w": "Here",
+      "p": ".",
+      "base": "Here",
+      "he": "Here"
+     }
+    ]
+   },
+   {
+    "start": 1590.29,
+    "end": 1591.29,
+    "fi": "Vittu, se oli nopee.",
+    "he": "Damn, that was fast.",
+    "std": "Vittu, se oli nopea.",
+    "words": [
+     {
+      "w": "Vittu",
+      "p": ",",
+      "base": "vittu",
+      "he": "damn"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "nopee",
+      "p": ".",
+      "base": "nopea",
+      "he": "fast (colloquial nopee)"
+     }
+    ]
+   },
+   {
+    "start": 1591.29,
+    "end": 1592.29,
+    "fi": "Get your hand on my fries.",
+    "he": "Get your hand on my fries.",
+    "std": "Get your hand on my fries.",
+    "words": [
+     {
+      "w": "Get",
+      "p": "",
+      "base": "Get",
+      "he": "Get"
+     },
+     {
+      "w": "your",
+      "p": "",
+      "base": "your",
+      "he": "your"
+     },
+     {
+      "w": "hand",
+      "p": "",
+      "base": "hand",
+      "he": "hand"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "on",
+      "he": "on"
+     },
+     {
+      "w": "my",
+      "p": "",
+      "base": "my",
+      "he": "my"
+     },
+     {
+      "w": "fries",
+      "p": ".",
+      "base": "fries",
+      "he": "fries"
+     }
+    ]
+   },
+   {
+    "start": 1592.29,
+    "end": 1594.29,
+    "fi": "Ei oo nykyään nopee.",
+    "he": "It ain't fast nowadays.",
+    "std": "Ei ole nykyään nopea.",
+    "words": [
+     {
+      "w": "Ei",
+      "p": "",
+      "base": "ei",
+      "he": "is not"
+     },
+     {
+      "w": "oo",
+      "p": "",
+      "base": "olla",
+      "he": "is (colloquial oo)"
+     },
+     {
+      "w": "nykyään",
+      "p": "",
+      "base": "nykyään",
+      "he": "nowadays"
+     },
+     {
+      "w": "nopee",
+      "p": ".",
+      "base": "nopea",
+      "he": "fast (colloquial nopee)"
+     }
+    ]
+   },
+   {
+    "start": 1594.29,
+    "end": 1596.29,
+    "fi": "I'll have two number nines. A number nine large.",
+    "he": "I'll have two number nines. A number nine large.",
+    "std": "I'll have two number nines. A number nine large.",
+    "words": [
+     {
+      "w": "I'll",
+      "p": "",
+      "base": "I'll",
+      "he": "I'll"
+     },
+     {
+      "w": "have",
+      "p": "",
+      "base": "have",
+      "he": "have"
+     },
+     {
+      "w": "two",
+      "p": "",
+      "base": "two",
+      "he": "two"
+     },
+     {
+      "w": "number",
+      "p": "",
+      "base": "number",
+      "he": "number"
+     },
+     {
+      "w": "nines",
+      "p": ".",
+      "base": "nines",
+      "he": "nines"
+     },
+     {
+      "w": "A",
+      "p": "",
+      "base": "A",
+      "he": "A"
+     },
+     {
+      "w": "number",
+      "p": "",
+      "base": "number",
+      "he": "number"
+     },
+     {
+      "w": "nine",
+      "p": "",
+      "base": "nine",
+      "he": "nine"
+     },
+     {
+      "w": "large",
+      "p": ".",
+      "base": "large",
+      "he": "large"
+     }
+    ]
+   },
+   {
+    "start": 1596.29,
+    "end": 1598.29,
+    "fi": "A number six with extra dip.",
+    "he": "A number six with extra dip.",
+    "std": "A number six with extra dip.",
+    "words": [
+     {
+      "w": "A",
+      "p": "",
+      "base": "A",
+      "he": "A"
+     },
+     {
+      "w": "number",
+      "p": "",
+      "base": "number",
+      "he": "number"
+     },
+     {
+      "w": "six",
+      "p": "",
+      "base": "six",
+      "he": "six"
+     },
+     {
+      "w": "with",
+      "p": "",
+      "base": "with",
+      "he": "with"
+     },
+     {
+      "w": "extra",
+      "p": "",
+      "base": "extra",
+      "he": "extra"
+     },
+     {
+      "w": "dip",
+      "p": ".",
+      "base": "dip",
+      "he": "dip"
+     }
+    ]
+   },
+   {
+    "start": 1598.29,
+    "end": 1599.29,
+    "fi": "A number seven.",
+    "he": "A number seven.",
+    "std": "A number seven.",
+    "words": [
+     {
+      "w": "A",
+      "p": "",
+      "base": "A",
+      "he": "A"
+     },
+     {
+      "w": "number",
+      "p": "",
+      "base": "number",
+      "he": "number"
+     },
+     {
+      "w": "seven",
+      "p": ".",
+      "base": "seven",
+      "he": "seven"
+     }
+    ]
+   },
+   {
+    "start": 1599.29,
+    "end": 1600.29,
+    "fi": "Two number forty-fives.",
+    "he": "Two number forty-fives.",
+    "std": "Two number forty-fives.",
+    "words": [
+     {
+      "w": "Two",
+      "p": "",
+      "base": "Two",
+      "he": "Two"
+     },
+     {
+      "w": "number",
+      "p": "",
+      "base": "number",
+      "he": "number"
+     },
+     {
+      "w": "forty-fives",
+      "p": ".",
+      "base": "forty-fives",
+      "he": "forty-fives"
+     }
+    ]
+   },
+   {
+    "start": 1600.29,
+    "end": 1601.29,
+    "fi": "One with cheese.",
+    "he": "One with cheese.",
+    "std": "One with cheese.",
+    "words": [
+     {
+      "w": "One",
+      "p": "",
+      "base": "One",
+      "he": "One"
+     },
+     {
+      "w": "with",
+      "p": "",
+      "base": "with",
+      "he": "with"
+     },
+     {
+      "w": "cheese",
+      "p": ".",
+      "base": "cheese",
+      "he": "cheese"
+     }
+    ]
+   },
+   {
+    "start": 1601.29,
+    "end": 1603.29,
+    "fi": "And a large soda.",
+    "he": "And a large soda.",
+    "std": "And a large soda.",
+    "words": [
+     {
+      "w": "And",
+      "p": "",
+      "base": "And",
+      "he": "And"
+     },
+     {
+      "w": "a",
+      "p": "",
+      "base": "a",
+      "he": "a"
+     },
+     {
+      "w": "large",
+      "p": "",
+      "base": "large",
+      "he": "large"
+     },
+     {
+      "w": "soda",
+      "p": ".",
+      "base": "soda",
+      "he": "soda"
+     }
+    ]
+   },
+   {
+    "start": 1603.29,
+    "end": 1605.29,
+    "fi": "Mitä? What is the state of GTA rn?",
+    "he": "What? What is the state of GTA right now?",
+    "std": "Mitä? Mikä on GTA:n tila nyt?",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "?",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "What",
+      "p": "",
+      "base": "What",
+      "he": "What"
+     },
+     {
+      "w": "is",
+      "p": "",
+      "base": "is",
+      "he": "is"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "state",
+      "p": "",
+      "base": "state",
+      "he": "state"
+     },
+     {
+      "w": "of",
+      "p": "",
+      "base": "of",
+      "he": "of"
+     },
+     {
+      "w": "GTA",
+      "p": "",
+      "base": "GTA",
+      "he": "GTA"
+     },
+     {
+      "w": "rn",
+      "p": "?",
+      "base": "rn",
+      "he": "right now"
+     }
+    ]
+   },
+   {
+    "start": 1605.29,
+    "end": 1607.29,
+    "fi": "Bitch, you're crazy!",
+    "he": "Bitch, you're crazy!",
+    "std": "Bitch, you're crazy!",
+    "words": [
+     {
+      "w": "Bitch",
+      "p": ",",
+      "base": "Bitch",
+      "he": "Bitch"
+     },
+     {
+      "w": "you're",
+      "p": "",
+      "base": "you're",
+      "he": "you're"
+     },
+     {
+      "w": "crazy",
+      "p": "!",
+      "base": "crazy",
+      "he": "crazy"
+     }
+    ]
+   },
+   {
+    "start": 1607.29,
+    "end": 1609.29,
+    "fi": "Fuck these hoes, I'll take their niggas.",
+    "he": "Fuck these hoes, I'll take their niggas.",
+    "std": "Fuck nämä hoes, I'll take their niggas.",
+    "words": [
+     {
+      "w": "Fuck",
+      "p": "",
+      "base": "Fuck",
+      "he": "Fuck"
+     },
+     {
+      "w": "these",
+      "p": "",
+      "base": "these",
+      "he": "these"
+     },
+     {
+      "w": "hoes",
+      "p": ",",
+      "base": "hoes",
+      "he": "hoes"
+     },
+     {
+      "w": "I'll",
+      "p": "",
+      "base": "I'll",
+      "he": "I'll"
+     },
+     {
+      "w": "take",
+      "p": "",
+      "base": "take",
+      "he": "take"
+     },
+     {
+      "w": "their",
+      "p": "",
+      "base": "their",
+      "he": "their"
+     },
+     {
+      "w": "niggas",
+      "p": ".",
+      "base": "niggas",
+      "he": "niggas"
+     }
+    ]
+   },
+   {
+    "start": 1609.29,
+    "end": 1611.29,
+    "fi": "Hold up, little bitch, better cool off.",
+    "he": "Hold up, little bitch, better cool off.",
+    "std": "Hold up, little bitch, better cool off.",
+    "words": [
+     {
+      "w": "Hold",
+      "p": "",
+      "base": "Hold",
+      "he": "Hold"
+     },
+     {
+      "w": "up",
+      "p": ",",
+      "base": "up",
+      "he": "up"
+     },
+     {
+      "w": "little",
+      "p": "",
+      "base": "little",
+      "he": "little"
+     },
+     {
+      "w": "bitch",
+      "p": ",",
+      "base": "bitch",
+      "he": "bitch"
+     },
+     {
+      "w": "better",
+      "p": "",
+      "base": "better",
+      "he": "better"
+     },
+     {
+      "w": "cool",
+      "p": "",
+      "base": "cool",
+      "he": "cool"
+     },
+     {
+      "w": "off",
+      "p": ".",
+      "base": "off",
+      "he": "off"
+     }
+    ]
+   },
+   {
+    "start": 1611.29,
+    "end": 1614.29,
+    "fi": "Metapolice to the air when we pull our ass lips.",
+    "he": "[unclear transcription] Metapolice to the air when we pull our ass lips.",
+    "std": "[unclear transcription] Metapolice to the air when we pull our ass lips.",
+    "words": [
+     {
+      "w": "Metapolice",
+      "p": "",
+      "base": "Metapolice",
+      "he": "Metapolice"
+     },
+     {
+      "w": "to",
+      "p": "",
+      "base": "to",
+      "he": "to"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "air",
+      "p": "",
+      "base": "air",
+      "he": "air"
+     },
+     {
+      "w": "when",
+      "p": "",
+      "base": "when",
+      "he": "when"
+     },
+     {
+      "w": "we",
+      "p": "",
+      "base": "we",
+      "he": "we"
+     },
+     {
+      "w": "pull",
+      "p": "",
+      "base": "pull",
+      "he": "pull"
+     },
+     {
+      "w": "our",
+      "p": "",
+      "base": "our",
+      "he": "our"
+     },
+     {
+      "w": "ass",
+      "p": "",
+      "base": "ass",
+      "he": "ass"
+     },
+     {
+      "w": "lips",
+      "p": ".",
+      "base": "lips",
+      "he": "lips"
+     }
+    ]
+   },
+   {
+    "start": 1620.26,
+    "end": 1623.26,
+    "fi": "Suoratie, suoratie, suoratie, please, please, suoratie, suoratie, suoratie.",
+    "he": "Straight road, straight road, straight road, please, please, straight road, straight road, straight road.",
+    "std": "Suoratie, suoratie, suoratie, please, please, suoratie, suoratie, suoratie.",
+    "words": [
+     {
+      "w": "Suoratie",
+      "p": ",",
+      "base": "suoratie",
+      "he": "straight road"
+     },
+     {
+      "w": "suoratie",
+      "p": ",",
+      "base": "suoratie",
+      "he": "straight road"
+     },
+     {
+      "w": "suoratie",
+      "p": ",",
+      "base": "suoratie",
+      "he": "straight road"
+     },
+     {
+      "w": "please",
+      "p": ",",
+      "base": "please",
+      "he": "please"
+     },
+     {
+      "w": "please",
+      "p": ",",
+      "base": "please",
+      "he": "please"
+     },
+     {
+      "w": "suoratie",
+      "p": ",",
+      "base": "suoratie",
+      "he": "straight road"
+     },
+     {
+      "w": "suoratie",
+      "p": ",",
+      "base": "suoratie",
+      "he": "straight road"
+     },
+     {
+      "w": "suoratie",
+      "p": ".",
+      "base": "suoratie",
+      "he": "straight road"
+     }
+    ]
+   },
+   {
+    "start": 1623.26,
+    "end": 1625.26,
+    "fi": "Come on, please, please, please, suoratie.",
+    "he": "Come on, please, please, please, straight road.",
+    "std": "Come on, please, please, please, suoratie.",
+    "words": [
+     {
+      "w": "Come",
+      "p": "",
+      "base": "Come",
+      "he": "Come"
+     },
+     {
+      "w": "on",
+      "p": ",",
+      "base": "on",
+      "he": "on"
+     },
+     {
+      "w": "please",
+      "p": ",",
+      "base": "please",
+      "he": "please"
+     },
+     {
+      "w": "please",
+      "p": ",",
+      "base": "please",
+      "he": "please"
+     },
+     {
+      "w": "please",
+      "p": ",",
+      "base": "please",
+      "he": "please"
+     },
+     {
+      "w": "suoratie",
+      "p": ".",
+      "base": "suoratie",
+      "he": "straight road"
+     }
+    ]
+   },
+   {
+    "start": 1625.26,
+    "end": 1627.26,
+    "fi": "Tässä on nitrot!",
+    "he": "Here is the nitro!",
+    "std": "Tässä ovat nitrot!",
+    "words": [
+     {
+      "w": "Tässä",
+      "p": "",
+      "base": "tässä",
+      "he": "here"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (3rd person singular)"
+     },
+     {
+      "w": "nitrot",
+      "p": "!",
+      "base": "nitro",
+      "he": "nitros (plural)"
+     }
+    ]
+   },
+   {
+    "start": 1627.26,
+    "end": 1628.26,
+    "fi": "Jiihaa!",
+    "he": "Yeehaw!",
+    "std": "Jiihaa!",
+    "words": [
+     {
+      "w": "Jiihaa",
+      "p": "!",
+      "base": "jiihaa",
+      "he": "yeehaw"
+     }
+    ]
+   },
+   {
+    "start": 1628.26,
+    "end": 1629.26,
+    "fi": "Please, kertokaa muille.",
+    "he": "Please, tell others.",
+    "std": "Please, kertokaa muille.",
+    "words": [
+     {
+      "w": "Please",
+      "p": ",",
+      "base": "Please",
+      "he": "Please"
+     },
+     {
+      "w": "kertokaa",
+      "p": "",
+      "base": "kertoa",
+      "he": "tell (imperative plural)"
+     },
+     {
+      "w": "muille",
+      "p": ".",
+      "base": "muu",
+      "he": "others (allative plural)"
+     }
+    ]
+   },
+   {
+    "start": 1629.26,
+    "end": 1631.26,
+    "fi": "Please, kertokaa mulle, että tää on joku action-tehtävä.",
+    "he": "Please, tell me that this is some action mission.",
+    "std": "Please, kertokaa mulle, että tämä on joku action-tehtävä.",
+    "words": [
+     {
+      "w": "Please",
+      "p": ",",
+      "base": "Please",
+      "he": "Please"
+     },
+     {
+      "w": "kertokaa",
+      "p": "",
+      "base": "kertoa",
+      "he": "tell (imperative plural)"
+     },
+     {
+      "w": "mulle",
+      "p": ",",
+      "base": "minä",
+      "he": "me (colloquial allative)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "joku",
+      "p": "",
+      "base": "joku",
+      "he": "some"
+     },
+     {
+      "w": "action-tehtävä",
+      "p": ".",
+      "base": "action-tehtävä",
+      "he": "action mission"
+     }
+    ]
+   },
+   {
+    "start": 1631.26,
+    "end": 1633.26,
+    "fi": "Please, kertokaa mulle, että jotain mielenkiintoista tapahtuu.",
+    "he": "Please, tell me that something interesting is happening.",
+    "std": "Please, kertokaa mulle, että jotain mielenkiintoista tapahtuu.",
+    "words": [
+     {
+      "w": "Please",
+      "p": ",",
+      "base": "Please",
+      "he": "Please"
+     },
+     {
+      "w": "kertokaa",
+      "p": "",
+      "base": "kertoa",
+      "he": "tell (imperative plural)"
+     },
+     {
+      "w": "mulle",
+      "p": ",",
+      "base": "minä",
+      "he": "me (colloquial allative)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "jotain",
+      "p": "",
+      "base": "jokin",
+      "he": "something (partitive)"
+     },
+     {
+      "w": "mielenkiintoista",
+      "p": "",
+      "base": "mielenkiintoinen",
+      "he": "interesting (partitive)"
+     },
+     {
+      "w": "tapahtuu",
+      "p": ".",
+      "base": "tapahtua",
+      "he": "happens"
+     }
+    ]
+   },
+   {
+    "start": 1637.84,
+    "end": 1639.84,
+    "fi": "Noni, mä koitin vaan asettua tähän hyvin.",
+    "he": "Well, I was just trying to get comfortable here.",
+    "std": "No niin, minä yritin vaan asettua tähän hyvin.",
+    "words": [
+     {
+      "w": "Noni",
+      "p": ",",
+      "base": "noni",
+      "he": "well"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "koitin",
+      "p": "",
+      "base": "koittaa",
+      "he": "tried (colloquial past)"
+     },
+     {
+      "w": "vaan",
+      "p": "",
+      "base": "vaan",
+      "he": "just"
+     },
+     {
+      "w": "asettua",
+      "p": "",
+      "base": "asettua",
+      "he": "to settle"
+     },
+     {
+      "w": "tähän",
+      "p": "",
+      "base": "tämä",
+      "he": "here (illative)"
+     },
+     {
+      "w": "hyvin",
+      "p": ".",
+      "base": "hyvin",
+      "he": "well"
+     }
+    ]
+   },
+   {
+    "start": 1639.84,
+    "end": 1640.84,
+    "fi": "Moro.",
+    "he": "Hi.",
+    "std": "Moro.",
+    "words": [
+     {
+      "w": "Moro",
+      "p": ".",
+      "base": "moro",
+      "he": "hi"
+     }
+    ]
+   },
+   {
+    "start": 1640.84,
+    "end": 1641.84,
+    "fi": "Hey.",
+    "he": "Hey.",
+    "std": "Hey.",
+    "words": [
+     {
+      "w": "Hey",
+      "p": ".",
+      "base": "Hey",
+      "he": "Hey"
+     }
+    ]
+   },
+   {
+    "start": 1641.84,
+    "end": 1642.84,
+    "fi": "Sorry.",
+    "he": "Sorry.",
+    "std": "Sorry.",
+    "words": [
+     {
+      "w": "Sorry",
+      "p": ".",
+      "base": "Sorry",
+      "he": "Sorry"
+     }
+    ]
+   },
+   {
+    "start": 1642.84,
+    "end": 1643.84,
+    "fi": "Hei.",
+    "he": "Hi.",
+    "std": "Hei.",
+    "words": [
+     {
+      "w": "Hei",
+      "p": ".",
+      "base": "hei",
+      "he": "hi"
+     }
+    ]
+   },
+   {
+    "start": 1643.84,
+    "end": 1645.84,
+    "fi": "Sit repi granaatin heitti me esiin.",
+    "he": "[unclear transcription] Then tore a grenade threw us out.",
+    "std": "[unclear transcription] Sitten repi granaatin, heitti meidät esiin.",
+    "words": [
+     {
+      "w": "Sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "repi",
+      "p": "",
+      "base": "repimis",
+      "he": "tore (colloquial)"
+     },
+     {
+      "w": "granaatin",
+      "p": "",
+      "base": "granaatti",
+      "he": "grenade (partitive)"
+     },
+     {
+      "w": "heitti",
+      "p": "",
+      "base": "heittää",
+      "he": "threw (colloquial)"
+     },
+     {
+      "w": "me",
+      "p": "",
+      "base": "minä",
+      "he": "us (colloquial)"
+     },
+     {
+      "w": "esiin",
+      "p": ".",
+      "base": "esiin",
+      "he": "out"
+     }
+    ]
+   },
+   {
+    "start": 1645.84,
+    "end": 1647.84,
+    "fi": "Pistetään maskin päähän.",
+    "he": "Let's put a mask on.",
+    "std": "Pistetään maski päähän.",
+    "words": [
+     {
+      "w": "Pistetään",
+      "p": "",
+      "base": "panna",
+      "he": "let's put (passive)"
+     },
+     {
+      "w": "maskin",
+      "p": "",
+      "base": "maski",
+      "he": "mask (genitive)"
+     },
+     {
+      "w": "päähän",
+      "p": ".",
+      "base": "pää",
+      "he": "on head (illative)"
+     }
+    ]
+   },
+   {
+    "start": 1649.84,
+    "end": 1650.84,
+    "fi": "Sup.",
+    "he": "Sup.",
+    "std": "Sup.",
+    "words": [
+     {
+      "w": "Sup",
+      "p": ".",
+      "base": "Sup",
+      "he": "Sup"
+     }
+    ]
+   },
+   {
+    "start": 1650.84,
+    "end": 1651.84,
+    "fi": "Very true.",
+    "he": "Very true.",
+    "std": "Very true.",
+    "words": [
+     {
+      "w": "Very",
+      "p": "",
+      "base": "Very",
+      "he": "Very"
+     },
+     {
+      "w": "true",
+      "p": ".",
+      "base": "true",
+      "he": "true"
+     }
+    ]
+   },
+   {
+    "start": 1651.84,
+    "end": 1653.84,
+    "fi": "Very true.",
+    "he": "Very true.",
+    "std": "Very true.",
+    "words": [
+     {
+      "w": "Very",
+      "p": "",
+      "base": "Very",
+      "he": "Very"
+     },
+     {
+      "w": "true",
+      "p": ".",
+      "base": "true",
+      "he": "true"
+     }
+    ]
+   },
+   {
+    "start": 1653.84,
+    "end": 1654.84,
+    "fi": "Totta muuten.",
+    "he": "True by the way.",
+    "std": "Totta muuten.",
+    "words": [
+     {
+      "w": "Totta",
+      "p": "",
+      "base": "tosi",
+      "he": "true"
+     },
+     {
+      "w": "muuten",
+      "p": ".",
+      "base": "muuten",
+      "he": "by the way"
+     }
+    ]
+   },
+   {
+    "start": 1654.84,
+    "end": 1655.84,
+    "fi": "Moro, mä tulikin juttelee.",
+    "he": "Hi, I actually came to chat.",
+    "std": "Moro, minä tulinkin juttelemaan.",
+    "words": [
+     {
+      "w": "Moro",
+      "p": ",",
+      "base": "moro",
+      "he": "hi"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "tulikin",
+      "p": "",
+      "base": "tulla",
+      "he": "came + indeed"
+     },
+     {
+      "w": "juttelee",
+      "p": ".",
+      "base": "jutella",
+      "he": "to chat (colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1655.84,
+    "end": 1657.84,
+    "fi": "Thought you knew.",
+    "he": "Thought you knew.",
+    "std": "Thought you knew.",
+    "words": [
+     {
+      "w": "Thought",
+      "p": "",
+      "base": "Thought",
+      "he": "Thought"
+     },
+     {
+      "w": "you",
+      "p": "",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "knew",
+      "p": ".",
+      "base": "knew",
+      "he": "knew"
+     }
+    ]
+   },
+   {
+    "start": 1657.84,
+    "end": 1658.84,
+    "fi": "Get the fuck out of here.",
+    "he": "Get the fuck out of here.",
+    "std": "Get the fuck out of here.",
+    "words": [
+     {
+      "w": "Get",
+      "p": "",
+      "base": "Get",
+      "he": "Get"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "fuck",
+      "p": "",
+      "base": "fuck",
+      "he": "fuck"
+     },
+     {
+      "w": "out",
+      "p": "",
+      "base": "out",
+      "he": "out"
+     },
+     {
+      "w": "of",
+      "p": "",
+      "base": "of",
+      "he": "of"
+     },
+     {
+      "w": "here",
+      "p": ".",
+      "base": "here",
+      "he": "here"
+     }
+    ]
+   },
+   {
+    "start": 1658.84,
+    "end": 1659.84,
+    "fi": "What do I do?",
+    "he": "What do I do?",
+    "std": "What do I do?",
+    "words": [
+     {
+      "w": "What",
+      "p": "",
+      "base": "What",
+      "he": "What"
+     },
+     {
+      "w": "do",
+      "p": "",
+      "base": "do",
+      "he": "do"
+     },
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "do",
+      "p": "?",
+      "base": "do",
+      "he": "do"
+     }
+    ]
+   },
+   {
+    "start": 1659.84,
+    "end": 1660.84,
+    "fi": "Oh, goddamnit.",
+    "he": "Oh, goddamnit.",
+    "std": "Oh, goddamnit.",
+    "words": [
+     {
+      "w": "Oh",
+      "p": ",",
+      "base": "Oh",
+      "he": "Oh"
+     },
+     {
+      "w": "goddamnit",
+      "p": ".",
+      "base": "goddamnit",
+      "he": "goddamnit"
+     }
+    ]
+   },
+   {
+    "start": 1660.84,
+    "end": 1661.84,
+    "fi": "Satanan junkie motherfucker.",
+    "he": "Fucking junkie motherfucker.",
+    "std": "Saatanan junkie motherfucker.",
+    "words": [
+     {
+      "w": "Satanan",
+      "p": "",
+      "base": "saatana",
+      "he": "damn (genitive)"
+     },
+     {
+      "w": "junkie",
+      "p": "",
+      "base": "junkie",
+      "he": "junkie"
+     },
+     {
+      "w": "motherfucker",
+      "p": ".",
+      "base": "motherfucker",
+      "he": "motherfucker"
+     }
+    ]
+   },
+   {
+    "start": 1662.84,
+    "end": 1664.84,
+    "fi": "Takasin tänne.",
+    "he": "Back here.",
+    "std": "Takaisin tänne.",
+    "words": [
+     {
+      "w": "Takasin",
+      "p": "",
+      "base": "takaisin",
+      "he": "back"
+     },
+     {
+      "w": "tänne",
+      "p": ".",
+      "base": "tänne",
+      "he": "here"
+     }
+    ]
+   },
+   {
+    "start": 1664.84,
+    "end": 1666.84,
+    "fi": "Valkoinen hit marker.",
+    "he": "White hit marker.",
+    "std": "Valkoinen hit marker.",
+    "words": [
+     {
+      "w": "Valkoinen",
+      "p": "",
+      "base": "valkoinen",
+      "he": "white"
+     },
+     {
+      "w": "hit",
+      "p": "",
+      "base": "hit",
+      "he": "hit"
+     },
+     {
+      "w": "marker",
+      "p": ".",
+      "base": "marker",
+      "he": "marker"
+     }
+    ]
+   },
+   {
+    "start": 1666.84,
+    "end": 1668.84,
+    "fi": "Didn't fucking think so.",
+    "he": "Didn't fucking think so.",
+    "std": "Didn't fucking think so.",
+    "words": [
+     {
+      "w": "Didn't",
+      "p": "",
+      "base": "Didn't",
+      "he": "Didn't"
+     },
+     {
+      "w": "fucking",
+      "p": "",
+      "base": "fucking",
+      "he": "fucking"
+     },
+     {
+      "w": "think",
+      "p": "",
+      "base": "think",
+      "he": "think"
+     },
+     {
+      "w": "so",
+      "p": ".",
+      "base": "so",
+      "he": "so"
+     }
+    ]
+   },
+   {
+    "start": 1668.84,
+    "end": 1670.84,
+    "fi": "Älä filmaa.",
+    "he": "Don't fake it.",
+    "std": "Älä filmaa.",
+    "words": [
+     {
+      "w": "Älä",
+      "p": "",
+      "base": "ei",
+      "he": "don't (negative imperative)"
+     },
+     {
+      "w": "filmaa",
+      "p": ".",
+      "base": "filmata",
+      "he": "fake (imperative)"
+     }
+    ]
+   },
+   {
+    "start": 1670.84,
+    "end": 1672.84,
+    "fi": "Mitä tässä nyt tapahtuu?",
+    "he": "What is happening here now?",
+    "std": "Mitä tässä nyt tapahtuu?",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "tässä",
+      "p": "",
+      "base": "tämä",
+      "he": "here (inessive)"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "tapahtuu",
+      "p": "?",
+      "base": "tapahtua",
+      "he": "happen"
+     }
+    ]
+   },
+   {
+    "start": 1672.84,
+    "end": 1678.01,
+    "fi": "Mitä?",
+    "he": "What?",
+    "std": "Mitä?",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "?",
+      "base": "mikä",
+      "he": "what (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1678.01,
+    "end": 1679.01,
+    "fi": "Excuse me.",
+    "he": "Excuse me.",
+    "std": "Excuse me.",
+    "words": [
+     {
+      "w": "Excuse",
+      "p": "",
+      "base": "Excuse",
+      "he": "Excuse"
+     },
+     {
+      "w": "me",
+      "p": ".",
+      "base": "me",
+      "he": "me"
+     }
+    ]
+   },
+   {
+    "start": 1679.01,
+    "end": 1681.01,
+    "fi": "Mitä?",
+    "he": "What?",
+    "std": "Mitä?",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "?",
+      "base": "mikä",
+      "he": "what (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1681.01,
+    "end": 1683.01,
+    "fi": "Juu, siel on reikä.",
+    "he": "Yeah, there's a hole.",
+    "std": "Juu, siellä on reikä.",
+    "words": [
+     {
+      "w": "Juu",
+      "p": ",",
+      "base": "juu",
+      "he": "yeah"
+     },
+     {
+      "w": "siel",
+      "p": "",
+      "base": "siellä",
+      "he": "there"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "reikä",
+      "p": ".",
+      "base": "reikä",
+      "he": "hole"
+     }
+    ]
+   },
+   {
+    "start": 1683.01,
+    "end": 1685.01,
+    "fi": "Entä se Charles siin sun takanas?",
+    "he": "What about that Charles there behind you?",
+    "std": "Entä se Charles siinä sun takana?",
+    "words": [
+     {
+      "w": "Entä",
+      "p": "",
+      "base": "entä",
+      "he": "how about"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "that"
+     },
+     {
+      "w": "Charles",
+      "p": "",
+      "base": "Charles",
+      "he": "Charles"
+     },
+     {
+      "w": "siin",
+      "p": "",
+      "base": "siinä",
+      "he": "there"
+     },
+     {
+      "w": "sun",
+      "p": "",
+      "base": "sinä",
+      "he": "your (genitive)"
+     },
+     {
+      "w": "takanas",
+      "p": "?",
+      "base": "takana",
+      "he": "behind (illative/locative)"
+     }
+    ]
+   },
+   {
+    "start": 1685.01,
+    "end": 1686.01,
+    "fi": "Siis...",
+    "he": "I mean...",
+    "std": "Siis...",
+    "words": [
+     {
+      "w": "Siis",
+      "p": "...",
+      "base": "siis",
+      "he": "I mean"
+     }
+    ]
+   },
+   {
+    "start": 1688.01,
+    "end": 1689.01,
+    "fi": "What's going on?",
+    "he": "What's going on?",
+    "std": "What's going on?",
+    "words": [
+     {
+      "w": "What's",
+      "p": "",
+      "base": "What's",
+      "he": "What's"
+     },
+     {
+      "w": "going",
+      "p": "",
+      "base": "going",
+      "he": "going"
+     },
+     {
+      "w": "on",
+      "p": "?",
+      "base": "on",
+      "he": "on"
+     }
+    ]
+   },
+   {
+    "start": 1689.01,
+    "end": 1690.01,
+    "fi": "He's dead.",
+    "he": "He's dead.",
+    "std": "He's dead.",
+    "words": [
+     {
+      "w": "He's",
+      "p": "",
+      "base": "He's",
+      "he": "He's"
+     },
+     {
+      "w": "dead",
+      "p": ".",
+      "base": "dead",
+      "he": "dead"
+     }
+    ]
+   },
+   {
+    "start": 1690.01,
+    "end": 1691.01,
+    "fi": "Fuck.",
+    "he": "Fuck.",
+    "std": "Fuck.",
+    "words": [
+     {
+      "w": "Fuck",
+      "p": ".",
+      "base": "Fuck",
+      "he": "Fuck"
+     }
+    ]
+   },
+   {
+    "start": 1691.01,
+    "end": 1692.01,
+    "fi": "Mitä?",
+    "he": "What?",
+    "std": "Mitä?",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "?",
+      "base": "mikä",
+      "he": "what (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1692.01,
+    "end": 1693.01,
+    "fi": "Fell off a fucking building.",
+    "he": "Fell off a fucking building.",
+    "std": "Fell off a fucking building.",
+    "words": [
+     {
+      "w": "Fell",
+      "p": "",
+      "base": "Fell",
+      "he": "Fell"
+     },
+     {
+      "w": "off",
+      "p": "",
+      "base": "off",
+      "he": "off"
+     },
+     {
+      "w": "a",
+      "p": "",
+      "base": "a",
+      "he": "a"
+     },
+     {
+      "w": "fucking",
+      "p": "",
+      "base": "fucking",
+      "he": "fucking"
+     },
+     {
+      "w": "building",
+      "p": ".",
+      "base": "building",
+      "he": "building"
+     }
+    ]
+   },
+   {
+    "start": 1693.01,
+    "end": 1694.01,
+    "fi": "No, he didn't.",
+    "he": "No, he didn't.",
+    "std": "No, he didn't.",
+    "words": [
+     {
+      "w": "No",
+      "p": ",",
+      "base": "No",
+      "he": "No"
+     },
+     {
+      "w": "he",
+      "p": "",
+      "base": "he",
+      "he": "he"
+     },
+     {
+      "w": "didn't",
+      "p": ".",
+      "base": "didn't",
+      "he": "didn't"
+     }
+    ]
+   },
+   {
+    "start": 1694.01,
+    "end": 1695.01,
+    "fi": "Se oli aika outo tehtävä taas, kun...",
+    "he": "It was quite a weird mission again, when...",
+    "std": "Se oli aika outo tehtävä taas, kun...",
+    "words": [
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "aika",
+      "p": "",
+      "base": "aika",
+      "he": "quite"
+     },
+     {
+      "w": "outo",
+      "p": "",
+      "base": "outo",
+      "he": "weird"
+     },
+     {
+      "w": "tehtävä",
+      "p": "",
+      "base": "tehtävä",
+      "he": "mission"
+     },
+     {
+      "w": "taas",
+      "p": ",",
+      "base": "taas",
+      "he": "again"
+     },
+     {
+      "w": "kun",
+      "p": "...",
+      "base": "kun",
+      "he": "when"
+     }
+    ]
+   },
+   {
+    "start": 1696.01,
+    "end": 1697.01,
+    "fi": "We could get one.",
+    "he": "We could get one.",
+    "std": "We could get one.",
+    "words": [
+     {
+      "w": "We",
+      "p": "",
+      "base": "We",
+      "he": "We"
+     },
+     {
+      "w": "could",
+      "p": "",
+      "base": "could",
+      "he": "could"
+     },
+     {
+      "w": "get",
+      "p": "",
+      "base": "get",
+      "he": "get"
+     },
+     {
+      "w": "one",
+      "p": ".",
+      "base": "one",
+      "he": "one"
+     }
+    ]
+   },
+   {
+    "start": 1697.01,
+    "end": 1698.01,
+    "fi": "We could learn something.",
+    "he": "We could learn something.",
+    "std": "We could learn something.",
+    "words": [
+     {
+      "w": "We",
+      "p": "",
+      "base": "We",
+      "he": "We"
+     },
+     {
+      "w": "could",
+      "p": "",
+      "base": "could",
+      "he": "could"
+     },
+     {
+      "w": "learn",
+      "p": "",
+      "base": "learn",
+      "he": "learn"
+     },
+     {
+      "w": "something",
+      "p": ".",
+      "base": "something",
+      "he": "something"
+     }
+    ]
+   },
+   {
+    "start": 1698.01,
+    "end": 1699.01,
+    "fi": "Hmm.",
+    "he": "Hmm.",
+    "std": "Hmm.",
+    "words": [
+     {
+      "w": "Hmm",
+      "p": ".",
+      "base": "hmm",
+      "he": "hmm"
+     }
+    ]
+   },
+   {
+    "start": 1699.01,
+    "end": 1700.01,
+    "fi": "Maybe you could.",
+    "he": "Maybe you could.",
+    "std": "Maybe you could.",
+    "words": [
+     {
+      "w": "Maybe",
+      "p": "",
+      "base": "Maybe",
+      "he": "Maybe"
+     },
+     {
+      "w": "you",
+      "p": "",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "could",
+      "p": ".",
+      "base": "could",
+      "he": "could"
+     }
+    ]
+   },
+   {
+    "start": 1700.01,
+    "end": 1701.01,
+    "fi": "Yeah.",
+    "he": "Yeah.",
+    "std": "Yeah.",
+    "words": [
+     {
+      "w": "Yeah",
+      "p": ".",
+      "base": "yeah",
+      "he": "yeah"
+     }
+    ]
+   },
+   {
+    "start": 1701.01,
+    "end": 1702.01,
+    "fi": "You're the perfect criminal.",
+    "he": "You're the perfect criminal.",
+    "std": "You're the perfect criminal.",
+    "words": [
+     {
+      "w": "You're",
+      "p": "",
+      "base": "You're",
+      "he": "You're"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "perfect",
+      "p": "",
+      "base": "perfect",
+      "he": "perfect"
+     },
+     {
+      "w": "criminal",
+      "p": ".",
+      "base": "criminal",
+      "he": "criminal"
+     }
+    ]
+   },
+   {
+    "start": 1702.01,
+    "end": 1705.01,
+    "fi": "A well-dressed Peruvian-American man gets in.",
+    "he": "A well-dressed Peruvian-American man gets in.",
+    "std": "A well-dressed Peruvian-American man gets in.",
+    "words": [
+     {
+      "w": "A",
+      "p": "",
+      "base": "A",
+      "he": "A"
+     },
+     {
+      "w": "well-dressed",
+      "p": "",
+      "base": "well-dressed",
+      "he": "well-dressed"
+     },
+     {
+      "w": "Peruvian-American",
+      "p": "",
+      "base": "Peruvian-American",
+      "he": "Peruvian-American"
+     },
+     {
+      "w": "man",
+      "p": "",
+      "base": "man",
+      "he": "man"
+     },
+     {
+      "w": "gets",
+      "p": "",
+      "base": "gets",
+      "he": "gets"
+     },
+     {
+      "w": "in",
+      "p": ".",
+      "base": "in",
+      "he": "in"
+     }
+    ]
+   },
+   {
+    "start": 1705.01,
+    "end": 1706.01,
+    "fi": "Jason.",
+    "he": "Jason.",
+    "std": "Jason.",
+    "words": [
+     {
+      "w": "Jason",
+      "p": ".",
+      "base": "Jason",
+      "he": "Jason"
+     }
+    ]
+   },
+   {
+    "start": 1706.01,
+    "end": 1711.01,
+    "fi": "Mä luulin, että se avasi sen oven ja rupesi selostamaan itseään.",
+    "he": "I thought that he opened that door and started narrating himself.",
+    "std": "Mä luulin, että se avasi sen oven ja rupesi selostamaan itseään.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "luulin",
+      "p": ",",
+      "base": "luulla",
+      "he": "thought"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "he"
+     },
+     {
+      "w": "avasi",
+      "p": "",
+      "base": "avata",
+      "he": "opened"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "that (genitive)"
+     },
+     {
+      "w": "oven",
+      "p": "",
+      "base": "ovi",
+      "he": "door (partitive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "rupesi",
+      "p": "",
+      "base": "ruveta",
+      "he": "started"
+     },
+     {
+      "w": "selostamaan",
+      "p": "",
+      "base": "selostaa",
+      "he": "narrate"
+     },
+     {
+      "w": "itseään",
+      "p": ".",
+      "base": "itse",
+      "he": "himself"
+     }
+    ]
+   },
+   {
+    "start": 1711.01,
+    "end": 1714.01,
+    "fi": "Mä unohdin, että tässä on toi selostus.",
+    "he": "I forgot that there is this narration.",
+    "std": "Mä unohdin, että tässä on tuo selostus.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "unohdin",
+      "p": ",",
+      "base": "unohtaa",
+      "he": "forgot"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "tässä",
+      "p": "",
+      "base": "tässä",
+      "he": "here"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that"
+     },
+     {
+      "w": "selostus",
+      "p": ".",
+      "base": "selostus",
+      "he": "narration"
+     }
+    ]
+   },
+   {
+    "start": 1714.01,
+    "end": 1715.01,
+    "fi": "Goddamn, psycho.",
+    "he": "Goddamn, psycho.",
+    "std": "Goddamn, psycho.",
+    "words": [
+     {
+      "w": "Goddamn",
+      "p": ",",
+      "base": "goddamn",
+      "he": "goddamn"
+     },
+     {
+      "w": "psycho",
+      "p": ".",
+      "base": "psycho",
+      "he": "psycho"
+     }
+    ]
+   },
+   {
+    "start": 1715.01,
+    "end": 1717.01,
+    "fi": "Show me what kind of driver you are.",
+    "he": "Show me what kind of driver you are.",
+    "std": "Show me what kind of driver you are.",
+    "words": [
+     {
+      "w": "Show",
+      "p": "",
+      "base": "Show",
+      "he": "Show"
+     },
+     {
+      "w": "me",
+      "p": "",
+      "base": "me",
+      "he": "me"
+     },
+     {
+      "w": "what",
+      "p": "",
+      "base": "what",
+      "he": "what"
+     },
+     {
+      "w": "kind",
+      "p": "",
+      "base": "kind",
+      "he": "kind"
+     },
+     {
+      "w": "of",
+      "p": "",
+      "base": "of",
+      "he": "of"
+     },
+     {
+      "w": "driver",
+      "p": "",
+      "base": "driver",
+      "he": "driver"
+     },
+     {
+      "w": "you",
+      "p": "",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "are",
+      "p": ".",
+      "base": "are",
+      "he": "are"
+     }
+    ]
+   },
+   {
+    "start": 1717.01,
+    "end": 1718.01,
+    "fi": "Ready?",
+    "he": "Ready?",
+    "std": "Valmis?",
+    "words": [
+     {
+      "w": "Ready",
+      "p": "?",
+      "base": "Ready",
+      "he": "Ready"
+     }
+    ]
+   },
+   {
+    "start": 1719.01,
+    "end": 1722.01,
+    "fi": "Se on kääntänyt sen espanjan englanniksi.",
+    "he": "It has translated that from Spanish into English.",
+    "std": "Se on kääntänyt sen espanjasta englanniksi.",
+    "words": [
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has (auxiliary)"
+     },
+     {
+      "w": "kääntänyt",
+      "p": "",
+      "base": "kääntää",
+      "he": "translated"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "that (accusative)"
+     },
+     {
+      "w": "espanjan",
+      "p": "",
+      "base": "espanja",
+      "he": "Spanish (from)"
+     },
+     {
+      "w": "englanniksi",
+      "p": ".",
+      "base": "englanti",
+      "he": "into English"
+     }
+    ]
+   },
+   {
+    "start": 1722.01,
+    "end": 1723.01,
+    "fi": "Oh my god.",
+    "he": "Oh my god.",
+    "std": "Voi jumalauta.",
+    "words": [
+     {
+      "w": "Oh",
+      "p": "",
+      "base": "Oh",
+      "he": "Oh"
+     },
+     {
+      "w": "my",
+      "p": "",
+      "base": "my",
+      "he": "my"
+     },
+     {
+      "w": "god",
+      "p": ".",
+      "base": "god",
+      "he": "god"
+     }
+    ]
+   },
+   {
+    "start": 1723.01,
+    "end": 1724.01,
+    "fi": "So good.",
+    "he": "So good.",
+    "std": "Niin hyvä.",
+    "words": [
+     {
+      "w": "So",
+      "p": "",
+      "base": "So",
+      "he": "So"
+     },
+     {
+      "w": "good",
+      "p": ".",
+      "base": "good",
+      "he": "good"
+     }
+    ]
+   },
+   {
+    "start": 1724.01,
+    "end": 1725.01,
+    "fi": "Oi, onteeks, onteeks.",
+    "he": "Oh, right, right.",
+    "std": "Oi, onko, onko.",
+    "words": [
+     {
+      "w": "Oi",
+      "p": ",",
+      "base": "oi",
+      "he": "oh"
+     },
+     {
+      "w": "onteeks",
+      "p": ",",
+      "base": "onko",
+      "he": "is it (colloquial)"
+     },
+     {
+      "w": "onteeks",
+      "p": ".",
+      "base": "onko",
+      "he": "is it (colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1725.01,
+    "end": 1728.98,
+    "fi": "Voi kouheeta.",
+    "he": "Oh dear.",
+    "std": "Voi kauheeta.",
+    "words": [
+     {
+      "w": "Voi",
+      "p": "",
+      "base": "voi",
+      "he": "oh"
+     },
+     {
+      "w": "kouheeta",
+      "p": ".",
+      "base": "kauhea",
+      "he": "awful (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1728.98,
+    "end": 1729.98,
+    "fi": "Mä muistan päähän.",
+    "he": "I remember by heart.",
+    "std": "Minä muistan ulkoa.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "muistan",
+      "p": "",
+      "base": "muistaa",
+      "he": "remember"
+     },
+     {
+      "w": "päähän",
+      "p": ".",
+      "base": "pää",
+      "he": "by heart (illative)"
+     }
+    ]
+   },
+   {
+    "start": 1729.98,
+    "end": 1732.98,
+    "fi": "Mun piti ampua rengasta tosta takaa olevasta autosta.",
+    "he": "I was supposed to shoot the tire of that car behind.",
+    "std": "Minun piti ampua rengasta tosta takaa olevasta autosta.",
+    "words": [
+     {
+      "w": "Mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (genitive)"
+     },
+     {
+      "w": "piti",
+      "p": "",
+      "base": "pitää",
+      "he": "had to"
+     },
+     {
+      "w": "ampua",
+      "p": "",
+      "base": "ampua",
+      "he": "to shoot"
+     },
+     {
+      "w": "rengasta",
+      "p": "",
+      "base": "rengas",
+      "he": "tire (partitive)"
+     },
+     {
+      "w": "tosta",
+      "p": "",
+      "base": "tuo",
+      "he": "that (elative colloquial)"
+     },
+     {
+      "w": "takaa",
+      "p": "",
+      "base": "takaa",
+      "he": "from behind"
+     },
+     {
+      "w": "olevasta",
+      "p": "",
+      "base": "olla",
+      "he": "being (elative participle)"
+     },
+     {
+      "w": "autosta",
+      "p": ".",
+      "base": "auto",
+      "he": "car (elative)"
+     }
+    ]
+   },
+   {
+    "start": 1737.98,
+    "end": 1739.98,
+    "fi": "Hei, jättäkää meidät rauhaan.",
+    "he": "Hey, leave us alone.",
+    "std": "Hei, jättäkää meidät rauhaan.",
+    "words": [
+     {
+      "w": "Hei",
+      "p": ",",
+      "base": "hei",
+      "he": "hey"
+     },
+     {
+      "w": "jättäkää",
+      "p": "",
+      "base": "jättää",
+      "he": "leave (imperative plural)"
+     },
+     {
+      "w": "meidät",
+      "p": "",
+      "base": "minä",
+      "he": "us"
+     },
+     {
+      "w": "rauhaan",
+      "p": ".",
+      "base": "rauha",
+      "he": "in peace (illative)"
+     }
+    ]
+   },
+   {
+    "start": 1739.98,
+    "end": 1744.98,
+    "fi": "Nää bollarit sai kuulla, että mä ilmoitin veroistani 20 euroa liian vähän viime vuonna.",
+    "he": "These cops got to hear that I reported 20 euros too little for my taxes last year.",
+    "std": "Nämä poliisit sai kuulla, että mä ilmoitin veroistani 20 euroa liian vähän viime vuonna.",
+    "words": [
+     {
+      "w": "Nää",
+      "p": "",
+      "base": "tämä",
+      "he": "these (colloquial)"
+     },
+     {
+      "w": "bollarit",
+      "p": "",
+      "base": "poliisit",
+      "he": "cops (slang)"
+     },
+     {
+      "w": "sai",
+      "p": "",
+      "base": "saada",
+      "he": "got to"
+     },
+     {
+      "w": "kuulla",
+      "p": ",",
+      "base": "kuulla",
+      "he": "hear"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "ilmoitin",
+      "p": "",
+      "base": "ilmoittaa",
+      "he": "reported"
+     },
+     {
+      "w": "veroistani",
+      "p": "",
+      "base": "vero",
+      "he": "my taxes (elative)"
+     },
+     {
+      "w": "20",
+      "p": "",
+      "base": "20",
+      "he": "20"
+     },
+     {
+      "w": "euroa",
+      "p": "",
+      "base": "euro",
+      "he": "euros (partitive)"
+     },
+     {
+      "w": "liian",
+      "p": "",
+      "base": "liian",
+      "he": "too"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "little"
+     },
+     {
+      "w": "viime",
+      "p": "",
+      "base": "viime",
+      "he": "last"
+     },
+     {
+      "w": "vuonna",
+      "p": ".",
+      "base": "vuosi",
+      "he": "year (inessive)"
+     }
+    ]
+   },
+   {
+    "start": 1744.98,
+    "end": 1746.98,
+    "fi": "Käytin inva-vessaa kambissa.",
+    "he": "I used the accessible toilet in Kamppi.",
+    "std": "Käytin invavessaa Kampissa.",
+    "words": [
+     {
+      "w": "Käytin",
+      "p": "",
+      "base": "käyttää",
+      "he": "I used"
+     },
+     {
+      "w": "inva-vessaa",
+      "p": "",
+      "base": "inva-vessa",
+      "he": "accessible toilet (partitive)"
+     },
+     {
+      "w": "kambissa",
+      "p": ".",
+      "base": "Kamppi",
+      "he": "Kamppi (inessive colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1747.98,
+    "end": 1756.2,
+    "fi": "Se on kyllä tosi jännä, että ne vetää ilman hanskoja, koska siis...",
+    "he": "It is really weird that they pull without gloves, because like...",
+    "std": "Se on kyllä tosi jännä, että ne vetää ilman hanskoja, koska siis...",
+    "words": [
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "kyllä",
+      "p": "",
+      "base": "kyllä",
+      "he": "indeed"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "jännä",
+      "p": ",",
+      "base": "jännä",
+      "he": "weird"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "ne",
+      "he": "they"
+     },
+     {
+      "w": "vetää",
+      "p": "",
+      "base": "vetää",
+      "he": "pull / lift"
+     },
+     {
+      "w": "ilman",
+      "p": "",
+      "base": "ilman",
+      "he": "without"
+     },
+     {
+      "w": "hanskoja",
+      "p": ",",
+      "base": "hanska",
+      "he": "gloves (plural abessive)"
+     },
+     {
+      "w": "koska",
+      "p": "",
+      "base": "koska",
+      "he": "because"
+     },
+     {
+      "w": "siis",
+      "p": "...",
+      "base": "siis",
+      "he": "so / like"
+     }
+    ]
+   },
+   {
+    "start": 1756.2,
+    "end": 1758.2,
+    "fi": "Mä oon ymmärtänyt, että tosta voi mennä ranne tosi herkästi.",
+    "he": "I have understood that your wrist can go really easily from that.",
+    "std": "Mä oon ymmärtänyt, että tosta voi mennä ranne tosi herkästi.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "oon",
+      "p": "",
+      "base": "olla",
+      "he": "have (auxiliary)"
+     },
+     {
+      "w": "ymmärtänyt",
+      "p": ",",
+      "base": "ymmärtää",
+      "he": "understood"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "tosta",
+      "p": "",
+      "base": "tuo",
+      "he": "from that (elative colloquial)"
+     },
+     {
+      "w": "voi",
+      "p": "",
+      "base": "voida",
+      "he": "can"
+     },
+     {
+      "w": "mennä",
+      "p": "",
+      "base": "mennä",
+      "he": "go / break"
+     },
+     {
+      "w": "ranne",
+      "p": "",
+      "base": "ranne",
+      "he": "wrist"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "herkästi",
+      "p": ".",
+      "base": "herkästi",
+      "he": "easily"
+     }
+    ]
+   },
+   {
+    "start": 1758.2,
+    "end": 1759.2,
+    "fi": "En mä ainakaan ilman hanskoja vetäis.",
+    "he": "At least I wouldn't lift without gloves.",
+    "std": "En minä ainakaan ilman hanskoja vetäisi.",
+    "words": [
+     {
+      "w": "En",
+      "p": "",
+      "base": "ei",
+      "he": "not (first person singular)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "ainakaan",
+      "p": "",
+      "base": "ainakaan",
+      "he": "at least"
+     },
+     {
+      "w": "ilman",
+      "p": "",
+      "base": "ilman",
+      "he": "without"
+     },
+     {
+      "w": "hanskoja",
+      "p": "",
+      "base": "hanska",
+      "he": "gloves (plural abessive)"
+     },
+     {
+      "w": "vetäis",
+      "p": ".",
+      "base": "vetää",
+      "he": "would lift (conditional colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1759.2,
+    "end": 1760.2,
+    "fi": "Mulla on säkki.",
+    "he": "I have a punching bag.",
+    "std": "Minulla on säkki.",
+    "words": [
+     {
+      "w": "Mulla",
+      "p": "",
+      "base": "minä",
+      "he": "I have (adessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "säkki",
+      "p": ".",
+      "base": "säkki",
+      "he": "bag"
+     }
+    ]
+   },
+   {
+    "start": 1760.2,
+    "end": 1761.2,
+    "fi": "Mä en oo pitkän aikaa sitä hakanut.",
+    "he": "I haven't hit it in a long time.",
+    "std": "Minä en ole pitkään aikaan sitä hakanut.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "not (auxiliary)"
+     },
+     {
+      "w": "oo",
+      "p": "",
+      "base": "olla",
+      "he": "have"
+     },
+     {
+      "w": "pitkän",
+      "p": "",
+      "base": "pitkä",
+      "he": "long (genitive)"
+     },
+     {
+      "w": "aikaa",
+      "p": "",
+      "base": "aika",
+      "he": "time (partitive)"
+     },
+     {
+      "w": "sitä",
+      "p": "",
+      "base": "se",
+      "he": "it (partitive)"
+     },
+     {
+      "w": "hakanut",
+      "p": ".",
+      "base": "hakata",
+      "he": "hit (participle)"
+     }
+    ]
+   },
+   {
+    "start": 1761.2,
+    "end": 1762.2,
+    "fi": "Mä en oo pitkän aikaa sitä hakanut, kyllä.",
+    "he": "I haven't hit it in a long time, yeah.",
+    "std": "Minä en ole pitkään aikaan sitä hakanut, kyllä.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "not (auxiliary)"
+     },
+     {
+      "w": "oo",
+      "p": "",
+      "base": "olla",
+      "he": "have"
+     },
+     {
+      "w": "pitkän",
+      "p": "",
+      "base": "pitkä",
+      "he": "long (genitive)"
+     },
+     {
+      "w": "aikaa",
+      "p": "",
+      "base": "aika",
+      "he": "time (partitive)"
+     },
+     {
+      "w": "sitä",
+      "p": "",
+      "base": "se",
+      "he": "it (partitive)"
+     },
+     {
+      "w": "hakanut",
+      "p": ",",
+      "base": "hakata",
+      "he": "hit (participle)"
+     },
+     {
+      "w": "kyllä",
+      "p": ".",
+      "base": "kyllä",
+      "he": "yeah"
+     }
+    ]
+   },
+   {
+    "start": 1764.2,
+    "end": 1766.2,
+    "fi": "Okei, joo, ottakaa. No joo, joo.",
+    "he": "Okay, yeah, take it. Well yeah, yeah.",
+    "std": "Okei, joo, ottakaa. No joo, joo.",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "joo",
+      "p": ",",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "ottakaa",
+      "p": ".",
+      "base": "ottaa",
+      "he": "take (imperative plural)"
+     },
+     {
+      "w": "No",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "joo",
+      "p": ",",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "joo",
+      "p": ".",
+      "base": "joo",
+      "he": "yeah"
+     }
+    ]
+   },
+   {
+    "start": 1766.2,
+    "end": 1769.2,
+    "fi": "Tää on hauskaa, että mun päähenkilö elää kahvilla ja proteiinipiirteleillä.",
+    "he": "It's funny that my main character lives on coffee and protein drawings.",
+    "std": "Tämä on hauskaa, että minun päähenkilö elää kahvilla ja proteiinipiirroksilla.",
+    "words": [
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "hauskaa",
+      "p": ",",
+      "base": "hauska",
+      "he": "funny (partitive)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (genitive)"
+     },
+     {
+      "w": "päähenkilö",
+      "p": "",
+      "base": "päähenkilö",
+      "he": "main character"
+     },
+     {
+      "w": "elää",
+      "p": "",
+      "base": "elää",
+      "he": "lives"
+     },
+     {
+      "w": "kahvilla",
+      "p": "",
+      "base": "kahvi",
+      "he": "coffee (adessive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "proteiinipiirteleillä",
+      "p": ".",
+      "base": "proteiinipiirreteleillä",
+      "he": "protein drawings (comic ASR error)"
+     }
+    ]
+   },
+   {
+    "start": 1769.2,
+    "end": 1770.2,
+    "fi": "Kova aja.",
+    "he": "[unclear transcription] Hard drive.",
+    "std": "Kova aja.",
+    "words": [
+     {
+      "w": "Kova",
+      "p": "",
+      "base": "kova",
+      "he": "hard"
+     },
+     {
+      "w": "aja",
+      "p": ".",
+      "base": "aja",
+      "he": "drive"
+     }
+    ]
+   },
+   {
+    "start": 1770.2,
+    "end": 1772.2,
+    "fi": "Pidä mun kädessä kiinni, kun mä juon vettä.",
+    "he": "Hold my hand while I drink water.",
+    "std": "Pidä minun kädestä kiinni, kun minä juon vettä.",
+    "words": [
+     {
+      "w": "Pidä",
+      "p": "",
+      "base": "pitää",
+      "he": "hold (imperative)"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (genitive)"
+     },
+     {
+      "w": "kädessä",
+      "p": "",
+      "base": "käsi",
+      "he": "hand (elative)"
+     },
+     {
+      "w": "kiinni",
+      "p": ",",
+      "base": "kiinni",
+      "he": "tight / hold"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "juon",
+      "p": "",
+      "base": "juoda",
+      "he": "drink"
+     },
+     {
+      "w": "vettä",
+      "p": ".",
+      "base": "vesi",
+      "he": "water (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1772.2,
+    "end": 1773.2,
+    "fi": "Sen mä hukun.",
+    "he": "There I drown.",
+    "std": "Siihen minä hukun.",
+    "words": [
+     {
+      "w": "Sen",
+      "p": "",
+      "base": "se",
+      "he": "in that (illative colloquial)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "hukun",
+      "p": ".",
+      "base": "hukkua",
+      "he": "drown"
+     }
+    ]
+   },
+   {
+    "start": 1774.2,
+    "end": 1777.2,
+    "fi": "Röstitääs, boijat, ja tututte heem bankkeja.",
+    "he": "[unclear transcription] Let's roast, boys, and check out some banks.",
+    "std": "Röstitään, pojat, ja tutkitaan pankkeja.",
+    "words": [
+     {
+      "w": "Röstitääs",
+      "p": ",",
+      "base": "röstitääs",
+      "he": "let's roast (slang)"
+     },
+     {
+      "w": "boijat",
+      "p": ",",
+      "base": "boijat",
+      "he": "boys (dialectal)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "tututte",
+      "p": "",
+      "base": "tututte",
+      "he": "check out (garbled)"
+     },
+     {
+      "w": "heem",
+      "p": "",
+      "base": "heem",
+      "he": "some (garbled)"
+     },
+     {
+      "w": "bankkeja",
+      "p": ".",
+      "base": "bankkeja",
+      "he": "banks (slang partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1782.2,
+    "end": 1783.2,
+    "fi": "Mikä on tää?",
+    "he": "What is this?",
+    "std": "Mikä on tämä?",
+    "words": [
+     {
+      "w": "Mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "what"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tää",
+      "p": "?",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1788.2,
+    "end": 1790.2,
+    "fi": "Ilmeisesti me ei oteta vauhtia.",
+    "he": "Apparently we aren't taking a running start.",
+    "std": "Ilmeisesti me emme ota vauhtia.",
+    "words": [
+     {
+      "w": "Ilmeisesti",
+      "p": "",
+      "base": "ilmeisesti",
+      "he": "apparently"
+     },
+     {
+      "w": "me",
+      "p": "",
+      "base": "minä",
+      "he": "we"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not (first person plural)"
+     },
+     {
+      "w": "oteta",
+      "p": "",
+      "base": "ottaa",
+      "he": "take"
+     },
+     {
+      "w": "vauhtia",
+      "p": ".",
+      "base": "vauhti",
+      "he": "momentum / running start (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1791.2,
+    "end": 1793.2,
+    "fi": "To lead, boys and girls. Let's go!",
+    "he": "To lead, boys and girls. Let's go!",
+    "std": "To lead, boys and girls. Let's go!",
+    "words": [
+     {
+      "w": "To",
+      "p": "",
+      "base": "To",
+      "he": "To"
+     },
+     {
+      "w": "lead",
+      "p": ",",
+      "base": "lead",
+      "he": "lead"
+     },
+     {
+      "w": "boys",
+      "p": "",
+      "base": "boys",
+      "he": "boys"
+     },
+     {
+      "w": "and",
+      "p": "",
+      "base": "and",
+      "he": "and"
+     },
+     {
+      "w": "girls",
+      "p": ".",
+      "base": "girls",
+      "he": "girls"
+     },
+     {
+      "w": "Let's",
+      "p": "",
+      "base": "Let's",
+      "he": "Let's"
+     },
+     {
+      "w": "go",
+      "p": "!",
+      "base": "go",
+      "he": "go"
+     }
+    ]
+   },
+   {
+    "start": 1793.2,
+    "end": 1797.2,
+    "fi": "Tää koko singleplayerin tutoriali GTA Onlineen varten.",
+    "he": "This whole singleplayer tutorial for GTA Online.",
+    "std": "Tämä koko singleplayerin tutoriaali GTA Onlinea varten.",
+    "words": [
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "koko",
+      "p": "",
+      "base": "koko",
+      "he": "whole"
+     },
+     {
+      "w": "singleplayerin",
+      "p": "",
+      "base": "singleplayer",
+      "he": "singleplayer's (genitive)"
+     },
+     {
+      "w": "tutoriali",
+      "p": "",
+      "base": "tutoriali",
+      "he": "tutorial"
+     },
+     {
+      "w": "GTA",
+      "p": "",
+      "base": "GTA",
+      "he": "GTA"
+     },
+     {
+      "w": "Onlineen",
+      "p": "",
+      "base": "Online",
+      "he": "Online (illative)"
+     },
+     {
+      "w": "varten",
+      "p": ".",
+      "base": "varten",
+      "he": "for"
+     }
+    ]
+   },
+   {
+    "start": 1799.2,
+    "end": 1801.2,
+    "fi": "You're getting robbed. Hands in the air.",
+    "he": "You're getting robbed. Hands in the air.",
+    "std": "You're getting robbed. Hands in the air.",
+    "words": [
+     {
+      "w": "You're",
+      "p": "",
+      "base": "You're",
+      "he": "You're"
+     },
+     {
+      "w": "getting",
+      "p": "",
+      "base": "getting",
+      "he": "getting"
+     },
+     {
+      "w": "robbed",
+      "p": ".",
+      "base": "robbed",
+      "he": "robbed"
+     },
+     {
+      "w": "Hands",
+      "p": "",
+      "base": "Hands",
+      "he": "Hands"
+     },
+     {
+      "w": "in",
+      "p": "",
+      "base": "in",
+      "he": "in"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "air",
+      "p": ".",
+      "base": "air",
+      "he": "air"
+     }
+    ]
+   },
+   {
+    "start": 1803.2,
+    "end": 1805.2,
+    "fi": "Why you fuck me? I fuck you, Blarney!",
+    "he": "Why you fuck me? I fuck you, Blarney!",
+    "std": "Why you fuck me? I fuck you, Blarney!",
+    "words": [
+     {
+      "w": "Why",
+      "p": "",
+      "base": "Why",
+      "he": "Why"
+     },
+     {
+      "w": "you",
+      "p": "",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "fuck",
+      "p": "",
+      "base": "fuck",
+      "he": "fuck"
+     },
+     {
+      "w": "me",
+      "p": "?",
+      "base": "me",
+      "he": "me"
+     },
+     {
+      "w": "I",
+      "p": "",
+      "base": "I",
+      "he": "I"
+     },
+     {
+      "w": "fuck",
+      "p": "",
+      "base": "fuck",
+      "he": "fuck"
+     },
+     {
+      "w": "you",
+      "p": ",",
+      "base": "you",
+      "he": "you"
+     },
+     {
+      "w": "Blarney",
+      "p": "!",
+      "base": "Blarney",
+      "he": "Blarney"
+     }
+    ]
+   },
+   {
+    "start": 1808.09,
+    "end": 1809.09,
+    "fi": "Nää vittu säyrität.",
+    "he": "You fucking try.",
+    "std": "Sinä vittu yrität.",
+    "words": [
+     {
+      "w": "Nää",
+      "p": "",
+      "base": "näkyä",
+      "he": "you (colloquial)"
+     },
+     {
+      "w": "vittu",
+      "p": "",
+      "base": "vittu",
+      "he": "damn"
+     },
+     {
+      "w": "säyrität",
+      "p": ".",
+      "base": "yrittää",
+      "he": "try (colloquial 2nd person singular)"
+     }
+    ]
+   },
+   {
+    "start": 1814.42,
+    "end": 1817.42,
+    "fi": "All right. Kaks down. Katotaan, katotaan.",
+    "he": "All right. Two down. Let's see, let's see.",
+    "std": "All right. Kaksi down. Katsotaan, katsotaan.",
+    "words": [
+     {
+      "w": "All",
+      "p": "",
+      "base": "All",
+      "he": "All"
+     },
+     {
+      "w": "right",
+      "p": ".",
+      "base": "right",
+      "he": "right"
+     },
+     {
+      "w": "Kaks",
+      "p": "",
+      "base": "kaksi",
+      "he": "two (colloquial)"
+     },
+     {
+      "w": "down",
+      "p": ".",
+      "base": "down",
+      "he": "down"
+     },
+     {
+      "w": "Katotaan",
+      "p": ",",
+      "base": "katsoa",
+      "he": "let's see (passive present)"
+     },
+     {
+      "w": "katotaan",
+      "p": ".",
+      "base": "katsoa",
+      "he": "let's see (passive present)"
+     }
+    ]
+   },
+   {
+    "start": 1817.42,
+    "end": 1819.42,
+    "fi": "This is a fucking robbery.",
+    "he": "This is a fucking robbery.",
+    "std": "This is a fucking robbery.",
+    "words": [
+     {
+      "w": "This",
+      "p": "",
+      "base": "This",
+      "he": "This"
+     },
+     {
+      "w": "is",
+      "p": "",
+      "base": "is",
+      "he": "is"
+     },
+     {
+      "w": "a",
+      "p": "",
+      "base": "a",
+      "he": "a"
+     },
+     {
+      "w": "fucking",
+      "p": "",
+      "base": "fucking",
+      "he": "fucking"
+     },
+     {
+      "w": "robbery",
+      "p": ".",
+      "base": "robbery",
+      "he": "robbery"
+     }
+    ]
+   },
+   {
+    "start": 1821.73,
+    "end": 1823.73,
+    "fi": "You know the drill. Robbery.",
+    "he": "You know the drill. Robbery.",
+    "std": "You know the drill. Robbery.",
+    "words": [
+     {
+      "w": "You",
+      "p": "",
+      "base": "You",
+      "he": "You"
+     },
+     {
+      "w": "know",
+      "p": "",
+      "base": "know",
+      "he": "know"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "drill",
+      "p": ".",
+      "base": "drill",
+      "he": "drill"
+     },
+     {
+      "w": "Robbery",
+      "p": ".",
+      "base": "Robbery",
+      "he": "Robbery"
+     }
+    ]
+   },
+   {
+    "start": 1823.73,
+    "end": 1825.73,
+    "fi": "Do whatever the fuck we say!",
+    "he": "Do whatever the fuck we say!",
+    "std": "Do whatever the fuck we say!",
+    "words": [
+     {
+      "w": "Do",
+      "p": "",
+      "base": "Do",
+      "he": "Do"
+     },
+     {
+      "w": "whatever",
+      "p": "",
+      "base": "whatever",
+      "he": "whatever"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "fuck",
+      "p": "",
+      "base": "fuck",
+      "he": "fuck"
+     },
+     {
+      "w": "we",
+      "p": "",
+      "base": "we",
+      "he": "we"
+     },
+     {
+      "w": "say",
+      "p": "!",
+      "base": "say",
+      "he": "say"
+     }
+    ]
+   },
+   {
+    "start": 1825.73,
+    "end": 1826.73,
+    "fi": "Maahan, saatana!",
+    "he": "Get down, damn it!",
+    "std": "Maahan, saatana!",
+    "words": [
+     {
+      "w": "Maahan",
+      "p": ",",
+      "base": "maa",
+      "he": "to the ground (illative)"
+     },
+     {
+      "w": "saatana",
+      "p": "!",
+      "base": "saatana",
+      "he": "damn"
+     }
+    ]
+   },
+   {
+    "start": 1827.73,
+    "end": 1832.8,
+    "fi": "You got a minute, thirty seconds.",
+    "he": "You got a minute, thirty seconds.",
+    "std": "You got a minute, thirty seconds.",
+    "words": [
+     {
+      "w": "You",
+      "p": "",
+      "base": "You",
+      "he": "You"
+     },
+     {
+      "w": "got",
+      "p": "",
+      "base": "got",
+      "he": "got"
+     },
+     {
+      "w": "a",
+      "p": "",
+      "base": "a",
+      "he": "a"
+     },
+     {
+      "w": "minute",
+      "p": ",",
+      "base": "minute",
+      "he": "minute"
+     },
+     {
+      "w": "thirty",
+      "p": "",
+      "base": "thirty",
+      "he": "thirty"
+     },
+     {
+      "w": "seconds",
+      "p": ".",
+      "base": "seconds",
+      "he": "seconds"
+     }
+    ]
+   },
+   {
+    "start": 1832.8,
+    "end": 1834.8,
+    "fi": "Let's go. Easy, easy.",
+    "he": "Let's go. Easy, easy.",
+    "std": "Let's go. Easy, easy.",
+    "words": [
+     {
+      "w": "Let's",
+      "p": "",
+      "base": "Let's",
+      "he": "Let's"
+     },
+     {
+      "w": "go",
+      "p": ".",
+      "base": "go",
+      "he": "go"
+     },
+     {
+      "w": "Easy",
+      "p": ",",
+      "base": "Easy",
+      "he": "Easy"
+     },
+     {
+      "w": "easy",
+      "p": ".",
+      "base": "easy",
+      "he": "easy"
+     }
+    ]
+   },
+   {
+    "start": 1834.8,
+    "end": 1835.8,
+    "fi": "Enemmän aikaa kuin ikinä tarvis.",
+    "he": "More time than I'd ever need.",
+    "std": "Enemmän aikaa kuin ikinä tarvitsisi.",
+    "words": [
+     {
+      "w": "Enemmän",
+      "p": "",
+      "base": "enemmän",
+      "he": "more"
+     },
+     {
+      "w": "aikaa",
+      "p": "",
+      "base": "aika",
+      "he": "time (partitive)"
+     },
+     {
+      "w": "kuin",
+      "p": "",
+      "base": "kuin",
+      "he": "than"
+     },
+     {
+      "w": "ikinä",
+      "p": "",
+      "base": "ikinä",
+      "he": "ever"
+     },
+     {
+      "w": "tarvis",
+      "p": ".",
+      "base": "tarvita",
+      "he": "would need (colloquial conditional)"
+     }
+    ]
+   },
+   {
+    "start": 1835.8,
+    "end": 1836.8,
+    "fi": "Kyl mä kärkään.",
+    "he": "Sure I'm rushing.",
+    "std": "Kyllä minä kiiruhdan.",
+    "words": [
+     {
+      "w": "Kyl",
+      "p": "",
+      "base": "kyllä",
+      "he": "sure"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "kärkään",
+      "p": ".",
+      "base": "kärkiä",
+      "he": "hurry / rush (colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1837.8,
+    "end": 1839.8,
+    "fi": "Kyl mä kärkään!",
+    "he": "Sure I'm rushing!",
+    "std": "Kyllä minä kiiruhdan!",
+    "words": [
+     {
+      "w": "Kyl",
+      "p": "",
+      "base": "kyllä",
+      "he": "sure"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "kärkään",
+      "p": "!",
+      "base": "kärkiä",
+      "he": "hurry / rush (colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1843.01,
+    "end": 1845.01,
+    "fi": "That's it. It's cleaned out. Let's go.",
+    "he": "That's it. It's cleaned out. Let's go.",
+    "std": "That's it. It's cleaned out. Let's go.",
+    "words": [
+     {
+      "w": "That's",
+      "p": "",
+      "base": "That's",
+      "he": "That's"
+     },
+     {
+      "w": "it",
+      "p": ".",
+      "base": "it",
+      "he": "it"
+     },
+     {
+      "w": "It's",
+      "p": "",
+      "base": "It's",
+      "he": "It's"
+     },
+     {
+      "w": "cleaned",
+      "p": "",
+      "base": "cleaned",
+      "he": "cleaned"
+     },
+     {
+      "w": "out",
+      "p": ".",
+      "base": "out",
+      "he": "out"
+     },
+     {
+      "w": "Let's",
+      "p": "",
+      "base": "Let's",
+      "he": "Let's"
+     },
+     {
+      "w": "go",
+      "p": ".",
+      "base": "go",
+      "he": "go"
+     }
+    ]
+   },
+   {
+    "start": 1845.01,
+    "end": 1849.35,
+    "fi": "Takaopi. Takaopi.",
+    "he": "Back exit. Back exit.",
+    "std": "Takaovi. Takaovi.",
+    "words": [
+     {
+      "w": "Takaopi",
+      "p": ".",
+      "base": "takaovi",
+      "he": "back exit (colloquial)"
+     },
+     {
+      "w": "Takaopi",
+      "p": ".",
+      "base": "takaovi",
+      "he": "back exit (colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1849.35,
+    "end": 1852.35,
+    "fi": "Okay. Just get out of there.",
+    "he": "Okay. Just get out of there.",
+    "std": "Okay. Just get out of there.",
+    "words": [
+     {
+      "w": "Okay",
+      "p": ".",
+      "base": "Okay",
+      "he": "Okay"
+     },
+     {
+      "w": "Just",
+      "p": "",
+      "base": "Just",
+      "he": "Just"
+     },
+     {
+      "w": "get",
+      "p": "",
+      "base": "get",
+      "he": "get"
+     },
+     {
+      "w": "out",
+      "p": "",
+      "base": "out",
+      "he": "out"
+     },
+     {
+      "w": "of",
+      "p": "",
+      "base": "of",
+      "he": "of"
+     },
+     {
+      "w": "there",
+      "p": ".",
+      "base": "there",
+      "he": "there"
+     }
+    ]
+   },
+   {
+    "start": 1852.35,
+    "end": 1854.35,
+    "fi": "Moro, mä tarvitaan autonopää.",
+    "he": "[unclear transcription] Hello, I need a getaway car.",
+    "std": "Moro, minä tarvitsen pakoonpään.",
+    "words": [
+     {
+      "w": "Moro",
+      "p": ",",
+      "base": "moro",
+      "he": "hello"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "tarvitaan",
+      "p": "",
+      "base": "tarvita",
+      "he": "is needed / need (colloquial passive/1st person mix)"
+     },
+     {
+      "w": "autonopää",
+      "p": ".",
+      "base": "autonopää",
+      "he": "[unclear] getaway head/car"
+     }
+    ]
+   },
+   {
+    "start": 1855.35,
+    "end": 1857.35,
+    "fi": "Tehdään vuosisadan getaway.",
+    "he": "Let's do the getaway of the century.",
+    "std": "Tehdään vuosisadan getaway.",
+    "words": [
+     {
+      "w": "Tehdään",
+      "p": "",
+      "base": "tehdä",
+      "he": "let's do"
+     },
+     {
+      "w": "vuosisadan",
+      "p": "",
+      "base": "vuosisata",
+      "he": "of the century (genitive)"
+     },
+     {
+      "w": "getaway",
+      "p": ".",
+      "base": "getaway",
+      "he": "getaway"
+     }
+    ]
+   },
+   {
+    "start": 1859.35,
+    "end": 1861.35,
+    "fi": "Red Bull, soittakaa mulle!",
+    "he": "Red Bull, call me!",
+    "std": "Red Bull, soittakaa mulle!",
+    "words": [
+     {
+      "w": "Red",
+      "p": "",
+      "base": "Red",
+      "he": "Red"
+     },
+     {
+      "w": "Bull",
+      "p": ",",
+      "base": "Bull",
+      "he": "Bull"
+     },
+     {
+      "w": "soittakaa",
+      "p": "",
+      "base": "soittaa",
+      "he": "call (imperative plural)"
+     },
+     {
+      "w": "mulle",
+      "p": "!",
+      "base": "minä",
+      "he": "to me (colloquial mulle)"
+     }
+    ]
+   },
+   {
+    "start": 1861.35,
+    "end": 1868.73,
+    "fi": "Se oli ehkä se siistein improvisi.",
+    "he": "That was maybe the coolest improv.",
+    "std": "Se oli ehkä se siistein improvisaatio.",
+    "words": [
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "that"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "maybe"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "the"
+     },
+     {
+      "w": "siistein",
+      "p": "",
+      "base": "siisti",
+      "he": "coolest (superlative)"
+     },
+     {
+      "w": "improvisi",
+      "p": ".",
+      "base": "improvisi",
+      "he": "improv (colloquial slang)"
+     }
+    ]
+   },
+   {
+    "start": 1868.73,
+    "end": 1871.73,
+    "fi": "Siistein improvisoitun getaway, mitä mulla on ikinä ollu.",
+    "he": "The coolest improvised getaway I've ever had.",
+    "std": "Siistein improvisoitu getaway, mitä minulla on ikinä ollut.",
+    "words": [
+     {
+      "w": "Siistein",
+      "p": "",
+      "base": "siisti",
+      "he": "coolest (superlative)"
+     },
+     {
+      "w": "improvisoitun",
+      "p": "",
+      "base": "improvisoida",
+      "he": "improvised (past participle colloquial)"
+     },
+     {
+      "w": "getaway",
+      "p": ",",
+      "base": "getaway",
+      "he": "getaway"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "that (partitive mitä)"
+     },
+     {
+      "w": "mulla",
+      "p": "",
+      "base": "minä",
+      "he": "I have (colloquial mulla on)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has"
+     },
+     {
+      "w": "ikinä",
+      "p": "",
+      "base": "ikinä",
+      "he": "ever"
+     },
+     {
+      "w": "ollu",
+      "p": ".",
+      "base": "olla",
+      "he": "had (past participle)"
+     }
+    ]
+   },
+   {
+    "start": 1871.73,
+    "end": 1875.73,
+    "fi": "Toi oli aika siisti. Kolme pankkii jossain viides minuutis.",
+    "he": "That was pretty cool. Three banks in some five minutes.",
+    "std": "Toi oli aika siisti. Kolme pankkia jossain viidessä minuutissa.",
+    "words": [
+     {
+      "w": "Toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial toi)"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "aika",
+      "p": "",
+      "base": "aika",
+      "he": "quite"
+     },
+     {
+      "w": "siisti",
+      "p": ".",
+      "base": "siisti",
+      "he": "cool"
+     },
+     {
+      "w": "Kolme",
+      "p": "",
+      "base": "kolme",
+      "he": "three"
+     },
+     {
+      "w": "pankkii",
+      "p": "",
+      "base": "pankki",
+      "he": "banks (partitive plural colloquial)"
+     },
+     {
+      "w": "jossain",
+      "p": "",
+      "base": "joku",
+      "he": "some (inessive singular colloquial jossain)"
+     },
+     {
+      "w": "viides",
+      "p": "",
+      "base": "viisi",
+      "he": "five (inessive colloquial viides)"
+     },
+     {
+      "w": "minuutis",
+      "p": ".",
+      "base": "minuutti",
+      "he": "minutes (inessive plural colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1875.73,
+    "end": 1879.73,
+    "fi": "Ehkä kymmenes. Sykki niin kova, et se tuntu vähemmältä aikaa.",
+    "he": "Maybe tenth. Heart was pounding so hard that it felt like less time.",
+    "std": "Ehkä kymmenes. Sykki niin kovaa, että se tuntui vähemmältä ajalta.",
+    "words": [
+     {
+      "w": "Ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "maybe"
+     },
+     {
+      "w": "kymmenes",
+      "p": ".",
+      "base": "kymmenes",
+      "he": "tenth"
+     },
+     {
+      "w": "Sykki",
+      "p": "",
+      "base": "sykkiä",
+      "he": "was pounding"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "kova",
+      "p": ",",
+      "base": "kova",
+      "he": "hard (adverbial)"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "että",
+      "he": "that (colloquial et)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "tuntu",
+      "p": "",
+      "base": "tuntua",
+      "he": "felt"
+     },
+     {
+      "w": "vähemmältä",
+      "p": "",
+      "base": "vähemmän",
+      "he": "less (ablative colloquial vähemmältä)"
+     },
+     {
+      "w": "aikaa",
+      "p": ".",
+      "base": "aika",
+      "he": "time (ablative)"
+     }
+    ]
+   },
+   {
+    "start": 1879.73,
+    "end": 1882.73,
+    "fi": "Mielipide GTA 6 tähän mennessä. Tää on tosi kiva peli. Tää on tosi hauska.",
+    "he": "Opinion on GTA 6 so far. This is a really nice game. This is really fun.",
+    "std": "Mielipide GTA 6 tähän mennessä. Tämä on tosi kiva peli. Tämä on tosi hauska.",
+    "words": [
+     {
+      "w": "Mielipide",
+      "p": "",
+      "base": "mielipide",
+      "he": "opinion"
+     },
+     {
+      "w": "GTA",
+      "p": "",
+      "base": "GTA",
+      "he": "GTA"
+     },
+     {
+      "w": "6",
+      "p": "",
+      "base": "6",
+      "he": "6"
+     },
+     {
+      "w": "tähän",
+      "p": "",
+      "base": "tähän",
+      "he": "to this"
+     },
+     {
+      "w": "mennessä",
+      "p": ".",
+      "base": "mennessä",
+      "he": "until now"
+     },
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "kiva",
+      "p": "",
+      "base": "kiva",
+      "he": "nice"
+     },
+     {
+      "w": "peli",
+      "p": ".",
+      "base": "peli",
+      "he": "game"
+     },
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "hauska",
+      "p": ".",
+      "base": "hauska",
+      "he": "fun"
+     }
+    ]
+   },
+   {
+    "start": 1882.73,
+    "end": 1887.73,
+    "fi": "Täs voi pitää todella paljon hauskaa. Täs on siistei juttui, mitkä saa mut koukkuun tähän peliin.",
+    "he": "You can have a lot of fun here. There are cool things here that get me hooked on this game.",
+    "std": "Täällä voi pitää todella paljon hauskaa. Täällä on siistejä juttuja, mitkä saavat mut koukkuun tähän peliin.",
+    "words": [
+     {
+      "w": "Täs",
+      "p": "",
+      "base": "täällä",
+      "he": "here (colloquial täs)"
+     },
+     {
+      "w": "voi",
+      "p": "",
+      "base": "voida",
+      "he": "can"
+     },
+     {
+      "w": "pitää",
+      "p": "",
+      "base": "pitää",
+      "he": "have"
+     },
+     {
+      "w": "todella",
+      "p": "",
+      "base": "todella",
+      "he": "really"
+     },
+     {
+      "w": "paljon",
+      "p": "",
+      "base": "paljon",
+      "he": "much"
+     },
+     {
+      "w": "hauskaa",
+      "p": ".",
+      "base": "hauska",
+      "he": "fun (partitive)"
+     },
+     {
+      "w": "Täs",
+      "p": "",
+      "base": "täällä",
+      "he": "here (colloquial täs)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "siistei",
+      "p": "",
+      "base": "siisti",
+      "he": "cool (partitive plural)"
+     },
+     {
+      "w": "juttui",
+      "p": ",",
+      "base": "juttu",
+      "he": "things (partitive plural colloquial)"
+     },
+     {
+      "w": "mitkä",
+      "p": "",
+      "base": "mikä",
+      "he": "which (plural)"
+     },
+     {
+      "w": "saa",
+      "p": "",
+      "base": "saada",
+      "he": "get"
+     },
+     {
+      "w": "mut",
+      "p": "",
+      "base": "minä",
+      "he": "me (colloquial mut)"
+     },
+     {
+      "w": "koukkuun",
+      "p": "",
+      "base": "koukku",
+      "he": "hooked (illative)"
+     },
+     {
+      "w": "tähän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (illative)"
+     },
+     {
+      "w": "peliin",
+      "p": ".",
+      "base": "peli",
+      "he": "game (illative)"
+     }
+    ]
+   },
+   {
+    "start": 1887.73,
+    "end": 1892.73,
+    "fi": "Ja ykskään niist asioistii on hahmot, käsikirjoitus tai tarina.",
+    "he": "And not a single one of those things is the characters, script or story.",
+    "std": "Ja yksikään niistä asioista ei ole hahmot, käsikirjoitus tai tarina.",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "ykskään",
+      "p": "",
+      "base": "yksikään",
+      "he": "not a single one (colloquial ykskään)"
+     },
+     {
+      "w": "niist",
+      "p": "",
+      "base": "se",
+      "he": "those (elative plural colloquial niist)"
+     },
+     {
+      "w": "asioistii",
+      "p": "",
+      "base": "asia",
+      "he": "things (elative plural clitic colloquial asioistii)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "hahmot",
+      "p": ",",
+      "base": "hahmo",
+      "he": "characters"
+     },
+     {
+      "w": "käsikirjoitus",
+      "p": "",
+      "base": "käsikirjoitus",
+      "he": "script"
+     },
+     {
+      "w": "tai",
+      "p": "",
+      "base": "tai",
+      "he": "or"
+     },
+     {
+      "w": "tarina",
+      "p": ".",
+      "base": "tarina",
+      "he": "story"
+     }
+    ]
+   },
+   {
+    "start": 1892.73,
+    "end": 1896.73,
+    "fi": "Ne on kolme asiaa, mitkä on perisees. Tää ei oo GTA niinku muut GTAat on GTAa.",
+    "he": "Those are three things that suck. This isn't GTA like other GTAs are GTA.",
+    "std": "Ne ovat kolme asiaa, mitkä ovat perseestä. Tämä ei ole GTA niin kuin muut GTA:t ovat GTA:ta.",
+    "words": [
+     {
+      "w": "Ne",
+      "p": "",
+      "base": "se",
+      "he": "they"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "are"
+     },
+     {
+      "w": "kolme",
+      "p": "",
+      "base": "kolme",
+      "he": "three"
+     },
+     {
+      "w": "asiaa",
+      "p": ",",
+      "base": "asia",
+      "he": "things (partitive)"
+     },
+     {
+      "w": "mitkä",
+      "p": "",
+      "base": "mikä",
+      "he": "that (plural)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "are"
+     },
+     {
+      "w": "perisees",
+      "p": ".",
+      "base": "perse",
+      "he": "sucks (elative colloquial perisees)"
+     },
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "is not"
+     },
+     {
+      "w": "oo",
+      "p": "",
+      "base": "olla",
+      "he": "be (colloquial oo)"
+     },
+     {
+      "w": "GTA",
+      "p": "",
+      "base": "GTA",
+      "he": "GTA"
+     },
+     {
+      "w": "niinku",
+      "p": "",
+      "base": "niinku",
+      "he": "like"
+     },
+     {
+      "w": "muut",
+      "p": "",
+      "base": "muu",
+      "he": "other (plural)"
+     },
+     {
+      "w": "GTAat",
+      "p": "",
+      "base": "GTA",
+      "he": "GTAs"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "are"
+     },
+     {
+      "w": "GTAa",
+      "p": ".",
+      "base": "GTA",
+      "he": "GTA (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1896.73,
+    "end": 1897.73,
+    "fi": "Mä antoisin 7-10.",
+    "he": "I'd give it 7 out of 10.",
+    "std": "Minä antaisin 7/10.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "antoisin",
+      "p": "",
+      "base": "antaa",
+      "he": "would give (conditional)"
+     },
+     {
+      "w": "7-10",
+      "p": ".",
+      "base": "7-10",
+      "he": "7-10"
+     }
+    ]
+   },
+   {
+    "start": 1898.73,
+    "end": 1901.73,
+    "fi": "Mut ei se estä mua pitämästä hauskaa tän pelin kans.",
+    "he": "But that doesn't stop me from having fun with this game.",
+    "std": "Mutta ei se estä mua pitämästä hauskaa tämän pelin kanssa.",
+    "words": [
+     {
+      "w": "Mut",
+      "p": "",
+      "base": "mutta",
+      "he": "but (colloquial mut)"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "estä",
+      "p": "",
+      "base": "estää",
+      "he": "prevent"
+     },
+     {
+      "w": "mua",
+      "p": "",
+      "base": "minä",
+      "he": "me (colloquial mua)"
+     },
+     {
+      "w": "pitämästä",
+      "p": "",
+      "base": "pitää",
+      "he": "having (A-infinitive elative pitämästä)"
+     },
+     {
+      "w": "hauskaa",
+      "p": "",
+      "base": "hauska",
+      "he": "fun (partitive)"
+     },
+     {
+      "w": "tän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive colloquial tän)"
+     },
+     {
+      "w": "pelin",
+      "p": "",
+      "base": "peli",
+      "he": "game (genitive)"
+     },
+     {
+      "w": "kans",
+      "p": ".",
+      "base": "kanssa",
+      "he": "with (colloquial kans)"
+     }
+    ]
+   }
+  ],
+  "title": "Meid__n_aikamme_HUONOIN_peli_!_(GTA_6_osa_2)"
  }
 ];
