@@ -1,5 +1,5 @@
 // Service worker: caches the app shell so it opens offline. Videos (videos folder) are not cached.
-const CACHE = 'fi-en-v1-c12';
+const CACHE = 'fi-en-v1-c13';
 const SHELL = ['./', 'index.html', 'videos.js', 'home.js', 'bots.js', 'bot_comments.js', 'yt-player.js', 'community.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE)

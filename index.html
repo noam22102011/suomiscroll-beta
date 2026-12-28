@@ -1242,21 +1242,30 @@ function rowMaker(files,size){
   if(total<=3000){ /* few combinations: list them all and go through them in random order */
     const all=[];
     (function build(from,row){if(row.length===k){all.push(row);return}for(let i=from;i<files.length;i++)build(i+1,[...row,files[i]])})(0,[]);
-    let queue=[];
-    return ()=>{if(!queue.length)queue=mix(all);return mix(queue.pop())};
+    let queue=[],last=[];
+    const shared=row=>row.filter(f=>last.includes(f)).length;
+    return ()=>{ /* nothing from the row before (or as little as possible, when there are too few videos) */
+      if(!queue.length)queue=mix(all);
+      const least=Math.max(0,2*k-files.length);
+      let i=queue.findIndex(row=>shared(row)===least);
+      if(i<0){queue=mix(all);i=queue.findIndex(row=>shared(row)===least)}
+      last=queue.splice(i,1)[0];
+      return mix(last);
+    };
   }
-  const used=new Set();let deck=[];
+  const used=new Set();let deck=[],last=[];
   return ()=>{ /* many combinations: deal from a shuffled deck, so every video gets its turn */
     for(;;){
       const row=[];
+      const skip=files.length>=2*k?last:[]; /* nothing from the row before */
       while(row.length<k){
-        let i=deck.findIndex(f=>!row.includes(f));
+        let i=deck.findIndex(f=>!row.includes(f)&&!skip.includes(f));
         if(i<0){deck.push(...mix(files));continue}
         row.push(...deck.splice(i,1));
       }
       const id=[...row].sort().join('|');
       if(used.size>=total)used.clear();
-      if(!used.has(id)){used.add(id);return row}
+      if(!used.has(id)){used.add(id);last=row;return row}
       deck=mix(files);
     }
   };
@@ -1316,6 +1325,11 @@ function renderHome(){
       /* the Short added last to videos.js opens the feed, so it is easy to find */
       const newest=window.VIDEOS?.at(-1)?.file;
       if(!state.rows.length&&byFile.has(newest))next[1]=[newest,...next[1].filter(f=>f!==newest)].slice(0,perShorts);
+      /* the pinned video must not come back in the very next row */
+      if(state.rows.length===1&&next[1].includes(newest)){
+        const spare=shorts.map(v=>v.file).find(f=>!next[1].includes(f)&&!state.rows[0][1].includes(f));
+        if(spare)next[1]=next[1].map(f=>f===newest?spare:f);
+      }
       state.rows.push(next);draw(next)}};
     grid.replaceChildren();
     if(state.rows.length)state.rows.forEach(draw);else more();

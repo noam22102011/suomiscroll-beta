@@ -21526,5 +21526,1003 @@ window.VIDEOS = [
     ]
    }
   ]
+ },
+ {
+  "file": "v35.mp3",
+  "segments": [
+   {
+    "start": 0.0,
+    "end": 11.1,
+    "fi": "Tervetuloa seuraamaan mun päivää, aamu alkoi ihan vaa kasvojen puhdistuksella, jonka jälkeen mä menin jatkaa hänä Gracein Daydream äänikirjan kuuntelua.",
+    "he": "Welcome to follow my day, morning started just with facial cleansing, after which I went to continue listening to Grace's audiobook Daydream.",
+    "std": "Tervetuloa seuraamaan mun päivää, aamu alkoi ihan vaan kasvojen puhdistuksella, jonka jälkeen mä menin jatkamaan Grace's Daydream -äänikirjan kuuntelua.",
+    "words": [
+     {
+      "w": "Tervetuloa",
+      "p": "",
+      "base": "tervetuloa",
+      "he": "welcome"
+     },
+     {
+      "w": "seuraamaan",
+      "p": "",
+      "base": "seurata",
+      "he": "to follow (third infinitive illative)"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial genitive)"
+     },
+     {
+      "w": "päivää",
+      "p": ",",
+      "base": "päivä",
+      "he": "day (partitive)"
+     },
+     {
+      "w": "aamu",
+      "p": "",
+      "base": "aamu",
+      "he": "morning"
+     },
+     {
+      "w": "alkoi",
+      "p": "",
+      "base": "alkaa",
+      "he": "started (past tense)"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "just"
+     },
+     {
+      "w": "vaa",
+      "p": "",
+      "base": "vaan",
+      "he": "only (colloquial)"
+     },
+     {
+      "w": "kasvojen",
+      "p": "",
+      "base": "kasvot",
+      "he": "face (genitive plural)"
+     },
+     {
+      "w": "puhdistuksella",
+      "p": ",",
+      "base": "puhdistus",
+      "he": "cleansing (adessive)"
+     },
+     {
+      "w": "jonka",
+      "p": "",
+      "base": "joka",
+      "he": "which (genitive)"
+     },
+     {
+      "w": "jälkeen",
+      "p": "",
+      "base": "jälkeen",
+      "he": "after"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "menin",
+      "p": "",
+      "base": "mennä",
+      "he": "went (past tense)"
+     },
+     {
+      "w": "jatkaa",
+      "p": "",
+      "base": "jatkaa",
+      "he": "to continue"
+     },
+     {
+      "w": "hänä",
+      "p": "",
+      "base": "hän",
+      "he": "[unclear transcription]"
+     },
+     {
+      "w": "Gracein",
+      "p": "",
+      "base": "Grace",
+      "he": "Grace's (genitive)"
+     },
+     {
+      "w": "Daydream",
+      "p": "",
+      "base": "Daydream",
+      "he": "Daydream"
+     },
+     {
+      "w": "äänikirjan",
+      "p": "",
+      "base": "äänikirja",
+      "he": "audiobook (genitive)"
+     },
+     {
+      "w": "kuuntelua",
+      "p": ".",
+      "base": "kuuntelu",
+      "he": "listening (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 11.96,
+    "end": 19.8,
+    "fi": "Nyt sullakin on mä hallisuus lunastaan ilmaista kuunteluaikaa koodilla Nelssi, osoitteessa nextstore.fi kautta Nelssi.",
+    "he": "Now you too have the opportunity to redeem free listening time with the code Nelssi, through the address nextstore.fi via Nelssi.",
+    "std": "Nyt sullakin on mahdollisuus lunastaa ilmaista kuunteluaikaa koodilla Nelssi, osoitteen nextstore.fi kautta.",
+    "words": [
+     {
+      "w": "Nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "sullakin",
+      "p": "",
+      "base": "sinä",
+      "he": "you (adessive with clitic)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (misheard/colloquial)"
+     },
+     {
+      "w": "hallisuus",
+      "p": "",
+      "base": "mahdollisuus",
+      "he": "opportunity (colloquial)"
+     },
+     {
+      "w": "lunastaan",
+      "p": "",
+      "base": "lunastaa",
+      "he": "to redeem (colloquial third infinitive)"
+     },
+     {
+      "w": "ilmaista",
+      "p": "",
+      "base": "ilmainen",
+      "he": "free (partitive)"
+     },
+     {
+      "w": "kuunteluaikaa",
+      "p": "",
+      "base": "kuunteluaika",
+      "he": "listening time (partitive)"
+     },
+     {
+      "w": "koodilla",
+      "p": "",
+      "base": "koodi",
+      "he": "with code (adessive)"
+     },
+     {
+      "w": "Nelssi",
+      "p": ",",
+      "base": "Nelssi",
+      "he": "Nelssi"
+     },
+     {
+      "w": "osoitteessa",
+      "p": "",
+      "base": "osoite",
+      "he": "address (inessive)"
+     },
+     {
+      "w": "nextstore.fi",
+      "p": "",
+      "base": "nextstore.fi",
+      "he": "nextstore.fi"
+     },
+     {
+      "w": "kautta",
+      "p": "",
+      "base": "kautta",
+      "he": "through"
+     },
+     {
+      "w": "Nelssi",
+      "p": ".",
+      "base": "Nelssi",
+      "he": "Nelssi"
+     }
+    ]
+   },
+   {
+    "start": 19.8,
+    "end": 32.46,
+    "fi": "Aloks mä olin vähän skeptinen, mitä kaihan tästä äänikirjojen kuuntelemisesta oikeen tulee, kun mä oon niin tottunut lukea kirja ja mut olin jotenkin ihana huomata, että miten helppoa oli vain painaplay",
+    "he": "At first I was a little skeptical, what on earth comes of this listening to audiobooks, when I'm so used to reading a book, but it was somehow lovely to notice how easy it was just to press play",
+    "std": "Aluksi olin vähän skeptinen, mitä kaihăn tästä äänikirjojen kuuntelemisesta oikein tulee, kun mä oon niin tottunut lukemaan kirjaa, ja mut oli jotenkin ihana huomata, että miten helppoa oli vain painaa play",
+    "words": [
+     {
+      "w": "Aloks",
+      "p": "",
+      "base": "aluksi",
+      "he": "at first (colloquial)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "olin",
+      "p": "",
+      "base": "olla",
+      "he": "was (past tense)"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a little"
+     },
+     {
+      "w": "skeptinen",
+      "p": ",",
+      "base": "skeptinen",
+      "he": "skeptical"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "kaihan",
+      "p": "",
+      "base": "kai",
+      "he": "[unclear transcription]"
+     },
+     {
+      "w": "tästä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (elative)"
+     },
+     {
+      "w": "äänikirjojen",
+      "p": "",
+      "base": "äänikirja",
+      "he": "audiobook (genitive plural)"
+     },
+     {
+      "w": "kuuntelemisesta",
+      "p": "",
+      "base": "kuunteleminen",
+      "he": "listening (elative)"
+     },
+     {
+      "w": "oikeen",
+      "p": "",
+      "base": "oikein",
+      "he": "really"
+     },
+     {
+      "w": "tulee",
+      "p": ",",
+      "base": "tulla",
+      "he": "comes"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "oon",
+      "p": "",
+      "base": "olla",
+      "he": "am (colloquial)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "tottunut",
+      "p": "",
+      "base": "tottunut",
+      "he": "accustomed"
+     },
+     {
+      "w": "lukea",
+      "p": "",
+      "base": "lukea",
+      "he": "to read"
+     },
+     {
+      "w": "kirja",
+      "p": "",
+      "base": "kirja",
+      "he": "book (partitive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "mut",
+      "p": "",
+      "base": "mutta",
+      "he": "but (colloquial)"
+     },
+     {
+      "w": "olin",
+      "p": "",
+      "base": "olla",
+      "he": "was (colloquial)"
+     },
+     {
+      "w": "jotenkin",
+      "p": "",
+      "base": "jotenkin",
+      "he": "somehow"
+     },
+     {
+      "w": "ihana",
+      "p": "",
+      "base": "ihana",
+      "he": "lovely"
+     },
+     {
+      "w": "huomata",
+      "p": ",",
+      "base": "huomata",
+      "he": "to notice"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "miten",
+      "p": "",
+      "base": "miten",
+      "he": "how"
+     },
+     {
+      "w": "helppoa",
+      "p": "",
+      "base": "helppo",
+      "he": "easy (partitive)"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was (past tense)"
+     },
+     {
+      "w": "vain",
+      "p": "",
+      "base": "vain",
+      "he": "just"
+     },
+     {
+      "w": "painaplay",
+      "p": "",
+      "base": "painaa",
+      "he": "to press (colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 32.46,
+    "end": 42.94,
+    "fi": "ja kuunnellas samalla kun laittautuu, syö aamupalaa tai samalla kun matkustaa töihin tai vaikka jonkin muualla asioille",
+    "he": "and listen at the same time while getting ready, eating breakfast or while traveling to work or even somewhere else for errands",
+    "std": "ja kuunnella samalla kun laittautuu, syö aamupalaa tai samalla kun matkustaa töihin tai vaikka johonkin muualle asioille",
+    "words": [
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "kuunnellas",
+      "p": "",
+      "base": "kuunnella",
+      "he": "to listen (colloquial)"
+     },
+     {
+      "w": "samalla",
+      "p": "",
+      "base": "samalla",
+      "he": "at the same time"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "laittautuu",
+      "p": ",",
+      "base": "laittautua",
+      "he": "to get ready"
+     },
+     {
+      "w": "syö",
+      "p": "",
+      "base": "syödä",
+      "he": "eats"
+     },
+     {
+      "w": "aamupalaa",
+      "p": "",
+      "base": "aamupala",
+      "he": "breakfast (partitive)"
+     },
+     {
+      "w": "tai",
+      "p": "",
+      "base": "tai",
+      "he": "or"
+     },
+     {
+      "w": "samalla",
+      "p": "",
+      "base": "samalla",
+      "he": "at the same time"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "matkustaa",
+      "p": "",
+      "base": "matkustaa",
+      "he": "travels"
+     },
+     {
+      "w": "töihin",
+      "p": "",
+      "base": "työ",
+      "he": "to work (illative plural)"
+     },
+     {
+      "w": "tai",
+      "p": "",
+      "base": "tai",
+      "he": "or"
+     },
+     {
+      "w": "vaikka",
+      "p": "",
+      "base": "vaikka",
+      "he": "even"
+     },
+     {
+      "w": "jonkin",
+      "p": "",
+      "base": "joku",
+      "he": "some (illative)"
+     },
+     {
+      "w": "muualla",
+      "p": "",
+      "base": "muualla",
+      "he": "elsewhere"
+     },
+     {
+      "w": "asioille",
+      "p": "",
+      "base": "asia",
+      "he": "errands (allative plural)"
+     }
+    ]
+   },
+   {
+    "start": 42.94,
+    "end": 50.0,
+    "fi": "Tässä olin menossa kampaajalle, niin sitten hyödyin nämä kaikki metromatkattan äänikirjojen kuuntelun.",
+    "he": "Here I was going to the hairdresser, so then I benefited from all these metro rides for listening to audiobooks.",
+    "std": "Tässä olin menossa kampaajalle, niin sitten hyödynsin nämä kaikki metromatkat äänikirjojen kuunteluun.",
+    "words": [
+     {
+      "w": "Tässä",
+      "p": "",
+      "base": "tässä",
+      "he": "here"
+     },
+     {
+      "w": "olin",
+      "p": "",
+      "base": "olla",
+      "he": "was (past tense)"
+     },
+     {
+      "w": "menossa",
+      "p": "",
+      "base": "menossa",
+      "he": "going (inessive)"
+     },
+     {
+      "w": "kampaajalle",
+      "p": ",",
+      "base": "kampaaja",
+      "he": "to hairdresser (allative)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "hyödyin",
+      "p": "",
+      "base": "hyödyntää",
+      "he": "profited (colloquial past tense)"
+     },
+     {
+      "w": "nämä",
+      "p": "",
+      "base": "tämä",
+      "he": "these (plural nominative/accusative)"
+     },
+     {
+      "w": "kaikki",
+      "p": "",
+      "base": "kaikki",
+      "he": "all"
+     },
+     {
+      "w": "metromatkattan",
+      "p": "",
+      "base": "metromatka",
+      "he": "metro rides (colloquial/misheard)"
+     },
+     {
+      "w": "äänikirjojen",
+      "p": "",
+      "base": "äänikirja",
+      "he": "audiobook (genitive plural)"
+     },
+     {
+      "w": "kuuntelun",
+      "p": ".",
+      "base": "kuuntelu",
+      "he": "listening (illative)"
+     }
+    ]
+   },
+   {
+    "start": 50.4,
+    "end": 52.58,
+    "fi": "Tässä oli vielä lopputulosjuuksista.",
+    "he": "Here was still the end result of the hair.",
+    "std": "Tässä oli vielä lopputulos hiuksista.",
+    "words": [
+     {
+      "w": "Tässä",
+      "p": "",
+      "base": "tässä",
+      "he": "here"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "still"
+     },
+     {
+      "w": "lopputulosjuuksista",
+      "p": ".",
+      "base": "lopputulosjuuksista",
+      "he": "[unclear transcription] result of hair"
+     }
+    ]
+   },
+   {
+    "start": 53.24,
+    "end": 59.28,
+    "fi": "Ja minun miehellä oli myös synttärit, niin sitten paketoin sille tällaisen söpön pienen key packaging.",
+    "he": "And my husband also had a birthday, so then I wrapped him such a cute little key packaging.",
+    "std": "Ja minun miehellä oli myös synttärit, niin sitten paketoin sille tällaisen söpön pienen paketin.",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "minun",
+      "p": "",
+      "base": "minä",
+      "he": "my (genitive)"
+     },
+     {
+      "w": "miehellä",
+      "p": "",
+      "base": "mies",
+      "he": "husband (adessive)"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "had (past tense)"
+     },
+     {
+      "w": "myös",
+      "p": "",
+      "base": "myös",
+      "he": "also"
+     },
+     {
+      "w": "synttärit",
+      "p": ",",
+      "base": "synttärit",
+      "he": "birthday"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "paketoin",
+      "p": "",
+      "base": "paketoida",
+      "he": "wrapped (past tense)"
+     },
+     {
+      "w": "sille",
+      "p": "",
+      "base": "se",
+      "he": "for him (allative)"
+     },
+     {
+      "w": "tällaisen",
+      "p": "",
+      "base": "tällainen",
+      "he": "such a (accusative)"
+     },
+     {
+      "w": "söpön",
+      "p": "",
+      "base": "söpö",
+      "he": "cute (genitive)"
+     },
+     {
+      "w": "pienen",
+      "p": "",
+      "base": "pieni",
+      "he": "small (genitive)"
+     },
+     {
+      "w": "key",
+      "p": "",
+      "base": "key",
+      "he": "key"
+     },
+     {
+      "w": "packaging",
+      "p": ".",
+      "base": "packaging",
+      "he": "packaging"
+     }
+    ]
+   },
+   {
+    "start": 60.48,
+    "end": 68.3,
+    "fi": "Sitten olikin aika puhistaa meikit kasvoilta, niin minulla jäi vielä vähän kesken tai kirja, niin minä jatkan sitä sitten myöhemmin.",
+    "he": "Then it was time to clean the makeup from the face, so I still had a bit left or the book, so I'll continue it later.",
+    "std": "Sitten olikin aika puhdistaa meikit kasvoilta, niin minulla jäi vielä vähän kesken tää kirja, niin minä jatkan sitä sitten myöhemmin.",
+    "words": [
+     {
+      "w": "Sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "olikin",
+      "p": "",
+      "base": "olla",
+      "he": "was (with clitic)"
+     },
+     {
+      "w": "aika",
+      "p": "",
+      "base": "aika",
+      "he": "time"
+     },
+     {
+      "w": "puhistaa",
+      "p": "",
+      "base": "puhistaa",
+      "he": "to clean (colloquial)"
+     },
+     {
+      "w": "meikit",
+      "p": "",
+      "base": "meikki",
+      "he": "makeup (plural)"
+     },
+     {
+      "w": "kasvoilta",
+      "p": ",",
+      "base": "kasvot",
+      "he": "face (ablative plural)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "minulla",
+      "p": "",
+      "base": "minä",
+      "he": "I (adessive)"
+     },
+     {
+      "w": "jäi",
+      "p": "",
+      "base": "jäädä",
+      "he": "left (past tense)"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "still"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a little"
+     },
+     {
+      "w": "kesken",
+      "p": "",
+      "base": "kesken",
+      "he": "unfinished"
+     },
+     {
+      "w": "tai",
+      "p": "",
+      "base": "tai",
+      "he": "or"
+     },
+     {
+      "w": "kirja",
+      "p": ",",
+      "base": "kirja",
+      "he": "book"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "minä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "jatkan",
+      "p": "",
+      "base": "jatkaa",
+      "he": "will continue"
+     },
+     {
+      "w": "sitä",
+      "p": "",
+      "base": "se",
+      "he": "it (partitive)"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "myöhemmin",
+      "p": ".",
+      "base": "myöhemmin",
+      "he": "later"
+     }
+    ]
+   },
+   {
+    "start": 68.3,
+    "end": 77.62,
+    "fi": "Tämän jälkeen menin vielä hetkeksi pelaa pleikalle ooveta, niin kiitos että olit mukana päivää ja nähdään taas seuraavassa videossa.",
+    "he": "After this I went for a moment to play NHL on the PlayStation, so thanks for being along for the day and see you again in the next video.",
+    "std": "Tämän jälkeen menin vielä hetkeksi pelaamaan pleikalle NHL:ää, kiitos että olit mukana päivässä ja nähdään taas seuraavassa videossa.",
+    "words": [
+     {
+      "w": "Tämän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive)"
+     },
+     {
+      "w": "jälkeen",
+      "p": "",
+      "base": "jälkeen",
+      "he": "after"
+     },
+     {
+      "w": "menin",
+      "p": "",
+      "base": "mennä",
+      "he": "went (past tense)"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "still"
+     },
+     {
+      "w": "hetkeksi",
+      "p": "",
+      "base": "hetki",
+      "he": "moment (translative)"
+     },
+     {
+      "w": "pelaa",
+      "p": "",
+      "base": "pelaa",
+      "he": "to play (colloquial)"
+     },
+     {
+      "w": "pleikalle",
+      "p": "",
+      "base": "pleikka",
+      "he": "PlayStation (allative)"
+     },
+     {
+      "w": "ooveta",
+      "p": ",",
+      "base": "ooveta",
+      "he": "[unclear transcription]"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "kiitos",
+      "p": "",
+      "base": "kiitos",
+      "he": "thanks"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "olit",
+      "p": "",
+      "base": "olla",
+      "he": "were (past tense)"
+     },
+     {
+      "w": "mukana",
+      "p": "",
+      "base": "mukana",
+      "he": "along"
+     },
+     {
+      "w": "päivää",
+      "p": "",
+      "base": "päivä",
+      "he": "day (partitive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "nähdään",
+      "p": "",
+      "base": "nähdä",
+      "he": "see (passive)"
+     },
+     {
+      "w": "taas",
+      "p": "",
+      "base": "taas",
+      "he": "again"
+     },
+     {
+      "w": "seuraavassa",
+      "p": "",
+      "base": "seuraava",
+      "he": "next (inessive)"
+     },
+     {
+      "w": "videossa",
+      "p": ".",
+      "base": "video",
+      "he": "video (inessive)"
+     }
+    ]
+   }
+  ]
  }
 ];

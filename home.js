@@ -83999,5 +83999,10772 @@ window.HOME = [
    }
   ],
   "title": "Meid__n_aikamme_HUONOIN_peli_!_(GTA_6_osa_2)"
+ },
+ {
+  "file": "ASMR_SUOMI_tonttu_tarkistaa_joululahjatoiveet_christmas_elf_roleplay.mp3",
+  "segments": [
+   {
+    "start": 4.3,
+    "end": 11.34,
+    "fi": "käy läpi uudet joulularjatoiveet okei",
+    "he": "Going through the new Christmas wish lists, okay",
+    "std": "Käyn läpi uudet joululahjatoiveet, okei.",
+    "words": [
+     {
+      "w": "käy",
+      "p": "",
+      "base": "käydä",
+      "he": "go through (1st person singular)"
+     },
+     {
+      "w": "läpi",
+      "p": "",
+      "base": "läpi",
+      "he": "through"
+     },
+     {
+      "w": "uudet",
+      "p": "",
+      "base": "uusi",
+      "he": "new (plural nominative)"
+     },
+     {
+      "w": "joulularjatoiveet",
+      "p": "",
+      "base": "joululahjatoive",
+      "he": "Christmas wish lists (plural accusative/nominative)"
+     },
+     {
+      "w": "okei",
+      "p": "",
+      "base": "okei",
+      "he": "okay"
+     }
+    ]
+   },
+   {
+    "start": 14.46,
+    "end": 21.24,
+    "fi": "niitä on näin paljon ei auta kun aloittaa",
+    "he": "There are so many of them, can't do anything but start",
+    "std": "Niitä on näin paljon, ei auta kuin aloittaa.",
+    "words": [
+     {
+      "w": "niitä",
+      "p": "",
+      "base": "se",
+      "he": "them (partitive plural)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is / are"
+     },
+     {
+      "w": "näin",
+      "p": "",
+      "base": "näin",
+      "he": "this"
+     },
+     {
+      "w": "paljon",
+      "p": "",
+      "base": "paljon",
+      "he": "much / a lot"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "auta",
+      "p": "",
+      "base": "auttaa",
+      "he": "help (connegative)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "than / except"
+     },
+     {
+      "w": "aloittaa",
+      "p": "",
+      "base": "aloittaa",
+      "he": "to start"
+     }
+    ]
+   },
+   {
+    "start": 27.8,
+    "end": 43.52,
+    "fi": "Maija toivoo mäyräkoiralakanoita, rustasta kaijan, bronzeria, missäkään sävyissä, no kyllä pukki tietää, lahjakortti normaliin ja kinaan ja suurelta.",
+    "he": "Maija wishes for dachshund bed sheets, a Rustassa (store) tray?, bronzer in any shades, well of course Santa knows, a gift card to Normal and Kina and from Suuri.",
+    "std": "Maija toivoo dachshund-lakanoita, Rustasta tarjotinta, bronzeria missä tahansa sävyissä, no kyllä pukki tietää, lahjakortti Normaliin ja Iittalaan ja suurelta.",
+    "words": [
+     {
+      "w": "Maija",
+      "p": "",
+      "base": "Maija",
+      "he": "Maija"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "wishes for (3rd person singular)"
+     },
+     {
+      "w": "mäyräkoiralakanoita",
+      "p": ",",
+      "base": "mäyräkoiralakana",
+      "he": "dachshund bed sheets (plural partitive)"
+     },
+     {
+      "w": "rustasta",
+      "p": "",
+      "base": "Rusta",
+      "he": "from Rusta (elative)"
+     },
+     {
+      "w": "kaijan",
+      "p": ",",
+      "base": "kaijan",
+      "he": "[unclear transcription] tray (genitive)"
+     },
+     {
+      "w": "bronzeria",
+      "p": ",",
+      "base": "bronzeri",
+      "he": "bronzer (partitive)"
+     },
+     {
+      "w": "missäkään",
+      "p": "",
+      "base": "missä",
+      "he": "in which (inative plural)"
+     },
+     {
+      "w": "sävyissä",
+      "p": ",",
+      "base": "sävy",
+      "he": "shades (plural inessive)"
+     },
+     {
+      "w": "no",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "kyllä",
+      "p": "",
+      "base": "kyllä",
+      "he": "indeed / sure"
+     },
+     {
+      "w": "pukki",
+      "p": "",
+      "base": "pukki",
+      "he": "Santa Claus"
+     },
+     {
+      "w": "tietää",
+      "p": ",",
+      "base": "tietää",
+      "he": "knows"
+     },
+     {
+      "w": "lahjakortti",
+      "p": "",
+      "base": "lahjakortti",
+      "he": "gift card"
+     },
+     {
+      "w": "normaliin",
+      "p": "",
+      "base": "Normal",
+      "he": "to Normal (illative)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "kinaan",
+      "p": "",
+      "base": "kina",
+      "he": "[unclear transcription] (illative)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "suurelta",
+      "p": ".",
+      "base": "suuri",
+      "he": "from big (ablative)"
+     }
+    ]
+   },
+   {
+    "start": 46.48,
+    "end": 47.58,
+    "fi": "Onnistuu.",
+    "he": "Managed.",
+    "std": "Onnistuu.",
+    "words": [
+     {
+      "w": "Onnistuu",
+      "p": ".",
+      "base": "onnistua",
+      "he": "succeeds / works out"
+     }
+    ]
+   },
+   {
+    "start": 52.24,
+    "end": 63.56,
+    "fi": "Eve toivoo palapeliä, koktailsetiä Color Wow Supernatural Dream Gold Juu, suikatta Ja vinöölejä",
+    "he": "Eve wishes for a puzzle, cocktail sets, Color Wow Supernatural Dream Gold, yeah, suikatta (sweatpants?) and vinyls",
+    "std": "Eve toivoo palapeliä, cocktail-settejä, Color Wow Supernatural Dream Gold, juu, suikkia ja vinyylejä.",
+    "words": [
+     {
+      "w": "Eve",
+      "p": "",
+      "base": "Eve",
+      "he": "Eve"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "wishes for (3rd person singular)"
+     },
+     {
+      "w": "palapeliä",
+      "p": ",",
+      "base": "palapeli",
+      "he": "puzzle (partitive)"
+     },
+     {
+      "w": "koktailsetiä",
+      "p": "",
+      "base": "koktailsetti",
+      "he": "cocktail sets (partitive plural)"
+     },
+     {
+      "w": "Color",
+      "p": "",
+      "base": "Color",
+      "he": "Color"
+     },
+     {
+      "w": "Wow",
+      "p": "",
+      "base": "Wow",
+      "he": "Wow"
+     },
+     {
+      "w": "Supernatural",
+      "p": "",
+      "base": "Supernatural",
+      "he": "Supernatural"
+     },
+     {
+      "w": "Dream",
+      "p": "",
+      "base": "Dream",
+      "he": "Dream"
+     },
+     {
+      "w": "Gold",
+      "p": "",
+      "base": "Gold",
+      "he": "Gold"
+     },
+     {
+      "w": "Juu",
+      "p": ",",
+      "base": "juu",
+      "he": "yeah"
+     },
+     {
+      "w": "suikatta",
+      "p": "",
+      "base": "suikka",
+      "he": "[unclear transcription] (partitive plural)"
+     },
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "vinöölejä",
+      "p": "",
+      "base": "vinyyli",
+      "he": "vinyls (plural partitive)"
+     }
+    ]
+   },
+   {
+    "start": 66.0,
+    "end": 68.76,
+    "fi": "Vinöölejä, mitä vinöölejä",
+    "he": "Vinyls, what vinyls?",
+    "std": "Vinyylejä, mitä vinyylejä?",
+    "words": [
+     {
+      "w": "Vinöölejä",
+      "p": ",",
+      "base": "vinyyli",
+      "he": "vinyls (plural partitive)"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive plural)"
+     },
+     {
+      "w": "vinöölejä",
+      "p": "",
+      "base": "vinyyli",
+      "he": "vinyls (plural partitive)"
+     }
+    ]
+   },
+   {
+    "start": 78.74,
+    "end": 81.54,
+    "fi": "No hei",
+    "he": "Well hello",
+    "std": "No hei.",
+    "words": [
+     {
+      "w": "No",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "hei",
+      "p": "",
+      "base": "hei",
+      "he": "hello"
+     }
+    ]
+   },
+   {
+    "start": 81.54,
+    "end": 91.8,
+    "fi": "Eli Nelsi tässä. Sellaista soittelin, kun Eve toivoo vinylejä, että muistatko mikään musiikkimaku oli, niin laitan bugille.",
+    "he": "So Nelsi here. I was calling about this, since Eve wishes for vinyls, that do you remember what her music taste was, so I'll put it to Bugi.",
+    "std": "Eli Nelsi tässä. Sellaista soittelin, kun Eve toivoo vinyylejä, että muistatko, mikä hänen musiikkimakunsa oli, niin laitan Bugille.",
+    "words": [
+     {
+      "w": "Eli",
+      "p": "",
+      "base": "eli",
+      "he": "so / meaning"
+     },
+     {
+      "w": "Nelsi",
+      "p": "",
+      "base": "Nelsi",
+      "he": "Nelsi"
+     },
+     {
+      "w": "tässä",
+      "p": ".",
+      "base": "tässä",
+      "he": "here"
+     },
+     {
+      "w": "Sellaista",
+      "p": "",
+      "base": "sellainen",
+      "he": "such a thing (partitive)"
+     },
+     {
+      "w": "soittelin",
+      "p": ",",
+      "base": "soitella",
+      "he": "was calling (1st person past)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when / since"
+     },
+     {
+      "w": "Eve",
+      "p": "",
+      "base": "Eve",
+      "he": "Eve"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "wishes for"
+     },
+     {
+      "w": "vinylejä",
+      "p": ",",
+      "base": "vinyyli",
+      "he": "vinyls (plural partitive)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "muistatko",
+      "p": "",
+      "base": "muistaa",
+      "he": "do you remember (2nd person singular)"
+     },
+     {
+      "w": "mikään",
+      "p": "",
+      "base": "mikään",
+      "he": "any / what kind of"
+     },
+     {
+      "w": "musiikkimaku",
+      "p": "",
+      "base": "musiikkimaku",
+      "he": "music taste"
+     },
+     {
+      "w": "oli",
+      "p": ",",
+      "base": "olla",
+      "he": "was (past tense)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "laitan",
+      "p": "",
+      "base": "laittaa",
+      "he": "I'll put (1st person singular)"
+     },
+     {
+      "w": "bugille",
+      "p": ".",
+      "base": "Bugi",
+      "he": "to Bugi (allative)"
+     }
+    ]
+   },
+   {
+    "start": 93.72,
+    "end": 100.0,
+    "fi": "Okei, joo, yes, kiitos. Moi moi.",
+    "he": "Okay, yeah, yes, thanks. Bye bye.",
+    "std": "Okei, joo, yes, kiitos. Moi moi.",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "joo",
+      "p": ",",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "yes",
+      "p": ",",
+      "base": "yes",
+      "he": "yes"
+     },
+     {
+      "w": "kiitos",
+      "p": ".",
+      "base": "kiitos",
+      "he": "thanks"
+     },
+     {
+      "w": "Moi",
+      "p": "",
+      "base": "moi",
+      "he": "bye"
+     },
+     {
+      "w": "moi",
+      "p": ".",
+      "base": "moi",
+      "he": "bye"
+     }
+    ]
+   },
+   {
+    "start": 103.86,
+    "end": 107.7,
+    "fi": "Okei, eli Eve toivoo vinylejä.",
+    "he": "Okay, so Eve wishes for vinyls.",
+    "std": "Okei, eli Eve toivoo vinyylejä.",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": "so"
+     },
+     {
+      "w": "Eve",
+      "p": "",
+      "base": "Eve",
+      "he": "Eve"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "wishes for"
+     },
+     {
+      "w": "vinylejä",
+      "p": ".",
+      "base": "vinyyli",
+      "he": "vinyls (plural partitive)"
+     }
+    ]
+   },
+   {
+    "start": 113.28,
+    "end": 114.68,
+    "fi": "loppukilletiedoksi",
+    "he": "[unclear transcription] final kill info",
+    "std": "Loppukillitiedoksi.",
+    "words": [
+     {
+      "w": "loppukilletiedoksi",
+      "p": "",
+      "base": "loppukillitieto",
+      "he": "final kill info (translative)"
+     }
+    ]
+   },
+   {
+    "start": 125.54,
+    "end": 134.84,
+    "fi": "Viola Almiina toivoo digikameraa, suoristusrautaa, syvää justpinnejä, jotkut pressoinkinneet, jamsteritarvikkeita",
+    "he": "Viola Almiina wishes for a digital camera, a straightener, deep justpins (tweezers?), some pressoinkinneet (?), Jamster accessories",
+    "std": "Viola Almiina toivoo digikameraa, suoristusrautaa, syviä justpinnejä, jotkut pressoinkinneet, Jamster-tarvikkeita.",
+    "words": [
+     {
+      "w": "Viola",
+      "p": "",
+      "base": "Viola",
+      "he": "Viola"
+     },
+     {
+      "w": "Almiina",
+      "p": "",
+      "base": "Almiina",
+      "he": "Almiina"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "wishes for"
+     },
+     {
+      "w": "digikameraa",
+      "p": ",",
+      "base": "digikamera",
+      "he": "digital camera (partitive)"
+     },
+     {
+      "w": "suoristusrautaa",
+      "p": ",",
+      "base": "suoristusrauta",
+      "he": "straightener (partitive)"
+     },
+     {
+      "w": "syvää",
+      "p": "",
+      "base": "syvä",
+      "he": "deep (partitive plural)"
+     },
+     {
+      "w": "justpinnejä",
+      "p": ",",
+      "base": "justpinni",
+      "he": "justpins (plural partitive)"
+     },
+     {
+      "w": "jotkut",
+      "p": "",
+      "base": "joku",
+      "he": "some (plural nominative)"
+     },
+     {
+      "w": "pressoinkinneet",
+      "p": ",",
+      "base": "pressoinkinne",
+      "he": "[unclear transcription] (plural nominative)"
+     },
+     {
+      "w": "jamsteritarvikkeita",
+      "p": "",
+      "base": "jamsteritarvike",
+      "he": "Jamster accessories (plural partitive)"
+     }
+    ]
+   },
+   {
+    "start": 136.2,
+    "end": 146.34,
+    "fi": "Ehkä voisi vilkaista hänen pinterästiä, tietäisitte millaiset pressuunkin, mitä tuli Ehkä mä kirjoitan sen virkkiin",
+    "he": "Maybe you could glance at her Pinterest, you'd know what kind of press (?), what came... Maybe I'll write it to Virkki",
+    "std": "Ehkä voisi vilkaista hänen Pinterestiään, tietäisitte, millaiset pressuunkin, mitä tuli... Ehkä mä kirjoitan sen Virkille.",
+    "words": [
+     {
+      "w": "Ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "maybe"
+     },
+     {
+      "w": "voisi",
+      "p": "",
+      "base": "voida",
+      "he": "could"
+     },
+     {
+      "w": "vilkaista",
+      "p": "",
+      "base": "vilkaista",
+      "he": "to glance"
+     },
+     {
+      "w": "hänen",
+      "p": "",
+      "base": "hän",
+      "he": "her (genitive)"
+     },
+     {
+      "w": "pinterästiä",
+      "p": ",",
+      "base": "pinterästi",
+      "he": "Pinterest (partitive)"
+     },
+     {
+      "w": "tietäisitte",
+      "p": "",
+      "base": "tietää",
+      "he": "you would know (plural conditional)"
+     },
+     {
+      "w": "millaiset",
+      "p": "",
+      "base": "millainen",
+      "he": "what kind of (plural nominative)"
+     },
+     {
+      "w": "pressuunkin",
+      "p": ",",
+      "base": "pressu",
+      "he": "to tarp (illative) + also too"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "tuli",
+      "p": "",
+      "base": "tulla",
+      "he": "came (past tense)"
+     },
+     {
+      "w": "Ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "maybe"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "kirjoitan",
+      "p": "",
+      "base": "kirjoittaa",
+      "he": "write (1st person singular)"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "it (accusative)"
+     },
+     {
+      "w": "virkkiin",
+      "p": "",
+      "base": "virkki",
+      "he": "to Virkki (allative)"
+     }
+    ]
+   },
+   {
+    "start": 148.22,
+    "end": 151.88,
+    "fi": "Johanan Almiinan pinterästi",
+    "he": "Johana Almiina's Pinterest",
+    "std": "Johan Almiinan Pinterest.",
+    "words": [
+     {
+      "w": "Johanan",
+      "p": "",
+      "base": "Johana",
+      "he": "Johana's (genitive)"
+     },
+     {
+      "w": "Almiinan",
+      "p": "",
+      "base": "Almiina",
+      "he": "Almiina's (genitive)"
+     },
+     {
+      "w": "pinterästi",
+      "p": "",
+      "base": "pinterästi",
+      "he": "Pinterest"
+     }
+    ]
+   },
+   {
+    "start": 153.44,
+    "end": 156.64,
+    "fi": "Pressuun Sehän on noin 50 euroa.",
+    "he": "For the tarp? It is about 50 euros.",
+    "std": "Pressuun? Sehän on noin 50 euroa.",
+    "words": [
+     {
+      "w": "Pressuun",
+      "p": "",
+      "base": "pressu",
+      "he": "tarp (illative)"
+     },
+     {
+      "w": "Sehän",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "noin",
+      "p": "",
+      "base": "noin",
+      "he": "about"
+     },
+     {
+      "w": "50",
+      "p": "",
+      "base": "50",
+      "he": "50"
+     },
+     {
+      "w": "euroa",
+      "p": ".",
+      "base": "euro",
+      "he": "euros (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 167.38,
+    "end": 176.72,
+    "fi": "Viljami toivoo frisbee, golfkiekkoa, rahaa, kuuden pleikka, viisi ohjaimen, paistinpanon ja festariliput.",
+    "he": "Viljami wishes for a frisbee, golf disc, money, a PS6, five controllers, a frying pan and festival tickets.",
+    "std": "Viljami toivoo frisbeegolfkiekkoa, rahaa, kuutosen pleikkarin, viisi ohjainta, paistinpannun ja festariliput.",
+    "words": [
+     {
+      "w": "Viljami",
+      "p": "",
+      "base": "Viljami",
+      "he": "Viljami"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "wishes for"
+     },
+     {
+      "w": "frisbee",
+      "p": ",",
+      "base": "frisbee",
+      "he": "frisbee"
+     },
+     {
+      "w": "golfkiekkoa",
+      "p": ",",
+      "base": "golfkiekko",
+      "he": "golf disc (partitive)"
+     },
+     {
+      "w": "rahaa",
+      "p": ",",
+      "base": "raha",
+      "he": "money (partitive)"
+     },
+     {
+      "w": "kuuden",
+      "p": "",
+      "base": "kuusi",
+      "he": "six (genitive)"
+     },
+     {
+      "w": "pleikka",
+      "p": ",",
+      "base": "pleikka",
+      "he": "PlayStation (genitive)"
+     },
+     {
+      "w": "viisi",
+      "p": "",
+      "base": "viisi",
+      "he": "five"
+     },
+     {
+      "w": "ohjaimen",
+      "p": ",",
+      "base": "ohjain",
+      "he": "controller (partitive)"
+     },
+     {
+      "w": "paistinpanon",
+      "p": "",
+      "base": "paistinpano",
+      "he": "frying pan (partitive) [typo in source]"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "festariliput",
+      "p": ".",
+      "base": "festarilippu",
+      "he": "festival tickets (plural accusative)"
+     }
+    ]
+   },
+   {
+    "start": 180.74,
+    "end": 184.76,
+    "fi": "Viljami, olisit voinut olla vähän spesifimpi, täytyy taas soittaa.",
+    "he": "Viljami, you could have been a bit more specific, I have to call again.",
+    "std": "Viljami, olisit voinut olla vähän spesifimpi, täytyy taas soittaa.",
+    "words": [
+     {
+      "w": "Viljami",
+      "p": ",",
+      "base": "Viljami",
+      "he": "Viljami"
+     },
+     {
+      "w": "olisit",
+      "p": "",
+      "base": "olla",
+      "he": "you could have been (conditional past)"
+     },
+     {
+      "w": "voinut",
+      "p": "",
+      "base": "voida",
+      "he": "could"
+     },
+     {
+      "w": "olla",
+      "p": "",
+      "base": "olla",
+      "he": "to be"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a little"
+     },
+     {
+      "w": "spesifimpi",
+      "p": ",",
+      "base": "spesifimpi",
+      "he": "more specific (nominative comparative)"
+     },
+     {
+      "w": "täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "taas",
+      "p": "",
+      "base": "taas",
+      "he": "again"
+     },
+     {
+      "w": "soittaa",
+      "p": ".",
+      "base": "soittaa",
+      "he": "to call"
+     }
+    ]
+   },
+   {
+    "start": 192.78,
+    "end": 199.54,
+    "fi": "No hei, taas tarkistelisin, kun Viljami toivoi festarilippuja, että mitkäköhän festarit on kyseessä.",
+    "he": "Well hello, I was checking again, since Viljami wished for festival tickets, that which festival might be in question.",
+    "std": "No hei, taas tarkistelisin, kun Viljami toivoi festarilippuja, että mitkäköhän festarit on kyseessä.",
+    "words": [
+     {
+      "w": "No",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "hei",
+      "p": ",",
+      "base": "hei",
+      "he": "hello"
+     },
+     {
+      "w": "taas",
+      "p": "",
+      "base": "taas",
+      "he": "again"
+     },
+     {
+      "w": "tarkistelisin",
+      "p": ",",
+      "base": "tarkistella",
+      "he": "would check (1st person conditional)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "since / when"
+     },
+     {
+      "w": "Viljami",
+      "p": "",
+      "base": "Viljami",
+      "he": "Viljami"
+     },
+     {
+      "w": "toivoi",
+      "p": "",
+      "base": "toivoa",
+      "he": "wished for (past tense)"
+     },
+     {
+      "w": "festarilippuja",
+      "p": ",",
+      "base": "festarilippu",
+      "he": "festival tickets (plural partitive)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mitkäköhän",
+      "p": "",
+      "base": "mikä",
+      "he": "which (plural nominative + particle)"
+     },
+     {
+      "w": "festarit",
+      "p": "",
+      "base": "festarit",
+      "he": "festivals (plural nominative)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "kyseessä",
+      "p": ".",
+      "base": "kyseessä",
+      "he": "in question (inessive)"
+     }
+    ]
+   },
+   {
+    "start": 199.6,
+    "end": 203.44,
+    "fi": "Onko Ruiss Rock Flow festarit, Block Fest, Weekend festarit?",
+    "he": "Are they Ruisrock, Flow Festival, Blockfest, Weekend Festival?",
+    "std": "Onko Ruisrock, Flow Festival, Blockfest, Weekend Festival?",
+    "words": [
+     {
+      "w": "Onko",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "Ruiss",
+      "p": "",
+      "base": "Ruiss",
+      "he": "Ruisrock"
+     },
+     {
+      "w": "Rock",
+      "p": "",
+      "base": "Rock",
+      "he": "Rock"
+     },
+     {
+      "w": "Flow",
+      "p": "",
+      "base": "Flow",
+      "he": "Flow"
+     },
+     {
+      "w": "festarit",
+      "p": ",",
+      "base": "festarit",
+      "he": "festivals (plural nominative)"
+     },
+     {
+      "w": "Block",
+      "p": "",
+      "base": "Block",
+      "he": "Block"
+     },
+     {
+      "w": "Fest",
+      "p": ",",
+      "base": "Fest",
+      "he": "Fest"
+     },
+     {
+      "w": "Weekend",
+      "p": "",
+      "base": "Weekend",
+      "he": "Weekend"
+     },
+     {
+      "w": "festarit",
+      "p": "?",
+      "base": "festarit",
+      "he": "festivals (plural nominative)"
+     }
+    ]
+   },
+   {
+    "start": 206.52,
+    "end": 211.16,
+    "fi": "Okei, okei, joo, joo, kiitos",
+    "he": "Okay, okay, yeah, yeah, thanks",
+    "std": "Okei, okei, joo, joo, kiitos.",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "joo",
+      "p": ",",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "joo",
+      "p": ",",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "kiitos",
+      "p": "",
+      "base": "kiitos",
+      "he": "thanks"
+     }
+    ]
+   },
+   {
+    "start": 214.88,
+    "end": 217.36,
+    "fi": "Voi viljami, viljami, viljami",
+    "he": "Oh Viljami, Viljami, Viljami",
+    "std": "Voi Viljami, Viljami, Viljami.",
+    "words": [
+     {
+      "w": "Voi",
+      "p": "",
+      "base": "voi",
+      "he": "oh"
+     },
+     {
+      "w": "viljami",
+      "p": ",",
+      "base": "viljami",
+      "he": "Viljami"
+     },
+     {
+      "w": "viljami",
+      "p": ",",
+      "base": "viljami",
+      "he": "Viljami"
+     },
+     {
+      "w": "viljami",
+      "p": "",
+      "base": "viljami",
+      "he": "Viljami"
+     }
+    ]
+   },
+   {
+    "start": 219.54,
+    "end": 221.3,
+    "fi": "Pestare, eli mut",
+    "he": "Festivals, meaning mu...",
+    "std": "Festarit, eli mu...",
+    "words": [
+     {
+      "w": "Pestare",
+      "p": ",",
+      "base": "pestare",
+      "he": "[unclear transcription] festivals"
+     },
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": "meaning"
+     },
+     {
+      "w": "mut",
+      "p": "",
+      "base": "mut",
+      "he": "[unclear transcription] but / me"
+     }
+    ]
+   },
+   {
+    "start": 231.12,
+    "end": 237.1,
+    "fi": "liina tuivoo suklaata kylpytakkia ja vaaleanpunoisia villasukkia onnistuu",
+    "he": "Liina wishes for chocolate, a bathrobe and pink wool socks, succeeds",
+    "std": "Liina toivoo suklaata, kylpytakkia ja vaaleanpunaisia villasukkia, onnistuu.",
+    "words": [
+     {
+      "w": "liina",
+      "p": "",
+      "base": "liina",
+      "he": "Liina"
+     },
+     {
+      "w": "tuivoo",
+      "p": "",
+      "base": "tuivoo",
+      "he": "wishes for (colloquial)"
+     },
+     {
+      "w": "suklaata",
+      "p": "",
+      "base": "suklaa",
+      "he": "chocolate (partitive)"
+     },
+     {
+      "w": "kylpytakkia",
+      "p": "",
+      "base": "kylpytakki",
+      "he": "bathrobe (partitive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "vaaleanpunoisia",
+      "p": "",
+      "base": "vaaleanpunainen",
+      "he": "pink (plural partitive)"
+     },
+     {
+      "w": "villasukkia",
+      "p": "",
+      "base": "villasukka",
+      "he": "wool socks (plural partitive)"
+     },
+     {
+      "w": "onnistuu",
+      "p": "",
+      "base": "onnistua",
+      "he": "succeeds"
+     }
+    ]
+   },
+   {
+    "start": 241.26,
+    "end": 244.06,
+    "fi": "ei tiedusteta",
+    "he": "not inquired",
+    "std": "ei tiedusteta.",
+    "words": [
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "tiedusteta",
+      "p": "",
+      "base": "tiedusttaa",
+      "he": "is inquired (passive present negative)"
+     }
+    ]
+   },
+   {
+    "start": 245.52,
+    "end": 253.08,
+    "fi": "Mikäs meillä on, Tiitu toivoo lämpöpeittoa Just Dance-peliä Switchille",
+    "he": "What do we have, Tiitu wishes for a heated blanket, Just Dance game for Switch",
+    "std": "Mikäs meillä on, Tiitu toivoo lämpöpeittoa, Just Dance -peliä Switchille.",
+    "words": [
+     {
+      "w": "Mikäs",
+      "p": "",
+      "base": "mikä",
+      "he": "what + particle"
+     },
+     {
+      "w": "meillä",
+      "p": "",
+      "base": "minä",
+      "he": "we (adessive + possessive suffix)"
+     },
+     {
+      "w": "on",
+      "p": ",",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "Tiitu",
+      "p": "",
+      "base": "Tiitu",
+      "he": "Tiitu"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "wishes for"
+     },
+     {
+      "w": "lämpöpeittoa",
+      "p": "",
+      "base": "lämpöpeitto",
+      "he": "heated blanket (partitive)"
+     },
+     {
+      "w": "Just",
+      "p": "",
+      "base": "Just",
+      "he": "Just"
+     },
+     {
+      "w": "Dance-peliä",
+      "p": "",
+      "base": "Dance-peli",
+      "he": "Dance game (partitive)"
+     },
+     {
+      "w": "Switchille",
+      "p": "",
+      "base": "Switch",
+      "he": "Switch (allative)"
+     }
+    ]
+   },
+   {
+    "start": 253.08,
+    "end": 259.74,
+    "fi": "Ehkä se on se uusin, Fazerin choklata, Pokemon B malliluajan lahjakorttia vaatekaupaan",
+    "he": "Maybe it is the newest, Fazer's chocolate, Pokémon B plush creator gift card to a clothing store",
+    "std": "Ehkä se on se uusin, Fazerin suklaata, Pokémon-pehmolelujen lahjakortti vaatekauppaan.",
+    "words": [
+     {
+      "w": "Ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "maybe"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "the"
+     },
+     {
+      "w": "uusin",
+      "p": ",",
+      "base": "uusin",
+      "he": "newest (nominative superlative)"
+     },
+     {
+      "w": "Fazerin",
+      "p": "",
+      "base": "Fazer",
+      "he": "Fazer's (genitive)"
+     },
+     {
+      "w": "choklata",
+      "p": ",",
+      "base": "choklata",
+      "he": "chocolate (colloquial/foreign partitive)"
+     },
+     {
+      "w": "Pokemon",
+      "p": "",
+      "base": "Pokemon",
+      "he": "Pokemon"
+     },
+     {
+      "w": "B",
+      "p": "",
+      "base": "B",
+      "he": "B"
+     },
+     {
+      "w": "malliluajan",
+      "p": "",
+      "base": "malliluaja",
+      "he": "[unclear transcription] creator"
+     },
+     {
+      "w": "lahjakorttia",
+      "p": "",
+      "base": "lahjakortti",
+      "he": "gift card (partitive)"
+     },
+     {
+      "w": "vaatekaupaan",
+      "p": "",
+      "base": "vaatekauppa",
+      "he": "to clothing store (illative)"
+     }
+    ]
+   },
+   {
+    "start": 266.76,
+    "end": 272.52,
+    "fi": "Eipäs soitetakaan noin täytyy etsiä sen luuri nostaa siitä",
+    "he": "Let's not call after all, must find her phone, pick it up from there",
+    "std": "Eipäs soitetakaan, noin, täytyy etsiä sen luuri, nostaa siitä.",
+    "words": [
+     {
+      "w": "Eipäs",
+      "p": "",
+      "base": "ei",
+      "he": "not (conditional + particle)"
+     },
+     {
+      "w": "soitetakaan",
+      "p": "",
+      "base": "soittaa",
+      "he": "let's call (passive conditional)"
+     },
+     {
+      "w": "noin",
+      "p": "",
+      "base": "noin",
+      "he": "like that"
+     },
+     {
+      "w": "täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "etsiä",
+      "p": "",
+      "base": "etsiä",
+      "he": "to find"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "her (genitive)"
+     },
+     {
+      "w": "luuri",
+      "p": "",
+      "base": "luuri",
+      "he": "phone"
+     },
+     {
+      "w": "nostaa",
+      "p": "",
+      "base": "nostaa",
+      "he": "to pick up"
+     },
+     {
+      "w": "siitä",
+      "p": "",
+      "base": "se",
+      "he": "from there (elative)"
+     }
+    ]
+   },
+   {
+    "start": 273.76,
+    "end": 283.12,
+    "fi": "aikainen aamuni joo Nilsi täällä jäi kun Tiitu toivoo pokemon pehmalalua niin muistatko yhtään mikä oli hänen suosikkipokemon?",
+    "he": "early my morning yeah Nilsi here left since Tiitu wishes for a Pokémon plushie, so do you remember at all what her favorite Pokémon was?",
+    "std": "aikainen aamuni, joo, Nelsi täällä, jäi, kun Tiitu toivoo Pokémon-pehmolelua, niin muistatko yhtään, mikä oli hänen suosikkipokemoninsa?",
+    "words": [
+     {
+      "w": "aikainen",
+      "p": "",
+      "base": "aikainen",
+      "he": "early"
+     },
+     {
+      "w": "aamuni",
+      "p": "",
+      "base": "aamu",
+      "he": "morning (genitive + possessive suffix)"
+     },
+     {
+      "w": "joo",
+      "p": "",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "Nilsi",
+      "p": "",
+      "base": "Nilsi",
+      "he": "Nelsi"
+     },
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "jäi",
+      "p": "",
+      "base": "jäädä",
+      "he": "left (past tense)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "since"
+     },
+     {
+      "w": "Tiitu",
+      "p": "",
+      "base": "Tiitu",
+      "he": "Tiitu"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "wishes for"
+     },
+     {
+      "w": "pokemon",
+      "p": "",
+      "base": "pokemon",
+      "he": "Pokémon"
+     },
+     {
+      "w": "pehmalalua",
+      "p": "",
+      "base": "pehmalalu",
+      "he": "plushie (partitive) [typo in source]"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "muistatko",
+      "p": "",
+      "base": "muistaa",
+      "he": "do you remember (2nd person singular)"
+     },
+     {
+      "w": "yhtään",
+      "p": "",
+      "base": "yhtään",
+      "he": "at all"
+     },
+     {
+      "w": "mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "what"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "hänen",
+      "p": "",
+      "base": "hän",
+      "he": "her (genitive)"
+     },
+     {
+      "w": "suosikkipokemon",
+      "p": "?",
+      "base": "suosikkipokemon",
+      "he": "favorite Pokémon"
+     }
+    ]
+   },
+   {
+    "start": 284.24,
+    "end": 288.98,
+    "fi": "okei ja sitten vielä voitais lähettää tiedustelujoukot",
+    "he": "okay and then we could still send reconnaissance troops",
+    "std": "Okei, ja sitten vielä voitaisiin lähettää tiedustelujoukot,",
+    "words": [
+     {
+      "w": "okei",
+      "p": "",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "still"
+     },
+     {
+      "w": "voitais",
+      "p": "",
+      "base": "voida",
+      "he": "could (passive conditional)"
+     },
+     {
+      "w": "lähettää",
+      "p": "",
+      "base": "lähettää",
+      "he": "to send"
+     },
+     {
+      "w": "tiedustelujoukot",
+      "p": "",
+      "base": "tiedustelujoukko",
+      "he": "reconnaissance troops (plural nominative)"
+     }
+    ]
+   },
+   {
+    "start": 290.22,
+    "end": 294.5,
+    "fi": "kun Olli toivoo tuolla ajokorttia vaatekauppaan niin",
+    "he": "when Olli wishes for a driver's license? to a clothing store, so",
+    "std": "kun Olli toivoo tuonne ajokorttia vaatekauppaan, niin",
+    "words": [
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "Olli",
+      "p": "",
+      "base": "Olli",
+      "he": "Olli"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoo",
+      "he": "wishes for"
+     },
+     {
+      "w": "tuolla",
+      "p": "",
+      "base": "tuolla",
+      "he": "there (adessive)"
+     },
+     {
+      "w": "ajokorttia",
+      "p": "",
+      "base": "ajokortti",
+      "he": "driver's license (partitive)"
+     },
+     {
+      "w": "vaatekauppaan",
+      "p": "",
+      "base": "vaatekauppa",
+      "he": "to clothing store (illative)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     }
+    ]
+   },
+   {
+    "start": 294.5,
+    "end": 306.02,
+    "fi": "Niin, että mikään vaatekampanjassa, millaisia vaatteita en yleensä käyttää, niin voitaisiin lähettää vielä tiedustelijat tuonne Tiitun luokse.",
+    "he": "So, that anything in the clothing campaign, what kind of clothes I don't usually wear, we could still send scouts there to Tiitu's place.",
+    "std": "Niin, että mikään vaatekampanjassa, millaisia vaatteita en yleensä käytä, niin voitaisiin lähettää vielä tiedustelijat tuonne Tiitun luokse.",
+    "words": [
+     {
+      "w": "Niin",
+      "p": ",",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mikään",
+      "p": "",
+      "base": "mikään",
+      "he": "anything"
+     },
+     {
+      "w": "vaatekampanjassa",
+      "p": ",",
+      "base": "vaatekampanja",
+      "he": "in the clothing campaign (inessive)"
+     },
+     {
+      "w": "millaisia",
+      "p": "",
+      "base": "millainen",
+      "he": "what kind of (plural)"
+     },
+     {
+      "w": "vaatteita",
+      "p": "",
+      "base": "vaate",
+      "he": "clothes (partitive)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "don't (1st person singular)"
+     },
+     {
+      "w": "yleensä",
+      "p": "",
+      "base": "yleensä",
+      "he": "usually"
+     },
+     {
+      "w": "käyttää",
+      "p": ",",
+      "base": "käyttää",
+      "he": "use"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "voitaisiin",
+      "p": "",
+      "base": "voida",
+      "he": "could be (passive conditional)"
+     },
+     {
+      "w": "lähettää",
+      "p": "",
+      "base": "lähettää",
+      "he": "send"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "still"
+     },
+     {
+      "w": "tiedustelijat",
+      "p": "",
+      "base": "tiedustelija",
+      "he": "scouts"
+     },
+     {
+      "w": "tuonne",
+      "p": "",
+      "base": "tuonne",
+      "he": "there"
+     },
+     {
+      "w": "Tiitun",
+      "p": "",
+      "base": "Tiitu",
+      "he": "Tiitu's (genitive)"
+     },
+     {
+      "w": "luokse",
+      "p": ".",
+      "base": "luokse",
+      "he": "to the place of"
+     }
+    ]
+   },
+   {
+    "start": 307.8,
+    "end": 308.98,
+    "fi": "Joo, kiitos.",
+    "he": "Yeah, thanks.",
+    "std": "Joo, kiitos.",
+    "words": [
+     {
+      "w": "Joo",
+      "p": ",",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "kiitos",
+      "p": ".",
+      "base": "kiitos",
+      "he": "thanks"
+     }
+    ]
+   },
+   {
+    "start": 310.26,
+    "end": 311.4,
+    "fi": "Okei.",
+    "he": "Okay.",
+    "std": "Okei.",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ".",
+      "base": "okei",
+      "he": "okay"
+     }
+    ]
+   },
+   {
+    "start": 315.18,
+    "end": 316.32,
+    "fi": "Juomatauko.",
+    "he": "Drink break.",
+    "std": "Juomatauko.",
+    "words": [
+     {
+      "w": "Juomatauko",
+      "p": ".",
+      "base": "juomatauko",
+      "he": "drink break"
+     }
+    ]
+   },
+   {
+    "start": 327.7,
+    "end": 332.22,
+    "fi": "ehkä ei vielä ole aikaa karttaan",
+    "he": "maybe it's not yet time for the map",
+    "std": "ehkä ei vielä ole aikaa karttaan",
+    "words": [
+     {
+      "w": "ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "maybe"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "yet"
+     },
+     {
+      "w": "ole",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "aikaa",
+      "p": "",
+      "base": "aika",
+      "he": "time (partitive)"
+     },
+     {
+      "w": "karttaan",
+      "p": "",
+      "base": "kartta",
+      "he": "to the map (illative)"
+     }
+    ]
+   },
+   {
+    "start": 332.22,
+    "end": 341.96,
+    "fi": "eli tiedustelijat on lähetetty Tiitun luokse vaatekauppaa",
+    "he": "meaning scouts have been sent to Tiitu's place to the clothing store",
+    "std": "eli tiedustelijat on lähetetty Tiitun luokse vaatekauppaan",
+    "words": [
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": "meaning"
+     },
+     {
+      "w": "tiedustelijat",
+      "p": "",
+      "base": "tiedustelija",
+      "he": "scouts"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has been"
+     },
+     {
+      "w": "lähetetty",
+      "p": "",
+      "base": "lähettää",
+      "he": "sent (passive past participle)"
+     },
+     {
+      "w": "Tiitun",
+      "p": "",
+      "base": "Tiitu",
+      "he": "Tiitu's (genitive)"
+     },
+     {
+      "w": "luokse",
+      "p": "",
+      "base": "luokse",
+      "he": "to the place of"
+     },
+     {
+      "w": "vaatekauppaa",
+      "p": "",
+      "base": "vaatekauppa",
+      "he": "to the clothing store (illative)"
+     }
+    ]
+   },
+   {
+    "start": 342.5,
+    "end": 345.14,
+    "fi": "ja se pokemon p-molelu oli tiedossa nyt",
+    "he": "and that pokemon plushie was known now",
+    "std": "ja se pokemon-pehmolelu oli tiedossa nyt",
+    "words": [
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "that"
+     },
+     {
+      "w": "pokemon",
+      "p": "",
+      "base": "pokemon",
+      "he": "pokemon"
+     },
+     {
+      "w": "p-molelu",
+      "p": "",
+      "base": "pehmolelu",
+      "he": "plushie"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "tiedossa",
+      "p": "",
+      "base": "tiedossa",
+      "he": "known (inessive)"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     }
+    ]
+   },
+   {
+    "start": 356.62,
+    "end": 364.1,
+    "fi": "Julia, aamutakki, suklaakonventit, pörsukat, pandora hela ja loop korvatulpat",
+    "he": "Julia, dressing gown, chocolate boxes, fuzzy socks, pandora charm and loop earplugs",
+    "std": "Julia, aamutakki, suklaakonvehdit, pörsukat, pandora-hela ja loop-korvatulpat",
+    "words": [
+     {
+      "w": "Julia",
+      "p": ",",
+      "base": "Julia",
+      "he": "Julia"
+     },
+     {
+      "w": "aamutakki",
+      "p": ",",
+      "base": "aamutakki",
+      "he": "dressing gown"
+     },
+     {
+      "w": "suklaakonventit",
+      "p": ",",
+      "base": "suklaakonvehti",
+      "he": "chocolate boxes (plural)"
+     },
+     {
+      "w": "pörsukat",
+      "p": ",",
+      "base": "pörsukka",
+      "he": "fuzzy socks (colloquial plural)"
+     },
+     {
+      "w": "pandora",
+      "p": "",
+      "base": "Pandora",
+      "he": "Pandora"
+     },
+     {
+      "w": "hela",
+      "p": "",
+      "base": "hela",
+      "he": "charm"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "loop",
+      "p": "",
+      "base": "loop",
+      "he": "loop"
+     },
+     {
+      "w": "korvatulpat",
+      "p": "",
+      "base": "korvatulppa",
+      "he": "earplugs (plural)"
+     }
+    ]
+   },
+   {
+    "start": 364.1,
+    "end": 373.98,
+    "fi": "loop korvatulpat, ne on ne uudet mitä nykynuorisu käyttää sellaisia design korvatulppia pandora hela",
+    "he": "loop earplugs, those are the new ones that youth nowadays use, such design earplugs, pandora charm",
+    "std": "loop-korvatulpat, ne on ne uudet mitä nykynuoriso käyttää, sellaisia design-korvatulppia, pandora-hela",
+    "words": [
+     {
+      "w": "loop",
+      "p": "",
+      "base": "loop",
+      "he": "loop"
+     },
+     {
+      "w": "korvatulpat",
+      "p": ",",
+      "base": "korvatulppa",
+      "he": "earplugs (plural)"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "se",
+      "he": "those"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "are"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "se",
+      "he": "those"
+     },
+     {
+      "w": "uudet",
+      "p": "",
+      "base": "uusi",
+      "he": "new ones (plural)"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "nykynuorisu",
+      "p": "",
+      "base": "nykynuoriso",
+      "he": "youth nowadays"
+     },
+     {
+      "w": "käyttää",
+      "p": "",
+      "base": "käyttää",
+      "he": "use"
+     },
+     {
+      "w": "sellaisia",
+      "p": "",
+      "base": "sellainen",
+      "he": "such (partitive plural)"
+     },
+     {
+      "w": "design",
+      "p": "",
+      "base": "design",
+      "he": "design"
+     },
+     {
+      "w": "korvatulppia",
+      "p": "",
+      "base": "korvatulppa",
+      "he": "earplugs (partitive plural)"
+     },
+     {
+      "w": "pandora",
+      "p": "",
+      "base": "Pandora",
+      "he": "Pandora"
+     },
+     {
+      "w": "hela",
+      "p": "",
+      "base": "hela",
+      "he": "charm"
+     }
+    ]
+   },
+   {
+    "start": 376.54,
+    "end": 380.8,
+    "fi": "se on siihen rannekoruun, mutta minkäkään laista on toi vaan",
+    "he": "it is for that bracelet, but whatever kind that is just",
+    "std": "se on siihen rannekoruun, mutta minkäänlaista on toi vaan",
+    "words": [
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "siihen",
+      "p": "",
+      "base": "se",
+      "he": "to that (illative)"
+     },
+     {
+      "w": "rannekoruun",
+      "p": ",",
+      "base": "rannekoru",
+      "he": "to the bracelet (illative)"
+     },
+     {
+      "w": "mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "minkäkään",
+      "p": "",
+      "base": "minkäänlainen",
+      "he": "any kind of (partitive)"
+     },
+     {
+      "w": "laista",
+      "p": "",
+      "base": "laatu",
+      "he": "kind (partitive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial)"
+     },
+     {
+      "w": "vaan",
+      "p": "",
+      "base": "vaan",
+      "he": "just"
+     }
+    ]
+   },
+   {
+    "start": 382.04,
+    "end": 386.36,
+    "fi": "Täytyy lähettää taas tiedustelijoita, että mitä häneltä löytyy.",
+    "he": "We need to send scouts again to see what can be found from her.",
+    "std": "Täytyy lähettää taas tiedustelijoita, että mitä häneltä löytyy.",
+    "words": [
+     {
+      "w": "Täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "lähettää",
+      "p": "",
+      "base": "lähettää",
+      "he": "send"
+     },
+     {
+      "w": "taas",
+      "p": "",
+      "base": "taas",
+      "he": "again"
+     },
+     {
+      "w": "tiedustelijoita",
+      "p": ",",
+      "base": "tiedustelija",
+      "he": "scouts (partitive plural)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "häneltä",
+      "p": "",
+      "base": "hän",
+      "he": "from her (ablative)"
+     },
+     {
+      "w": "löytyy",
+      "p": ".",
+      "base": "löytyä",
+      "he": "is found"
+     }
+    ]
+   },
+   {
+    "start": 386.82,
+    "end": 388.9,
+    "fi": "Onneksi Pukilla on helppo pohja.",
+    "he": "Luckily Pukki has an easy foundation.",
+    "std": "Onneksi Pukilla on helppo pohja.",
+    "words": [
+     {
+      "w": "Onneksi",
+      "p": "",
+      "base": "onneksi",
+      "he": "luckily"
+     },
+     {
+      "w": "Pukilla",
+      "p": "",
+      "base": "Pukki",
+      "he": "Pukki (adessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has"
+     },
+     {
+      "w": "helppo",
+      "p": "",
+      "base": "helppo",
+      "he": "easy"
+     },
+     {
+      "w": "pohja",
+      "p": ".",
+      "base": "pohja",
+      "he": "foundation"
+     }
+    ]
+   },
+   {
+    "start": 390.76,
+    "end": 392.64,
+    "fi": "Tiedustelijoukkoihin täytyy nyt soittaa.",
+    "he": "Must call the scout troops now.",
+    "std": "Tiedustelijoukkoihin täytyy nyt soittaa.",
+    "words": [
+     {
+      "w": "Tiedustelijoukkoihin",
+      "p": "",
+      "base": "tiedustelijoukko",
+      "he": "to the scout troops (illative plural)"
+     },
+     {
+      "w": "täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "soittaa",
+      "p": ".",
+      "base": "soittaa",
+      "he": "call"
+     }
+    ]
+   },
+   {
+    "start": 395.02,
+    "end": 398.22,
+    "fi": "Nelsi täällä. Tiedustelijoukkoja kyselisin tuonne.",
+    "he": "Nelsi here. I'd ask about scout troops there.",
+    "std": "Nelsi täällä. Tiedustelijoukkoja kyselisin tuonne.",
+    "words": [
+     {
+      "w": "Nelsi",
+      "p": "",
+      "base": "Nelsi",
+      "he": "Nelsi"
+     },
+     {
+      "w": "täällä",
+      "p": ".",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "Tiedustelijoukkoja",
+      "p": "",
+      "base": "tiedustelijoukko",
+      "he": "scout troops (partitive plural)"
+     },
+     {
+      "w": "kyselisin",
+      "p": "",
+      "base": "kysellä",
+      "he": "would ask (conditional)"
+     },
+     {
+      "w": "tuonne",
+      "p": ".",
+      "base": "tuonne",
+      "he": "there"
+     }
+    ]
+   },
+   {
+    "start": 398.38,
+    "end": 403.42,
+    "fi": "Julian tykö. Pandoran uutta helaa.",
+    "he": "To Julia's place. Pandora's new charm.",
+    "std": "Julian tykö. Pandoran uutta helaa.",
+    "words": [
+     {
+      "w": "Julian",
+      "p": "",
+      "base": "Julia",
+      "he": "Julia's (genitive)"
+     },
+     {
+      "w": "tykö",
+      "p": ".",
+      "base": "tykö",
+      "he": "to the place of"
+     },
+     {
+      "w": "Pandoran",
+      "p": "",
+      "base": "Pandora",
+      "he": "Pandora's (genitive)"
+     },
+     {
+      "w": "uutta",
+      "p": "",
+      "base": "uusi",
+      "he": "new (partitive)"
+     },
+     {
+      "w": "helaa",
+      "p": ".",
+      "base": "hela",
+      "he": "charm (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 403.58,
+    "end": 408.6,
+    "fi": "Niihin täytyy käydä vähän kurkkimassa, että mitä häneltä löytyy siitä.",
+    "he": "We need to go peek a little bit into them to see what can be found from her.",
+    "std": "Niihin täytyy käydä vähän kurkkimassa, että mitä häneltä löytyy siitä.",
+    "words": [
+     {
+      "w": "Niihin",
+      "p": "",
+      "base": "se",
+      "he": "into them (illative plural)"
+     },
+     {
+      "w": "täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "käydä",
+      "p": "",
+      "base": "käydä",
+      "he": "go"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a little"
+     },
+     {
+      "w": "kurkkimassa",
+      "p": ",",
+      "base": "kurkkia",
+      "he": "peeking (inessive plural of 3rd infinitive)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "häneltä",
+      "p": "",
+      "base": "hän",
+      "he": "from her (ablative)"
+     },
+     {
+      "w": "löytyy",
+      "p": "",
+      "base": "löytyy",
+      "he": "is found"
+     },
+     {
+      "w": "siitä",
+      "p": ".",
+      "base": "se",
+      "he": "from it (elative)"
+     }
+    ]
+   },
+   {
+    "start": 408.6,
+    "end": 417.88,
+    "fi": "kiitos, ettei vahingossa pukki sitten anna samaa joo, kiitos",
+    "he": "thanks, so that pukki doesn't accidentally give the same one, yeah, thanks",
+    "std": "kiitos, ettei vahingossa pukki sitten anna samaa, joo, kiitos",
+    "words": [
+     {
+      "w": "kiitos",
+      "p": ",",
+      "base": "kiitos",
+      "he": "thanks"
+     },
+     {
+      "w": "ettei",
+      "p": "",
+      "base": "että",
+      "he": "that not"
+     },
+     {
+      "w": "vahingossa",
+      "p": "",
+      "base": "vahingossa",
+      "he": "accidentally (inessive)"
+     },
+     {
+      "w": "pukki",
+      "p": "",
+      "base": "pukki",
+      "he": "pukki"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "anna",
+      "p": "",
+      "base": "antaa",
+      "he": "give"
+     },
+     {
+      "w": "samaa",
+      "p": "",
+      "base": "sama",
+      "he": "same (partitive)"
+     },
+     {
+      "w": "joo",
+      "p": ",",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "kiitos",
+      "p": "",
+      "base": "kiitos",
+      "he": "thanks"
+     }
+    ]
+   },
+   {
+    "start": 420.8,
+    "end": 423.82,
+    "fi": "eli Julia ja Pandora",
+    "he": "meaning Julia and Pandora",
+    "std": "eli Julia ja Pandora",
+    "words": [
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": "meaning"
+     },
+     {
+      "w": "Julia",
+      "p": "",
+      "base": "Julia",
+      "he": "Julia"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "Pandora",
+      "p": "",
+      "base": "Pandora",
+      "he": "Pandora"
+     }
+    ]
+   },
+   {
+    "start": 425.68,
+    "end": 435.62,
+    "fi": "herra tiedustelu tiedustelu, tiedustelujoukot lähtee heti matkaan se on hyvä juttu, niin kerkeää vielä juuri",
+    "he": "Mr. reconnaissance reconnaissance, scout troops leaving on the way right away, that's a good thing, so they'll make it just in time",
+    "std": "herra tiedustelu tiedustelu, tiedustelujoukot lähtee heti matkaan, se on hyvä juttu, niin kerkeää vielä juuri",
+    "words": [
+     {
+      "w": "herra",
+      "p": "",
+      "base": "herra",
+      "he": "mr."
+     },
+     {
+      "w": "tiedustelu",
+      "p": "",
+      "base": "tiedustelu",
+      "he": "reconnaissance"
+     },
+     {
+      "w": "tiedustelu",
+      "p": ",",
+      "base": "tiedustelu",
+      "he": "reconnaissance"
+     },
+     {
+      "w": "tiedustelujoukot",
+      "p": "",
+      "base": "tiedustelujoukot",
+      "he": "scout troops"
+     },
+     {
+      "w": "lähtee",
+      "p": "",
+      "base": "lähteä",
+      "he": "leave"
+     },
+     {
+      "w": "heti",
+      "p": "",
+      "base": "heti",
+      "he": "right away"
+     },
+     {
+      "w": "matkaan",
+      "p": "",
+      "base": "matka",
+      "he": "on the way (illative)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "hyvä",
+      "p": "",
+      "base": "hyvä",
+      "he": "good"
+     },
+     {
+      "w": "juttu",
+      "p": ",",
+      "base": "juttu",
+      "he": "thing"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "kerkeää",
+      "p": "",
+      "base": "keretä",
+      "he": "make it in time"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "still"
+     },
+     {
+      "w": "juuri",
+      "p": "",
+      "base": "juuri",
+      "he": "just"
+     }
+    ]
+   },
+   {
+    "start": 435.62,
+    "end": 437.46,
+    "fi": "Tervetuloa kun katsoit tämän oikein yhden",
+    "he": "[unclear transcription] Welcome when you watched this really one",
+    "std": "Tervetuloa kun katsoit tämän oikein yhden",
+    "words": [
+     {
+      "w": "Tervetuloa",
+      "p": "",
+      "base": "tervetuloa",
+      "he": "welcome"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "katsoit",
+      "p": "",
+      "base": "katsoa",
+      "he": "watched (2nd person singular past)"
+     },
+     {
+      "w": "tämän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive)"
+     },
+     {
+      "w": "oikein",
+      "p": "",
+      "base": "oikein",
+      "he": "really"
+     },
+     {
+      "w": "yhden",
+      "p": "",
+      "base": "yksi",
+      "he": "one (genitive)"
+     }
+    ]
+   },
+   {
+    "start": 443.14,
+    "end": 453.88,
+    "fi": "Linda vai Olivia Huppari Satu naisten aaltojen teoryökirja Nokkolava Lumene CC-voide ja vilkasukat",
+    "he": "Linda or Olivia Hoodie Satu women's waves theory book Nettle bulb Lumene CC cream and fuzzy socks",
+    "std": "Linda vai Olivia, huppari, Satu, naisten aaltojen teoriakirja, nokkoslava, Lumene CC-voide ja villasukat",
+    "words": [
+     {
+      "w": "Linda",
+      "p": "",
+      "base": "Linda",
+      "he": "Linda"
+     },
+     {
+      "w": "vai",
+      "p": "",
+      "base": "vai",
+      "he": "or"
+     },
+     {
+      "w": "Olivia",
+      "p": "",
+      "base": "Olivia",
+      "he": "Olivia"
+     },
+     {
+      "w": "Huppari",
+      "p": "",
+      "base": "huppari",
+      "he": "hoodie"
+     },
+     {
+      "w": "Satu",
+      "p": "",
+      "base": "Satu",
+      "he": "Satu"
+     },
+     {
+      "w": "naisten",
+      "p": "",
+      "base": "nainen",
+      "he": "women's (plural genitive)"
+     },
+     {
+      "w": "aaltojen",
+      "p": "",
+      "base": "aalto",
+      "he": "of waves (plural genitive)"
+     },
+     {
+      "w": "teoryökirja",
+      "p": "",
+      "base": "teoriakirja",
+      "he": "theory book"
+     },
+     {
+      "w": "Nokkolava",
+      "p": "",
+      "base": "nokkoslava",
+      "he": "nettle bulb (actually pallet/crate of nettle drinks)"
+     },
+     {
+      "w": "Lumene",
+      "p": "",
+      "base": "Lumene",
+      "he": "Lumene"
+     },
+     {
+      "w": "CC-voide",
+      "p": "",
+      "base": "CC-voide",
+      "he": "CC cream"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "vilkasukat",
+      "p": "",
+      "base": "villasukka",
+      "he": "fuzzy socks (plural)"
+     }
+    ]
+   },
+   {
+    "start": 453.88,
+    "end": 457.88,
+    "fi": "Nokkolava Onko tämä tätä energiaa johtamissa?",
+    "he": "Nettle bulb Is this this energy conducting?",
+    "std": "Nokkoslava. Onko tämä tätä energiajuomaa?",
+    "words": [
+     {
+      "w": "Nokkolava",
+      "p": "",
+      "base": "nokkoslava",
+      "he": "nettle bulb"
+     },
+     {
+      "w": "Onko",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "tätä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (partitive)"
+     },
+     {
+      "w": "energiaa",
+      "p": "",
+      "base": "energia",
+      "he": "energy (partitive)"
+     },
+     {
+      "w": "johtamissa",
+      "p": "?",
+      "base": "johtaminen",
+      "he": "conducting (inessive plural)"
+     }
+    ]
+   },
+   {
+    "start": 458.06,
+    "end": 463.46,
+    "fi": "Todella paljon Mutta mitäs makua siitä on saatavilla?",
+    "he": "Really much But what flavor is available from it?",
+    "std": "Todella paljon. Mutta mitäs makua siitä on saatavilla?",
+    "words": [
+     {
+      "w": "Todella",
+      "p": "",
+      "base": "todella",
+      "he": "really"
+     },
+     {
+      "w": "paljon",
+      "p": "",
+      "base": "paljon",
+      "he": "much"
+     },
+     {
+      "w": "Mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "mitäs",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive with enclitic)"
+     },
+     {
+      "w": "makua",
+      "p": "",
+      "base": "maku",
+      "he": "flavor (partitive)"
+     },
+     {
+      "w": "siitä",
+      "p": "",
+      "base": "se",
+      "he": "from it (elative)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "saatavilla",
+      "p": "?",
+      "base": "saatavilla",
+      "he": "available"
+     }
+    ]
+   },
+   {
+    "start": 468.76,
+    "end": 471.5,
+    "fi": "No hei, onko respossa?",
+    "he": "Well hi, is at the reception?",
+    "std": "No hei, onko respossa?",
+    "words": [
+     {
+      "w": "No",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "hei",
+      "p": ",",
+      "base": "hei",
+      "he": "hi"
+     },
+     {
+      "w": "onko",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "respossa",
+      "p": "?",
+      "base": "respa",
+      "he": "at the reception (inessive)"
+     }
+    ]
+   },
+   {
+    "start": 471.64,
+    "end": 484.36,
+    "fi": "Joo, sellaista kyselisin, kun Linta toivoi nokkoenergiajuomalavaa, niin mikäs on hänen lempimakuu, jos katot sieltä tiedostoista?",
+    "he": "Yeah, I'd ask about such, since Linda hoped for a nettle energy drink pallet, so what is her favorite flavor, if you look from the files there?",
+    "std": "Joo, sellaista kyselisin, kun Linda toivoi nokkaenergiajuomalavaa, niin mikäs on hänen lempimaku, jos katot sieltä tiedostoista?",
+    "words": [
+     {
+      "w": "Joo",
+      "p": ",",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "sellaista",
+      "p": "",
+      "base": "sellainen",
+      "he": "such (partitive)"
+     },
+     {
+      "w": "kyselisin",
+      "p": ",",
+      "base": "kysellä",
+      "he": "would ask (conditional)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "since"
+     },
+     {
+      "w": "Linta",
+      "p": "",
+      "base": "Linda",
+      "he": "Linda"
+     },
+     {
+      "w": "toivoi",
+      "p": "",
+      "base": "toivoa",
+      "he": "hoped (past)"
+     },
+     {
+      "w": "nokkoenergiajuomalavaa",
+      "p": ",",
+      "base": "nokkoenergiajuomalava",
+      "he": "nettle energy drink pallet"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "mikäs",
+      "p": "",
+      "base": "mikä",
+      "he": "what (with enclitic)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "hänen",
+      "p": "",
+      "base": "hän",
+      "he": "her (genitive)"
+     },
+     {
+      "w": "lempimakuu",
+      "p": ",",
+      "base": "lempimaku",
+      "he": "favorite flavor"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "katot",
+      "p": "",
+      "base": "katsoa",
+      "he": "look (colloquial)"
+     },
+     {
+      "w": "sieltä",
+      "p": "",
+      "base": "sieltä",
+      "he": "from there"
+     },
+     {
+      "w": "tiedostoista",
+      "p": "?",
+      "base": "tiedosto",
+      "he": "from files (elative plural)"
+     }
+    ]
+   },
+   {
+    "start": 487.14,
+    "end": 489.7,
+    "fi": "Okei, laitamme ne pukille, kiitos.",
+    "he": "Okay, we'll put them to pukki, thanks.",
+    "std": "Okei, laitamme ne pukille, kiitos.",
+    "words": [
+     {
+      "w": "Okei",
+      "p": ",",
+      "base": "okei",
+      "he": "okay"
+     },
+     {
+      "w": "laitamme",
+      "p": "",
+      "base": "laittaa",
+      "he": "we put"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "se",
+      "he": "them"
+     },
+     {
+      "w": "pukille",
+      "p": ",",
+      "base": "pukki",
+      "he": "to pukki (allative)"
+     },
+     {
+      "w": "kiitos",
+      "p": ".",
+      "base": "kiitos",
+      "he": "thanks"
+     }
+    ]
+   },
+   {
+    "start": 502.08,
+    "end": 504.96,
+    "fi": "Kukas meillä on täällä seuraavaa?",
+    "he": "Who do we have here next?",
+    "std": "Kukas meillä on täällä seuraavana?",
+    "words": [
+     {
+      "w": "Kukas",
+      "p": "",
+      "base": "kuka",
+      "he": "who (with enclitic)"
+     },
+     {
+      "w": "meillä",
+      "p": "",
+      "base": "minä",
+      "he": "we (adessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "seuraavaa",
+      "p": "?",
+      "base": "seuraava",
+      "he": "next (essive)"
+     }
+    ]
+   },
+   {
+    "start": 510.54,
+    "end": 512.26,
+    "fi": "Minulta sinulle.",
+    "he": "From me to you.",
+    "std": "Minulta sinulle.",
+    "words": [
+     {
+      "w": "Minulta",
+      "p": "",
+      "base": "minä",
+      "he": "from me (ablative)"
+     },
+     {
+      "w": "sinulle",
+      "p": ".",
+      "base": "sinä",
+      "he": "to you (allative)"
+     }
+    ]
+   },
+   {
+    "start": 513.08,
+    "end": 514.12,
+    "fi": "Minulle.",
+    "he": "To me.",
+    "std": "Minulle.",
+    "words": [
+     {
+      "w": "Minulle",
+      "p": ".",
+      "base": "minä",
+      "he": "to me (allative)"
+     }
+    ]
+   },
+   {
+    "start": 516.82,
+    "end": 525.84,
+    "fi": "Jokaiselle rauhallisen joulun ja turvallisen uuden vuoden vieton, ensi vuodelle hyviä, näkemisen arvoisia arjen hetkiä.",
+    "he": "To everyone a peaceful Christmas and a safe new year celebration, good, worth seeing moments of everyday life for the next year.",
+    "std": "Jokaiselle rauhallista joulua ja turvallista uuden vuoden viettoa, ensi vuodelle hyviä, näkemisen arvoisia arjen hetkiä.",
+    "words": [
+     {
+      "w": "Jokaiselle",
+      "p": "",
+      "base": "jokainen",
+      "he": "to everyone (allative)"
+     },
+     {
+      "w": "rauhallisen",
+      "p": "",
+      "base": "rauhallinen",
+      "he": "peaceful (genitive)"
+     },
+     {
+      "w": "joulun",
+      "p": "",
+      "base": "joulu",
+      "he": "Christmas (genitive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "turvallisen",
+      "p": "",
+      "base": "turvallinen",
+      "he": "safe (genitive)"
+     },
+     {
+      "w": "uuden",
+      "p": "",
+      "base": "uusi",
+      "he": "new (genitive)"
+     },
+     {
+      "w": "vuoden",
+      "p": "",
+      "base": "vuosi",
+      "he": "year (genitive)"
+     },
+     {
+      "w": "vieton",
+      "p": ",",
+      "base": "vietto",
+      "he": "celebration (partitive)"
+     },
+     {
+      "w": "ensi",
+      "p": "",
+      "base": "ensi",
+      "he": "next"
+     },
+     {
+      "w": "vuodelle",
+      "p": "",
+      "base": "vuosi",
+      "he": "for year (allative)"
+     },
+     {
+      "w": "hyviä",
+      "p": ",",
+      "base": "hyvä",
+      "he": "good (plural)"
+     },
+     {
+      "w": "näkemisen",
+      "p": "",
+      "base": "näkeminen",
+      "he": "seeing (genitive)"
+     },
+     {
+      "w": "arvoisia",
+      "p": "",
+      "base": "arvoinen",
+      "he": "worth (plural)"
+     },
+     {
+      "w": "arjen",
+      "p": "",
+      "base": "arki",
+      "he": "of everyday life (genitive)"
+     },
+     {
+      "w": "hetkiä",
+      "p": ".",
+      "base": "hetki",
+      "he": "moments (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 529.1,
+    "end": 535.8,
+    "fi": "Oi, että ihanaa, että tullekin toivotetaan rauhallista joulua.",
+    "he": "Oh, how lovely, that we also wish each other a peaceful Christmas.",
+    "std": "Oi, että ihanaa, että toisillemmekin toivotetaan rauhallista joulua.",
+    "words": [
+     {
+      "w": "Oi",
+      "p": ",",
+      "base": "oi",
+      "he": "oh"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "ihanaa",
+      "p": ",",
+      "base": "ihana",
+      "he": "lovely (partitive singular)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "tullekin",
+      "p": "",
+      "base": "tulla",
+      "he": "[unclear] (colloquial)"
+     },
+     {
+      "w": "toivotetaan",
+      "p": "",
+      "base": "toivottaa",
+      "he": "is wished (passive)"
+     },
+     {
+      "w": "rauhallista",
+      "p": "",
+      "base": "rauhallinen",
+      "he": "peaceful (partitive singular)"
+     },
+     {
+      "w": "joulua",
+      "p": ".",
+      "base": "joulu",
+      "he": "Christmas (partitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 535.8,
+    "end": 540.72,
+    "fi": "Ja kaikille tämä toisiampa kehystää.",
+    "he": "And this frames everyone for each other.",
+    "std": "Ja kaikille tämä toisillemme kehystää.",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "kaikille",
+      "p": "",
+      "base": "kaikki",
+      "he": "to everyone (all, plural allative)"
+     },
+     {
+      "w": "tämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "toisiampa",
+      "p": "",
+      "base": "toinen",
+      "he": "[unclear] (to each other, colloquial)"
+     },
+     {
+      "w": "kehystää",
+      "p": ".",
+      "base": "kehystää",
+      "he": "frames"
+     }
+    ]
+   },
+   {
+    "start": 544.54,
+    "end": 547.12,
+    "fi": "tulipas tästä lämmin olo",
+    "he": "this felt so warm",
+    "std": "tulipas tästä lämmin olo",
+    "words": [
+     {
+      "w": "tulipas",
+      "p": "",
+      "base": "tulla",
+      "he": "it became (-pas suffix)"
+     },
+     {
+      "w": "tästä",
+      "p": "",
+      "base": "tämä",
+      "he": "from this (elative singular)"
+     },
+     {
+      "w": "lämmin",
+      "p": "",
+      "base": "lämmin",
+      "he": "warm"
+     },
+     {
+      "w": "olo",
+      "p": "",
+      "base": "olo",
+      "he": "feeling"
+     }
+    ]
+   },
+   {
+    "start": 550.04,
+    "end": 553.06,
+    "fi": "laitan sen taskuun muistoksi",
+    "he": "I'll put it in my pocket as a memory",
+    "std": "laitan sen taskuun muistoksi",
+    "words": [
+     {
+      "w": "laitan",
+      "p": "",
+      "base": "laittaa",
+      "he": "I put"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "it (genitive singular/accusative)"
+     },
+     {
+      "w": "taskuun",
+      "p": "",
+      "base": "tasku",
+      "he": "into pocket (illative singular)"
+     },
+     {
+      "w": "muistoksi",
+      "p": "",
+      "base": "muisto",
+      "he": "as a memory (translative singular)"
+     }
+    ]
+   },
+   {
+    "start": 557.9,
+    "end": 563.22,
+    "fi": "ekavelähettäjä kuitenkin ansaitsee myös itse rauhallisen joulun",
+    "he": "the original sender however also deserves a peaceful Christmas themselves",
+    "std": "alkuperäinen lähettäjä kuitenkin ansaitsee myös itse rauhallisen joulun",
+    "words": [
+     {
+      "w": "ekavelähettäjä",
+      "p": "",
+      "base": "eka",
+      "he": "[unclear] (first/original, colloquial)"
+     },
+     {
+      "w": "kuitenkin",
+      "p": "",
+      "base": "kuitenkin",
+      "he": "however"
+     },
+     {
+      "w": "ansaitsee",
+      "p": "",
+      "base": "ansaita",
+      "he": "deserves"
+     },
+     {
+      "w": "myös",
+      "p": "",
+      "base": "myös",
+      "he": "also"
+     },
+     {
+      "w": "itse",
+      "p": "",
+      "base": "itse",
+      "he": "themselves"
+     },
+     {
+      "w": "rauhallisen",
+      "p": "",
+      "base": "rauhallinen",
+      "he": "peaceful (genitive singular)"
+     },
+     {
+      "w": "joulun",
+      "p": "",
+      "base": "joulu",
+      "he": "Christmas (genitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 568.06,
+    "end": 578.5,
+    "fi": "täällä on seuraavana jultsku ulkoilutakki kikureiluvaatteita Logic Pro Soft Vocal Harmonizer",
+    "he": "here is next a Jultsku outdoor jacket, equipment clothing, Logic Pro Soft Vocal Harmonizer",
+    "std": "täällä on seuraavana jultsku-ulkoilutakki, ulkoiluvaatteita, Logic Pro Soft Vocal Harmonizer",
+    "words": [
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "seuraavana",
+      "p": "",
+      "base": "seuraava",
+      "he": "next (essive singular)"
+     },
+     {
+      "w": "jultsku",
+      "p": "",
+      "base": "jultsku",
+      "he": "Jultsku (proper noun)"
+     },
+     {
+      "w": "ulkoilutakki",
+      "p": "",
+      "base": "ulkoilutakki",
+      "he": "outdoor jacket"
+     },
+     {
+      "w": "kikureiluvaatteita",
+      "p": "",
+      "base": "kikureiluvaatteita",
+      "he": "[unclear] (equipment clothing, partitive plural)"
+     },
+     {
+      "w": "Logic",
+      "p": "",
+      "base": "Logic",
+      "he": "Logic"
+     },
+     {
+      "w": "Pro",
+      "p": "",
+      "base": "Pro",
+      "he": "Pro"
+     },
+     {
+      "w": "Soft",
+      "p": "",
+      "base": "Soft",
+      "he": "Soft"
+     },
+     {
+      "w": "Vocal",
+      "p": "",
+      "base": "Vocal",
+      "he": "Vocal"
+     },
+     {
+      "w": "Harmonizer",
+      "p": "",
+      "base": "Harmonizer",
+      "he": "Harmonizer"
+     }
+    ]
+   },
+   {
+    "start": 579.02,
+    "end": 580.74,
+    "fi": "ja GTA 6",
+    "he": "and GTA 6",
+    "std": "ja GTA 6",
+    "words": [
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "GTA",
+      "p": "",
+      "base": "GTA",
+      "he": "GTA"
+     },
+     {
+      "w": "6",
+      "p": "",
+      "base": "6",
+      "he": "6"
+     }
+    ]
+   },
+   {
+    "start": 584.34,
+    "end": 585.34,
+    "fi": "Onnistuu",
+    "he": "Will do",
+    "std": "Onnistuu",
+    "words": [
+     {
+      "w": "Onnistuu",
+      "p": "",
+      "base": "onnistua",
+      "he": "it succeeds"
+     }
+    ]
+   },
+   {
+    "start": 587.38,
+    "end": 591.1,
+    "fi": "Taitaa olla tämän joulun hinti toi vittua GTA",
+    "he": "Must be this Christmas's hit, that damn GTA",
+    "std": "Taitaa olla tämän joulun hitti toi vähän GTA",
+    "words": [
+     {
+      "w": "Taitaa",
+      "p": "",
+      "base": "taitaa",
+      "he": "must be"
+     },
+     {
+      "w": "olla",
+      "p": "",
+      "base": "olla",
+      "he": "to be"
+     },
+     {
+      "w": "tämän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive singular)"
+     },
+     {
+      "w": "joulun",
+      "p": "",
+      "base": "joulu",
+      "he": "Christmas (genitive singular)"
+     },
+     {
+      "w": "hinti",
+      "p": "",
+      "base": "hinti",
+      "he": "[unclear] (hit, colloquial)"
+     },
+     {
+      "w": "toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that"
+     },
+     {
+      "w": "vittua",
+      "p": "",
+      "base": "vittua",
+      "he": "fucking (partitive singular)"
+     },
+     {
+      "w": "GTA",
+      "p": "",
+      "base": "GTA",
+      "he": "GTA"
+     }
+    ]
+   },
+   {
+    "start": 592.64,
+    "end": 597.4,
+    "fi": "Itsekin olen päässyt sitä tauolla kokeilemaan Se on kyllä tosi hyvä peli",
+    "he": "I've also gotten to try it on break It's really a good game",
+    "std": "Itsekin olen päässyt sitä tauolla kokeilemaan. Se on kyllä tosi hyvä peli.",
+    "words": [
+     {
+      "w": "Itsekin",
+      "p": "",
+      "base": "itse",
+      "he": "myself (-kin suffix)"
+     },
+     {
+      "w": "olen",
+      "p": "",
+      "base": "olla",
+      "he": "I have"
+     },
+     {
+      "w": "päässyt",
+      "p": "",
+      "base": "päästä",
+      "he": "gotten to (past participle)"
+     },
+     {
+      "w": "sitä",
+      "p": "",
+      "base": "se",
+      "he": "it (partitive singular)"
+     },
+     {
+      "w": "tauolla",
+      "p": "",
+      "base": "tauko",
+      "he": "on break (adessive singular)"
+     },
+     {
+      "w": "kokeilemaan",
+      "p": "",
+      "base": "kokeilla",
+      "he": "to try"
+     },
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "kyllä",
+      "p": "",
+      "base": "kyllä",
+      "he": "indeed"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "hyvä",
+      "p": "",
+      "base": "hyvä",
+      "he": "good"
+     },
+     {
+      "w": "peli",
+      "p": "",
+      "base": "peli",
+      "he": "game"
+     }
+    ]
+   },
+   {
+    "start": 598.5,
+    "end": 604.86,
+    "fi": "Iida toivoo suklaata CD-levyjä, DVD-levyjä, GTA-levyjä ja kirjoja",
+    "he": "Iida wishes for chocolate, CDs, DVDs, GTA games and books",
+    "std": "Iida toivoo suklaata, CD-levyjä, DVD-levyjä, GTA-levyjä ja kirjoja",
+    "words": [
+     {
+      "w": "Iida",
+      "p": "",
+      "base": "Iida",
+      "he": "Iida"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "wishes"
+     },
+     {
+      "w": "suklaata",
+      "p": "",
+      "base": "suklaa",
+      "he": "chocolate (partitive singular)"
+     },
+     {
+      "w": "CD-levyjä",
+      "p": ",",
+      "base": "CD-levy",
+      "he": "CDs (partitive plural)"
+     },
+     {
+      "w": "DVD-levyjä",
+      "p": ",",
+      "base": "DVD-levy",
+      "he": "DVDs (partitive plural)"
+     },
+     {
+      "w": "GTA-levyjä",
+      "p": "",
+      "base": "GTA-levy",
+      "he": "GTA games (partitive plural)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "kirjoja",
+      "p": "",
+      "base": "kirja",
+      "he": "books (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 606.54,
+    "end": 615.42,
+    "fi": "Nyt on kyllä taas tarkistuksen aika että minkälaisia CD-levyjä ja kirjoja on",
+    "he": "Now it's time for a check again to see what kind of CDs and books there are",
+    "std": "Nyt on kyllä taas tarkistuksen aika, että minkälaisia CD-levyjä ja kirjoja on.",
+    "words": [
+     {
+      "w": "Nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "kyllä",
+      "p": "",
+      "base": "kyllä",
+      "he": "indeed"
+     },
+     {
+      "w": "taas",
+      "p": "",
+      "base": "taas",
+      "he": "again"
+     },
+     {
+      "w": "tarkistuksen",
+      "p": "",
+      "base": "tarkistus",
+      "he": "check (genitive singular)"
+     },
+     {
+      "w": "aika",
+      "p": "",
+      "base": "aika",
+      "he": "time"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "minkälaisia",
+      "p": "",
+      "base": "minkälainen",
+      "he": "what kind of (partitive plural)"
+     },
+     {
+      "w": "CD-levyjä",
+      "p": "",
+      "base": "CD-levy",
+      "he": "CDs (partitive plural)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "kirjoja",
+      "p": "",
+      "base": "kirja",
+      "he": "books (partitive plural)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "there are"
+     }
+    ]
+   },
+   {
+    "start": 621.5,
+    "end": 623.22,
+    "fi": "Onko tiedusteluyksikössä?",
+    "he": "Is it in the intelligence unit?",
+    "std": "Onko tiedusteluyksikössä?",
+    "words": [
+     {
+      "w": "Onko",
+      "p": "",
+      "base": "olla",
+      "he": "is (interrogative)"
+     },
+     {
+      "w": "tiedusteluyksikössä",
+      "p": "?",
+      "base": "tiedusteluyksikkö",
+      "he": "in intelligence unit (inessive singular)"
+     }
+    ]
+   },
+   {
+    "start": 623.36,
+    "end": 626.2,
+    "fi": "No taas pääsin lähettämään joku tuonne Iidan luokse",
+    "he": "Well, again I got to send someone over to Iida's place",
+    "std": "No taas pääsin lähettämään jonkun tuonne Iidan luokse",
+    "words": [
+     {
+      "w": "No",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "taas",
+      "p": "",
+      "base": "taas",
+      "he": "again"
+     },
+     {
+      "w": "pääsin",
+      "p": "",
+      "base": "päästä",
+      "he": "I got to"
+     },
+     {
+      "w": "lähettämään",
+      "p": "",
+      "base": "lähettää",
+      "he": "to send"
+     },
+     {
+      "w": "joku",
+      "p": "",
+      "base": "joku",
+      "he": "someone (partitive singular)"
+     },
+     {
+      "w": "tuonne",
+      "p": "",
+      "base": "tuonne",
+      "he": "there"
+     },
+     {
+      "w": "Iidan",
+      "p": "",
+      "base": "Iida",
+      "he": "Iida's (genitive singular)"
+     },
+     {
+      "w": "luokse",
+      "p": "",
+      "base": "luokse",
+      "he": "to the place of"
+     }
+    ]
+   },
+   {
+    "start": 626.2,
+    "end": 636.86,
+    "fi": "Siellä toivotaan CD-levyjä, DVD-levyjä ja kirjoja, mutta pitäisi vielä vähän tiedustella, että mitä sieltä löytyy ja mitä puuttuu.",
+    "he": "They wish for CDs, DVDs, and books there, but we should scout a bit more to see what can be found there and what is missing.",
+    "std": "Siellä toivotaan CD-levyjä, DVD-levyjä ja kirjoja, mutta pitäisi vielä vähän tiedustella, että mitä sieltä löytyy ja mitä puuttuu.",
+    "words": [
+     {
+      "w": "Siellä",
+      "p": "",
+      "base": "siellä",
+      "he": "there"
+     },
+     {
+      "w": "toivotaan",
+      "p": "",
+      "base": "toivoa",
+      "he": "is wished (passive)"
+     },
+     {
+      "w": "CD-levyjä",
+      "p": ",",
+      "base": "CD-levy",
+      "he": "CDs (partitive plural)"
+     },
+     {
+      "w": "DVD-levyjä",
+      "p": "",
+      "base": "DVD-levy",
+      "he": "DVDs (partitive plural)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "kirjoja",
+      "p": ",",
+      "base": "kirja",
+      "he": "books (partitive plural)"
+     },
+     {
+      "w": "mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "pitäisi",
+      "p": "",
+      "base": "pitää",
+      "he": "should"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "still"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a little"
+     },
+     {
+      "w": "tiedustella",
+      "p": ",",
+      "base": "tiedustella",
+      "he": "to scout"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive singular)"
+     },
+     {
+      "w": "sieltä",
+      "p": "",
+      "base": "sieltä",
+      "he": "from there"
+     },
+     {
+      "w": "löytyy",
+      "p": "",
+      "base": "löytyä",
+      "he": "is found"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive singular)"
+     },
+     {
+      "w": "puuttuu",
+      "p": ".",
+      "base": "puuttua",
+      "he": "is missing"
+     }
+    ]
+   },
+   {
+    "start": 639.24,
+    "end": 640.84,
+    "fi": "Joo, kiitos.",
+    "he": "Yeah, thanks.",
+    "std": "Joo, kiitos.",
+    "words": [
+     {
+      "w": "Joo",
+      "p": ",",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "kiitos",
+      "p": ".",
+      "base": "kiitos",
+      "he": "thanks"
+     }
+    ]
+   },
+   {
+    "start": 645.96,
+    "end": 653.88,
+    "fi": "Eli Iida, check. CD-levyt ja DVD-levyt ja kirja on siellä tiedustelulistalla.",
+    "he": "So Iida, check. CDs and DVDs and books are there on the intelligence list.",
+    "std": "Eli Iida, check. CD-levyt ja DVD-levyt ja kirjat ovat siellä tiedustelulistalla.",
+    "words": [
+     {
+      "w": "Eli",
+      "p": "",
+      "base": "eli",
+      "he": "so"
+     },
+     {
+      "w": "Iida",
+      "p": ",",
+      "base": "Iida",
+      "he": "Iida"
+     },
+     {
+      "w": "check",
+      "p": ".",
+      "base": "check",
+      "he": "check"
+     },
+     {
+      "w": "CD-levyt",
+      "p": "",
+      "base": "CD-levy",
+      "he": "CDs (nominative plural)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "DVD-levyt",
+      "p": "",
+      "base": "DVD-levy",
+      "he": "DVDs (nominative plural)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "kirja",
+      "p": "",
+      "base": "kirja",
+      "he": "book"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "siellä",
+      "p": "",
+      "base": "siellä",
+      "he": "there"
+     },
+     {
+      "w": "tiedustelulistalla",
+      "p": ".",
+      "base": "tiedustelulista",
+      "he": "on intelligence list (adessive singular)"
+     }
+    ]
+   },
+   {
+    "start": 653.88,
+    "end": 658.94,
+    "fi": "Eiköhän sieltä löydy jotain, mitä en erityisesti toivoo.",
+    "he": "I bet something will be found there that I don't specifically wish for.",
+    "std": "Eiköhän sieltä löydy jotain, mitä en erityisesti toivo.",
+    "words": [
+     {
+      "w": "Eiköhän",
+      "p": "",
+      "base": "eiköhän",
+      "he": "I suppose (interrogative)"
+     },
+     {
+      "w": "sieltä",
+      "p": "",
+      "base": "sieltä",
+      "he": "from there"
+     },
+     {
+      "w": "löydy",
+      "p": "",
+      "base": "löytyä",
+      "he": "is found"
+     },
+     {
+      "w": "jotain",
+      "p": ",",
+      "base": "joku",
+      "he": "something (partitive singular)"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive singular)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "I do not"
+     },
+     {
+      "w": "erityisesti",
+      "p": "",
+      "base": "erityisesti",
+      "he": "especially"
+     },
+     {
+      "w": "toivoo",
+      "p": ".",
+      "base": "toivoa",
+      "he": "wish (colloquial form)"
+     }
+    ]
+   },
+   {
+    "start": 665.88,
+    "end": 673.42,
+    "fi": "Aku toivoo lämpöisiä talvisaappaat, uudet pyjama-housut, aurinkolasit kirkkaille talvikeleille.",
+    "he": "Aku wishes for warm winter boots, new pajama pants, sunglasses for bright winter weather.",
+    "std": "Aku toivoo lämpöisiä talvisaappaita, uusia pyjamahousuja, aurinkolaseja kirkkaille talvikeleille.",
+    "words": [
+     {
+      "w": "Aku",
+      "p": "",
+      "base": "Aku",
+      "he": "Aku"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "wishes"
+     },
+     {
+      "w": "lämpöisiä",
+      "p": "",
+      "base": "lämmin",
+      "he": "warm (partitive plural)"
+     },
+     {
+      "w": "talvisaappaat",
+      "p": ",",
+      "base": "talvisaapas",
+      "he": "winter boots (partitive plural)"
+     },
+     {
+      "w": "uudet",
+      "p": "",
+      "base": "uusi",
+      "he": "new (partitive plural)"
+     },
+     {
+      "w": "pyjama-housut",
+      "p": ",",
+      "base": "pyjama-housut",
+      "he": "pajama pants (partitive plural)"
+     },
+     {
+      "w": "aurinkolasit",
+      "p": "",
+      "base": "aurinkolasi",
+      "he": "sunglasses (partitive plural)"
+     },
+     {
+      "w": "kirkkaille",
+      "p": "",
+      "base": "kirkas",
+      "he": "bright (allative plural)"
+     },
+     {
+      "w": "talvikeleille",
+      "p": ".",
+      "base": "talvikeli",
+      "he": "winter weather (allative plural)"
+     }
+    ]
+   },
+   {
+    "start": 673.52,
+    "end": 678.52,
+    "fi": "No sehän kyllä toivotaan, että aurinko paistaa pakkasellakin.",
+    "he": "Well, it is wished that the sun shines even in the freezing cold.",
+    "std": "No sehän toivotaan, että aurinko paistaa pakkasellakin.",
+    "words": [
+     {
+      "w": "No",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "sehän",
+      "p": "",
+      "base": "se",
+      "he": "that (-hän suffix)"
+     },
+     {
+      "w": "kyllä",
+      "p": "",
+      "base": "kyllä",
+      "he": "indeed"
+     },
+     {
+      "w": "toivotaan",
+      "p": ",",
+      "base": "toivoa",
+      "he": "is wished (passive)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "aurinko",
+      "p": "",
+      "base": "aurinko",
+      "he": "sun"
+     },
+     {
+      "w": "paistaa",
+      "p": "",
+      "base": "paistaa",
+      "he": "shines"
+     },
+     {
+      "w": "pakkasellakin",
+      "p": ".",
+      "base": "pakkasellakin",
+      "he": "even in freezing weather (adessive singular)"
+     }
+    ]
+   },
+   {
+    "start": 678.52,
+    "end": 682.24,
+    "fi": "näkyykin nastarenkaat pyörään ja kuulosuojaajat",
+    "he": "studded tires for the bike and earmuffs appear too",
+    "std": "näkyykin nastarenkaat pyörään ja kuulosuojaimet",
+    "words": [
+     {
+      "w": "näkyykin",
+      "p": "",
+      "base": "näkyä",
+      "he": "is visible too (-kin suffix)"
+     },
+     {
+      "w": "nastarenkaat",
+      "p": "",
+      "base": "nastarengas",
+      "he": "studded tires (nominative plural)"
+     },
+     {
+      "w": "pyörään",
+      "p": "",
+      "base": "pyörä",
+      "he": "for bike (illative singular)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "kuulosuojaajat",
+      "p": "",
+      "base": "kuulosuojaaja",
+      "he": "earmuffs (nominative plural)"
+     }
+    ]
+   },
+   {
+    "start": 690.92,
+    "end": 699.06,
+    "fi": "sitten meillä on täällä anonyymi toivoja voi ei olekaan se hukkunut tuossa matkalla",
+    "he": "then we have here an anonymous wisher oh no it hasn't gotten lost on the way",
+    "std": "sitten meillä on täällä anonyymi toivoja, voi ei, onko se hukkunut tuossa matkalla",
+    "words": [
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "meillä",
+      "p": "",
+      "base": "minä",
+      "he": "we (adessive plural)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "anonyymi",
+      "p": "",
+      "base": "anonyymi",
+      "he": "anonymous"
+     },
+     {
+      "w": "toivoja",
+      "p": "",
+      "base": "toivoja",
+      "he": "wisher"
+     },
+     {
+      "w": "voi",
+      "p": "",
+      "base": "voi",
+      "he": "oh"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "olekaan",
+      "p": "",
+      "base": "olla",
+      "he": "hasn't been (-kaan suffix)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "hukkunut",
+      "p": "",
+      "base": "hukkua",
+      "he": "lost (past participle)"
+     },
+     {
+      "w": "tuossa",
+      "p": "",
+      "base": "tuossa",
+      "he": "there"
+     },
+     {
+      "w": "matkalla",
+      "p": "",
+      "base": "matka",
+      "he": "on the way (adessive singular)"
+     }
+    ]
+   },
+   {
+    "start": 699.06,
+    "end": 708.74,
+    "fi": "söpöt, lakanat, sokerointisokeri, avanto, uintilaajakortti vauvan saaminen hoitoon päivän ajaksi ja seuraavaksi akupunktiolahjakortti",
+    "he": "cute bed sheets, sugaring sugar, avanto ice swimming, swimming pass extension, getting the baby to daycare for a day, and next an acupuncture gift card",
+    "std": "söpöt lakanat, sokerointisokeri, avanto, uintilaajakortti, vauvan saaminen hoitoon päivän ajaksi ja seuraavaksi akupunktiolahjakortti",
+    "words": [
+     {
+      "w": "söpöt",
+      "p": ",",
+      "base": "söpö",
+      "he": "cute (nominative plural)"
+     },
+     {
+      "w": "lakanat",
+      "p": ",",
+      "base": "lakana",
+      "he": "bed sheets (nominative plural)"
+     },
+     {
+      "w": "sokerointisokeri",
+      "p": ",",
+      "base": "sokerointisokeri",
+      "he": "sugaring sugar"
+     },
+     {
+      "w": "avanto",
+      "p": ",",
+      "base": "avanto",
+      "he": "ice swimming hole"
+     },
+     {
+      "w": "uintilaajakortti",
+      "p": "",
+      "base": "uintilaajakortti",
+      "he": "swimming pass extension"
+     },
+     {
+      "w": "vauvan",
+      "p": "",
+      "base": "vauva",
+      "he": "baby's (genitive singular)"
+     },
+     {
+      "w": "saaminen",
+      "p": "",
+      "base": "saaminen",
+      "he": "getting"
+     },
+     {
+      "w": "hoitoon",
+      "p": "",
+      "base": "hoito",
+      "he": "to care (illative singular)"
+     },
+     {
+      "w": "päivän",
+      "p": "",
+      "base": "päivä",
+      "he": "day (genitive singular)"
+     },
+     {
+      "w": "ajaksi",
+      "p": "",
+      "base": "aika",
+      "he": "for the duration of (translative singular)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "seuraavaksi",
+      "p": "",
+      "base": "seuraavaksi",
+      "he": "next"
+     },
+     {
+      "w": "akupunktiolahjakortti",
+      "p": "",
+      "base": "akupunktiolahjakortti",
+      "he": "acupuncture gift card"
+     }
+    ]
+   },
+   {
+    "start": 709.42,
+    "end": 713.86,
+    "fi": "meidän täytyy nyt kyllä selvittää, että kuka tänään on lähettänyt",
+    "he": "now we really need to figure out who has sent today",
+    "std": "meidän täytyy nyt kyllä selvittää, että kuka tänään on lähettänyt",
+    "words": [
+     {
+      "w": "meidän",
+      "p": "",
+      "base": "minä",
+      "he": "our (genitive plural)"
+     },
+     {
+      "w": "täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "kyllä",
+      "p": "",
+      "base": "kyllä",
+      "he": "indeed"
+     },
+     {
+      "w": "selvittää",
+      "p": ",",
+      "base": "selvittää",
+      "he": "to figure out"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "kuka",
+      "p": "",
+      "base": "kuka",
+      "he": "who"
+     },
+     {
+      "w": "tänään",
+      "p": "",
+      "base": "tänään",
+      "he": "today"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has"
+     },
+     {
+      "w": "lähettänyt",
+      "p": "",
+      "base": "lähettää",
+      "he": "sent (past participle)"
+     }
+    ]
+   },
+   {
+    "start": 716.58,
+    "end": 727.4,
+    "fi": "toivotaan, että etenkin tuo pukki saa tuon toteutettua että hän pääsee hetkeksi nauttimaan omasta vajastaan ja saa vauvan hoitoon",
+    "he": "let's hope that especially that Santa gets this fulfilled so he can enjoy his den for a moment and gets the baby to daycare",
+    "std": "toivotaan, että etenkin tuo pukki saa tuon toteutettua, että hän pääsee hetkeksi nauttimaan omasta vajastaan ja saa vauvan hoitoon",
+    "words": [
+     {
+      "w": "toivotaan",
+      "p": ",",
+      "base": "toivoa",
+      "he": "is hoped (passive)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "etenkin",
+      "p": "",
+      "base": "etenkin",
+      "he": "especially"
+     },
+     {
+      "w": "tuo",
+      "p": "",
+      "base": "tuo",
+      "he": "that"
+     },
+     {
+      "w": "pukki",
+      "p": "",
+      "base": "pukki",
+      "he": "Santa"
+     },
+     {
+      "w": "saa",
+      "p": "",
+      "base": "saada",
+      "he": "gets"
+     },
+     {
+      "w": "tuon",
+      "p": "",
+      "base": "tuo",
+      "he": "that (partitive singular/accusative)"
+     },
+     {
+      "w": "toteutettua",
+      "p": "",
+      "base": "toteuttaa",
+      "he": "fulfilled (past participle translative)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "hän",
+      "p": "",
+      "base": "hän",
+      "he": "he"
+     },
+     {
+      "w": "pääsee",
+      "p": "",
+      "base": "päästä",
+      "he": "gets to"
+     },
+     {
+      "w": "hetkeksi",
+      "p": "",
+      "base": "hetki",
+      "he": "for a moment (translative singular)"
+     },
+     {
+      "w": "nauttimaan",
+      "p": "",
+      "base": "nauttia",
+      "he": "to enjoy"
+     },
+     {
+      "w": "omasta",
+      "p": "",
+      "base": "oma",
+      "he": "own (elative singular)"
+     },
+     {
+      "w": "vajastaan",
+      "p": "",
+      "base": "vaja",
+      "he": "from his den (elative singular)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "saa",
+      "p": "",
+      "base": "saada",
+      "he": "gets"
+     },
+     {
+      "w": "vauvan",
+      "p": "",
+      "base": "vauva",
+      "he": "baby (partitive singular)"
+     },
+     {
+      "w": "hoitoon",
+      "p": "",
+      "base": "hoito",
+      "he": "to care (illative singular)"
+     }
+    ]
+   },
+   {
+    "start": 727.4,
+    "end": 733.56,
+    "fi": "se on tärkeää se on tärkeää nyt täytyy lähettää tiedostelujoukotetta",
+    "he": "it is important it is important now we must send intelligence troops",
+    "std": "se on tärkeää, se on tärkeää, nyt täytyy lähettää tiedustelujoukkoja",
+    "words": [
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tärkeää",
+      "p": "",
+      "base": "tärkeä",
+      "he": "important"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tärkeää",
+      "p": "",
+      "base": "tärkeä",
+      "he": "important"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "lähettää",
+      "p": "",
+      "base": "lähettää",
+      "he": "to send"
+     },
+     {
+      "w": "tiedostelujoukotetta",
+      "p": "",
+      "base": "tiedustelujoukote",
+      "he": "[unclear] (intelligence troops, partitive singular error)"
+     }
+    ]
+   },
+   {
+    "start": 736.5,
+    "end": 741.76,
+    "fi": "Mistä tämä on tullut tämä kirja? No nelisitä se, jonka tiedostelujoukoilla.",
+    "he": "[unclear transcription] Where did this book come from? Well from that one, whose intelligence troops.",
+    "std": "Mistä tämä on tullut tämä kirja? No nelisitä se, jonka tiedustelujoukoilla.",
+    "words": [
+     {
+      "w": "Mistä",
+      "p": "",
+      "base": "mistä",
+      "he": "where from"
+     },
+     {
+      "w": "tämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has"
+     },
+     {
+      "w": "tullut",
+      "p": "",
+      "base": "tulla",
+      "he": "come (past participle)"
+     },
+     {
+      "w": "tämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "kirja",
+      "p": "?",
+      "base": "kirja",
+      "he": "book"
+     },
+     {
+      "w": "No",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "nelisitä",
+      "p": "",
+      "base": "nelisitä",
+      "he": "[unclear] (from that, colloquial)"
+     },
+     {
+      "w": "se",
+      "p": ",",
+      "base": "se",
+      "he": "that"
+     },
+     {
+      "w": "jonka",
+      "p": "",
+      "base": "joka",
+      "he": "whose (genitive singular)"
+     },
+     {
+      "w": "tiedostelujoukoilla",
+      "p": ".",
+      "base": "tiedustelujoukko",
+      "he": "with intelligence troops (adessive plural)"
+     }
+    ]
+   },
+   {
+    "start": 742.6,
+    "end": 746.74,
+    "fi": "Täällä oli vahingossa hukkunut kirjeen lähettäjä.",
+    "he": "The sender of the letter had accidentally gotten lost here.",
+    "std": "Täällä oli vahingossa hukkunut kirjeen lähettäjä.",
+    "words": [
+     {
+      "w": "Täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "had"
+     },
+     {
+      "w": "vahingossa",
+      "p": "",
+      "base": "vahingossa",
+      "he": "accidentally"
+     },
+     {
+      "w": "hukkunut",
+      "p": "",
+      "base": "hukkua",
+      "he": "lost (past participle)"
+     },
+     {
+      "w": "kirjeen",
+      "p": "",
+      "base": "kirje",
+      "he": "letter's (genitive singular)"
+     },
+     {
+      "w": "lähettäjä",
+      "p": ".",
+      "base": "lähettäjä",
+      "he": "sender"
+     }
+    ]
+   },
+   {
+    "start": 747.42,
+    "end": 752.26,
+    "fi": "Olisi nyt hyvä laittaa sitten tiedustelijat, että menee varmasti oikeaan osoitteeseen.",
+    "he": "It would be good now to send the scouts so that it definitely goes to the right address.",
+    "std": "Olisi nyt hyvä laittaa sitten tiedustelijat, että menee varmasti oikeaan osoitteeseen.",
+    "words": [
+     {
+      "w": "Olisi",
+      "p": "",
+      "base": "olla",
+      "he": "would be"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "hyvä",
+      "p": "",
+      "base": "hyvä",
+      "he": "good"
+     },
+     {
+      "w": "laittaa",
+      "p": "",
+      "base": "laittaa",
+      "he": "to send"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "tiedustelijat",
+      "p": ",",
+      "base": "tiedustelija",
+      "he": "scouts (nominative plural)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "menee",
+      "p": "",
+      "base": "mennä",
+      "he": "goes"
+     },
+     {
+      "w": "varmasti",
+      "p": "",
+      "base": "varmasti",
+      "he": "surely"
+     },
+     {
+      "w": "oikeaan",
+      "p": "",
+      "base": "oikea",
+      "he": "to the right (illative singular)"
+     },
+     {
+      "w": "osoitteeseen",
+      "p": ".",
+      "base": "osoite",
+      "he": "to the address (illative singular)"
+     }
+    ]
+   },
+   {
+    "start": 756.3,
+    "end": 763.7,
+    "fi": "Joo. Mä laitan tämän tulemaan, tämän toiveen sinne, niin pääsette sitten vielä hiljaa.",
+    "he": "Yeah. I'll send this to come, this wish there, so you can then quietly.",
+    "std": "Joo. Mä laitan tämän tulemaan, tämän toiveen sinne, niin pääsette sitten vielä hiljaa.",
+    "words": [
+     {
+      "w": "Joo",
+      "p": ".",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "laitan",
+      "p": "",
+      "base": "laittaa",
+      "he": "I will put"
+     },
+     {
+      "w": "tämän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive singular/accusative)"
+     },
+     {
+      "w": "tulemaan",
+      "p": ",",
+      "base": "tulla",
+      "he": "to come (illative action)"
+     },
+     {
+      "w": "tämän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive singular/accusative)"
+     },
+     {
+      "w": "toiveen",
+      "p": "",
+      "base": "toive",
+      "he": "wish (partitive singular)"
+     },
+     {
+      "w": "sinne",
+      "p": ",",
+      "base": "sinne",
+      "he": "there"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "pääsette",
+      "p": "",
+      "base": "päästä",
+      "he": "you can (plural)"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "still"
+     },
+     {
+      "w": "hiljaa",
+      "p": ".",
+      "base": "hiljaa",
+      "he": "quietly"
+     }
+    ]
+   },
+   {
+    "start": 764.22,
+    "end": 765.82,
+    "fi": "Joo, mä laitan.",
+    "he": "Yeah, I'll put it.",
+    "std": "Joo, minä laitan.",
+    "words": [
+     {
+      "w": "Joo",
+      "p": ",",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "laitan",
+      "p": ".",
+      "base": "laittaa",
+      "he": "I put (1st person singular)"
+     }
+    ]
+   },
+   {
+    "start": 767.48,
+    "end": 773.46,
+    "fi": "Noin, nyt lähti sinne tulemaan, niin pääsitte jäljittämään. Kiitos, moi!",
+    "he": "There, now it started going there, so you were able to trace it. Thanks, bye!",
+    "std": "Noin, nyt lähti sinne tulemaan, niin pääsitte jäljittämään. Kiitos, moi!",
+    "words": [
+     {
+      "w": "Noin",
+      "p": ",",
+      "base": "noin",
+      "he": "there"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "lähti",
+      "p": "",
+      "base": "lähteä",
+      "he": "started (past 3rd person singular)"
+     },
+     {
+      "w": "sinne",
+      "p": "",
+      "base": "sinne",
+      "he": "there"
+     },
+     {
+      "w": "tulemaan",
+      "p": ",",
+      "base": "tulla",
+      "he": "coming (present active participle illative)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "pääsitte",
+      "p": "",
+      "base": "päästä",
+      "he": "you were able to (past 2nd person plural)"
+     },
+     {
+      "w": "jäljittämään",
+      "p": ".",
+      "base": "jäljittää",
+      "he": "to trace (1st infinitive)"
+     },
+     {
+      "w": "Kiitos",
+      "p": ",",
+      "base": "kiitos",
+      "he": "thanks"
+     },
+     {
+      "w": "moi",
+      "p": "!",
+      "base": "moi",
+      "he": "bye"
+     }
+    ]
+   },
+   {
+    "start": 774.7,
+    "end": 783.38,
+    "fi": "Täällä on jotenkin todella kylmä, että nene vuotaa, vaikka tuolla on tankka tuossa lämmittämään.",
+    "he": "[unclear transcription] It's somehow really cold here, so that the nose is running, even though there's a heater there.",
+    "std": "Täällä on jotenkin todella kylmä, että nenä vuotaa, vaikka tuolla on tanko tuossa lämmittämässä.",
+    "words": [
+     {
+      "w": "Täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (3rd person singular)"
+     },
+     {
+      "w": "jotenkin",
+      "p": "",
+      "base": "jotenkin",
+      "he": "somehow"
+     },
+     {
+      "w": "todella",
+      "p": "",
+      "base": "todella",
+      "he": "really"
+     },
+     {
+      "w": "kylmä",
+      "p": ",",
+      "base": "kylmä",
+      "he": "cold"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "nene",
+      "p": "",
+      "base": "nenä",
+      "he": "nose (misspelled as nene)"
+     },
+     {
+      "w": "vuotaa",
+      "p": ",",
+      "base": "vuotaa",
+      "he": "leaks / runs (3rd person singular)"
+     },
+     {
+      "w": "vaikka",
+      "p": "",
+      "base": "vaikka",
+      "he": "even though"
+     },
+     {
+      "w": "tuolla",
+      "p": "",
+      "base": "tuolla",
+      "he": "over there"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (3rd person singular)"
+     },
+     {
+      "w": "tankka",
+      "p": "",
+      "base": "tankka",
+      "he": "tank / rod (colloquial/misspelled)"
+     },
+     {
+      "w": "tuossa",
+      "p": "",
+      "base": "tuossa",
+      "he": "there"
+     },
+     {
+      "w": "lämmittämään",
+      "p": ".",
+      "base": "lämmittää",
+      "he": "to heat (illative participle / misspelled)"
+     }
+    ]
+   },
+   {
+    "start": 783.42,
+    "end": 788.22,
+    "fi": "Nyt oli laitettu selvitykseen, että pääsemme sitten oikeaan osoitteeseen käymään.",
+    "he": "Now it was put in the clarification, so that we can then go visit the right address.",
+    "std": "Nyt oli laitettu selvitykseen, että pääsemme sitten oikeaan osoitteeseen käymään.",
+    "words": [
+     {
+      "w": "Nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was (past 3rd person singular)"
+     },
+     {
+      "w": "laitettu",
+      "p": "",
+      "base": "laittaa",
+      "he": "put (passive past participle)"
+     },
+     {
+      "w": "selvitykseen",
+      "p": ",",
+      "base": "selvitys",
+      "he": "to clarification (illative singular)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "pääsemme",
+      "p": "",
+      "base": "päästä",
+      "he": "we can (1st person plural)"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "oikeaan",
+      "p": "",
+      "base": "oikea",
+      "he": "correct (illative singular)"
+     },
+     {
+      "w": "osoitteeseen",
+      "p": "",
+      "base": "osoite",
+      "he": "to address (illative singular)"
+     },
+     {
+      "w": "käymään",
+      "p": ".",
+      "base": "käydä",
+      "he": "to visit (illative of 3rd infinitive)"
+     }
+    ]
+   },
+   {
+    "start": 788.74,
+    "end": 790.82,
+    "fi": "Siellä on muutama jäljellä.",
+    "he": "There are a few left.",
+    "std": "Siellä on muutama jäljellä.",
+    "words": [
+     {
+      "w": "Siellä",
+      "p": "",
+      "base": "siellä",
+      "he": "there"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is / are (3rd person singular)"
+     },
+     {
+      "w": "muutama",
+      "p": "",
+      "base": "muutama",
+      "he": "a few"
+     },
+     {
+      "w": "jäljellä",
+      "p": ".",
+      "base": "jäljellä",
+      "he": "left"
+     }
+    ]
+   },
+   {
+    "start": 793.32,
+    "end": 803.46,
+    "fi": "ehkä tämän jälkeen voisin ottaa vähän karkitaulun meikkipeili 20 tilöitä kinan laajakortti",
+    "he": "[unclear transcription] maybe after this I could take a bit of candy board makeup mirror 20 orders China wide card",
+    "std": "ehkä tämän jälkeen voisin ottaa vähän karkkitaulua meikkipeili 20 tilauksia Kiinan laajakortti",
+    "words": [
+     {
+      "w": "ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "maybe"
+     },
+     {
+      "w": "tämän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive singular)"
+     },
+     {
+      "w": "jälkeen",
+      "p": "",
+      "base": "jälkeen",
+      "he": "after"
+     },
+     {
+      "w": "voisin",
+      "p": "",
+      "base": "voida",
+      "he": "I could (conditional 1st person singular)"
+     },
+     {
+      "w": "ottaa",
+      "p": "",
+      "base": "ottaa",
+      "he": "to take (1st infinitive)"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a bit"
+     },
+     {
+      "w": "karkitaulun",
+      "p": "",
+      "base": "karkkitaulu",
+      "he": "candy board (partitive singular)"
+     },
+     {
+      "w": "meikkipeili",
+      "p": "",
+      "base": "meikkipeili",
+      "he": "makeup mirror"
+     },
+     {
+      "w": "20",
+      "p": "",
+      "base": "20",
+      "he": "20"
+     },
+     {
+      "w": "tilöitä",
+      "p": "",
+      "base": "tilaus",
+      "he": "orders (partitive plural, misspelled)"
+     },
+     {
+      "w": "kinan",
+      "p": "",
+      "base": "Kiina",
+      "he": "China (genitive singular, misspelled)"
+     },
+     {
+      "w": "laajakortti",
+      "p": "",
+      "base": "laajakortti",
+      "he": "wide card"
+     }
+    ]
+   },
+   {
+    "start": 803.46,
+    "end": 808.62,
+    "fi": "led valot ja suklaata saralle onnistuu nyt minä maistan tätä",
+    "he": "led lights and chocolate for the sara succeeds now I taste this",
+    "std": "led-valot ja suklaata saralle onnistuu nyt minä maistan tätä",
+    "words": [
+     {
+      "w": "led",
+      "p": "",
+      "base": "led",
+      "he": "led"
+     },
+     {
+      "w": "valot",
+      "p": "",
+      "base": "valo",
+      "he": "lights (nominative plural)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "suklaata",
+      "p": "",
+      "base": "suklaa",
+      "he": "chocolate (partitive singular)"
+     },
+     {
+      "w": "saralle",
+      "p": "",
+      "base": "sara",
+      "he": "for Sara (allative singular, lowercase)"
+     },
+     {
+      "w": "onnistuu",
+      "p": "",
+      "base": "onnistua",
+      "he": "succeeds (3rd person singular)"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "minä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "maistan",
+      "p": "",
+      "base": "maistaa",
+      "he": "I taste (1st person singular)"
+     },
+     {
+      "w": "tätä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (partitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 826.36,
+    "end": 828.88,
+    "fi": "Nyt joo, saadaan hetken teidät töitä.",
+    "he": "Now yeah, we get work for a moment.",
+    "std": "Nyt joo, saadaan hetkeksi teille töitä.",
+    "words": [
+     {
+      "w": "Nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "joo",
+      "p": ",",
+      "base": "joo",
+      "he": "yeah"
+     },
+     {
+      "w": "saadaan",
+      "p": "",
+      "base": "saada",
+      "he": "is gotten / we get (passive present)"
+     },
+     {
+      "w": "hetken",
+      "p": "",
+      "base": "hetki",
+      "he": "for a moment (translative singular)"
+     },
+     {
+      "w": "teidät",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial form teidät)"
+     },
+     {
+      "w": "töitä",
+      "p": ".",
+      "base": "työ",
+      "he": "work (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 831.78,
+    "end": 836.18,
+    "fi": "Laitetaan se näin tuisin päin tuohon purkkiin, että minä tunnistan, että se oli minun.",
+    "he": "Let's put it this way around in that jar, so that I recognize that it was mine.",
+    "std": "Laitetaan se näin toisin päin tuohon purkkiin, että minä tunnistan, että se oli minun.",
+    "words": [
+     {
+      "w": "Laitetaan",
+      "p": "",
+      "base": "laittaa",
+      "he": "let's put (passive present)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "näin",
+      "p": "",
+      "base": "näin",
+      "he": "this way"
+     },
+     {
+      "w": "tuisin",
+      "p": "",
+      "base": "toisin",
+      "he": "other way (misspelled as tuisin)"
+     },
+     {
+      "w": "päin",
+      "p": "",
+      "base": "päin",
+      "he": "towards / around"
+     },
+     {
+      "w": "tuohon",
+      "p": "",
+      "base": "tuohon",
+      "he": "into that (illative singular)"
+     },
+     {
+      "w": "purkkiin",
+      "p": ",",
+      "base": "purkki",
+      "he": "into jar (illative singular)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "minä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "tunnistan",
+      "p": ",",
+      "base": "tunnistaa",
+      "he": "I recognize (1st person singular)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was (past 3rd person singular)"
+     },
+     {
+      "w": "minun",
+      "p": ".",
+      "base": "minä",
+      "he": "mine (genitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 836.96,
+    "end": 841.08,
+    "fi": "Jää sitten seuraavallekin, koska tulee vuoro minun jälkeeni, niin muuta.",
+    "he": "There will be some left for the next one too, because the turn comes after me, and something else.",
+    "std": "Jää sitten seuraavallekin, koska tulee vuoro minun jälkeeni, niin muuta.",
+    "words": [
+     {
+      "w": "Jää",
+      "p": "",
+      "base": "jäädä",
+      "he": "is left (3rd person singular)"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "seuraavallekin",
+      "p": ",",
+      "base": "seuraava",
+      "he": "for the next one too (allative singular + kin)"
+     },
+     {
+      "w": "koska",
+      "p": "",
+      "base": "koska",
+      "he": "because"
+     },
+     {
+      "w": "tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "comes (3rd person singular)"
+     },
+     {
+      "w": "vuoro",
+      "p": "",
+      "base": "vuoro",
+      "he": "turn"
+     },
+     {
+      "w": "minun",
+      "p": "",
+      "base": "minä",
+      "he": "my (genitive singular)"
+     },
+     {
+      "w": "jälkeeni",
+      "p": ",",
+      "base": "jälkeen",
+      "he": "after me (genitive + possessive suffix)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "muuta",
+      "p": ".",
+      "base": "muu",
+      "he": "other (partitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 841.64,
+    "end": 843.42,
+    "fi": "Enkä jätä kaikkia syödään.",
+    "he": "And I won't leave everything to be eaten.",
+    "std": "Enkä jätä kaikkea syötäväksi.",
+    "words": [
+     {
+      "w": "Enkä",
+      "p": "",
+      "base": "ei",
+      "he": "and not (negation + enkä)"
+     },
+     {
+      "w": "jätä",
+      "p": "",
+      "base": "jättää",
+      "he": "I leave (negative 1st person singular)"
+     },
+     {
+      "w": "kaikkia",
+      "p": "",
+      "base": "kaikki",
+      "he": "everything (partitive singular)"
+     },
+     {
+      "w": "syödään",
+      "p": ".",
+      "base": "syödä",
+      "he": "to be eaten (passive present participle / colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 848.7,
+    "end": 855.62,
+    "fi": "Sampo toivoo talvikengät, suklaata ravintola, laajakortin tarvikkeita, uuteen asuntoon ja pipon.",
+    "he": "Sampo wishes for winter boots, restaurant chocolate, a wide card supplies, into a new apartment, and a beanie.",
+    "std": "Sampo toivoo talvikengät, suklaata ravintolaan, laajakortin tarvikkeita, uuteen asuntoon ja pipon.",
+    "words": [
+     {
+      "w": "Sampo",
+      "p": "",
+      "base": "Sampo",
+      "he": "Sampo"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "wishes (3rd person singular)"
+     },
+     {
+      "w": "talvikengät",
+      "p": ",",
+      "base": "talvikenkä",
+      "he": "winter boots (nominative plural)"
+     },
+     {
+      "w": "suklaata",
+      "p": "",
+      "base": "suklaa",
+      "he": "chocolate (partitive singular)"
+     },
+     {
+      "w": "ravintola",
+      "p": ",",
+      "base": "ravintola",
+      "he": "restaurant (misspelled nominative instead of illative)"
+     },
+     {
+      "w": "laajakortin",
+      "p": "",
+      "base": "laajakortti",
+      "he": "wide card (genitive singular)"
+     },
+     {
+      "w": "tarvikkeita",
+      "p": ",",
+      "base": "tarvike",
+      "he": "supplies (partitive plural)"
+     },
+     {
+      "w": "uuteen",
+      "p": "",
+      "base": "uusi",
+      "he": "into new (illative singular)"
+     },
+     {
+      "w": "asuntoon",
+      "p": "",
+      "base": "asunto",
+      "he": "into apartment (illative singular)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "pipon",
+      "p": ".",
+      "base": "pipo",
+      "he": "beanie (genitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 857.16,
+    "end": 859.34,
+    "fi": "Mikäkään oli Sampon lempiravinto.",
+    "he": "What was Sampo's favorite food?",
+    "std": "Mikä mahtoi olla Sampon lempiravinto.",
+    "words": [
+     {
+      "w": "Mikäkään",
+      "p": "",
+      "base": "mikä",
+      "he": "what (colloquial mikäkään)"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was (past 3rd person singular)"
+     },
+     {
+      "w": "Sampon",
+      "p": "",
+      "base": "Sampo",
+      "he": "Sampo's (genitive singular)"
+     },
+     {
+      "w": "lempiravinto",
+      "p": ".",
+      "base": "lempiravinto",
+      "he": "favorite food"
+     }
+    ]
+   },
+   {
+    "start": 860.32,
+    "end": 864.24,
+    "fi": "Vai haluaako hän uusia kokemuksia johonkin missään elkkään?",
+    "he": "Or does he want new experiences to somewhere anywhere elkkään?",
+    "std": "Vai haluaako hän uusia kokemuksia johonkin vai minnekään muualle?",
+    "words": [
+     {
+      "w": "Vai",
+      "p": "",
+      "base": "vai",
+      "he": "or"
+     },
+     {
+      "w": "haluaako",
+      "p": "",
+      "base": "haluta",
+      "he": "does want (3rd person singular)"
+     },
+     {
+      "w": "hän",
+      "p": "",
+      "base": "hän",
+      "he": "he / she"
+     },
+     {
+      "w": "uusia",
+      "p": "",
+      "base": "uusi",
+      "he": "new (partitive plural)"
+     },
+     {
+      "w": "kokemuksia",
+      "p": "",
+      "base": "kokemus",
+      "he": "experiences (partitive plural)"
+     },
+     {
+      "w": "johonkin",
+      "p": "",
+      "base": "johonkin",
+      "he": "to somewhere (illative)"
+     },
+     {
+      "w": "missään",
+      "p": "",
+      "base": "missään",
+      "he": "anywhere (inessive)"
+     },
+     {
+      "w": "elkkään",
+      "p": "?",
+      "base": "elkkään",
+      "he": "[unclear transcription] (nonsense word)"
+     }
+    ]
+   },
+   {
+    "start": 865.68,
+    "end": 866.64,
+    "fi": "Mitä tarvitaan?",
+    "he": "What is needed?",
+    "std": "Mitä tarvitaan?",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive singular)"
+     },
+     {
+      "w": "tarvitaan",
+      "p": "?",
+      "base": "tarvita",
+      "he": "is needed (passive present)"
+     }
+    ]
+   },
+   {
+    "start": 870.92,
+    "end": 873.12,
+    "fi": "Onko tiedustelu yksikössä?",
+    "he": "Is it in the intelligence unit?",
+    "std": "Onko tiedusteluyksikössä?",
+    "words": [
+     {
+      "w": "Onko",
+      "p": "",
+      "base": "olla",
+      "he": "is (3rd person singular)"
+     },
+     {
+      "w": "tiedustelu",
+      "p": "",
+      "base": "tiedustelu",
+      "he": "intelligence"
+     },
+     {
+      "w": "yksikössä",
+      "p": "?",
+      "base": "yksikkö",
+      "he": "in unit (inessive singular)"
+     }
+    ]
+   },
+   {
+    "start": 874.74,
+    "end": 876.2,
+    "fi": "No hei, Nelsi täällä taas.",
+    "he": "Well hi, Nelsi here again.",
+    "std": "No hei, Nelsi täällä taas.",
+    "words": [
+     {
+      "w": "No",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "hei",
+      "p": ",",
+      "base": "hei",
+      "he": "hi"
+     },
+     {
+      "w": "Nelsi",
+      "p": "",
+      "base": "Nelsi",
+      "he": "Nelsi"
+     },
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "taas",
+      "p": ".",
+      "base": "taas",
+      "he": "again"
+     }
+    ]
+   },
+   {
+    "start": 876.22,
+    "end": 882.76,
+    "fi": "Sampo oli toivonut ravintola-laajakorttia, niin onko mahdollista lähettää sinne tiedustelun joukot?",
+    "he": "Sampo had wished for a restaurant wide card, so is it possible to send intelligence troops there?",
+    "std": "Sampo oli toivonut ravintola-laajakorttia, niin onko mahdollista lähettää sinne tiedustelujoukkoja?",
+    "words": [
+     {
+      "w": "Sampo",
+      "p": "",
+      "base": "Sampo",
+      "he": "Sampo"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "had (past 3rd person singular)"
+     },
+     {
+      "w": "toivonut",
+      "p": "",
+      "base": "toivoa",
+      "he": "wished (past participle)"
+     },
+     {
+      "w": "ravintola-laajakorttia",
+      "p": ",",
+      "base": "ravintola-laajakortti",
+      "he": "restaurant wide card (partitive singular)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "onko",
+      "p": "",
+      "base": "olla",
+      "he": "is (3rd person singular)"
+     },
+     {
+      "w": "mahdollista",
+      "p": "",
+      "base": "mahdollinen",
+      "he": "possible (partitive singular)"
+     },
+     {
+      "w": "lähettää",
+      "p": "",
+      "base": "lähettää",
+      "he": "to send (1st infinitive)"
+     },
+     {
+      "w": "sinne",
+      "p": "",
+      "base": "sinne",
+      "he": "there"
+     },
+     {
+      "w": "tiedustelun",
+      "p": "",
+      "base": "tiedustelu",
+      "he": "intelligence (genitive singular)"
+     },
+     {
+      "w": "joukot",
+      "p": "?",
+      "base": "joukko",
+      "he": "troops (nominative plural)"
+     }
+    ]
+   },
+   {
+    "start": 883.72,
+    "end": 889.7,
+    "fi": "Että haluatko Sampo uusia kokemuksia vai johonkin tuttuun ja turvalliseen ravintolaan mennä?",
+    "he": "Meaning do you want Sampo new experiences or to go to some familiar and safe restaurant?",
+    "std": "Että haluatko Sampo uusia kokemuksia vai johonkin tututtuun ja turvalliseen ravintolaan mennä?",
+    "words": [
+     {
+      "w": "Että",
+      "p": "",
+      "base": "että",
+      "he": "meaning / that"
+     },
+     {
+      "w": "haluatko",
+      "p": "",
+      "base": "haluta",
+      "he": "do you want (2nd person singular)"
+     },
+     {
+      "w": "Sampo",
+      "p": "",
+      "base": "Sampo",
+      "he": "Sampo"
+     },
+     {
+      "w": "uusia",
+      "p": "",
+      "base": "uusi",
+      "he": "new (partitive plural)"
+     },
+     {
+      "w": "kokemuksia",
+      "p": "",
+      "base": "kokemus",
+      "he": "experiences (partitive plural)"
+     },
+     {
+      "w": "vai",
+      "p": "",
+      "base": "vai",
+      "he": "or"
+     },
+     {
+      "w": "johonkin",
+      "p": "",
+      "base": "johonkin",
+      "he": "to somewhere (illative)"
+     },
+     {
+      "w": "tuttuun",
+      "p": "",
+      "base": "tuttu",
+      "he": "to familiar (illative singular)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "turvalliseen",
+      "p": "",
+      "base": "turvallinen",
+      "he": "to safe (illative singular)"
+     },
+     {
+      "w": "ravintolaan",
+      "p": "",
+      "base": "ravintola",
+      "he": "to restaurant (illative singular)"
+     },
+     {
+      "w": "mennä",
+      "p": "?",
+      "base": "mennä",
+      "he": "to go (1st infinitive)"
+     }
+    ]
+   },
+   {
+    "start": 890.8,
+    "end": 892.6,
+    "fi": "Selvä, kiitos.",
+    "he": "Alright, thanks.",
+    "std": "Selvä, kiitos.",
+    "words": [
+     {
+      "w": "Selvä",
+      "p": ",",
+      "base": "selvä",
+      "he": "alright"
+     },
+     {
+      "w": "kiitos",
+      "p": ".",
+      "base": "kiitos",
+      "he": "thanks"
+     }
+    ]
+   },
+   {
+    "start": 905.26,
+    "end": 914.94,
+    "fi": "Tämä on jo todella pannava, ainakaan huomaamaan tästä miten nuo ai hiutaleet tolli",
+    "he": "[unclear transcription] This is already really pannava, at least noticing from this how those ai flakes tolli",
+    "std": "Tämä on jo todella pannava, ainakin huomaamaan tästä miten nuo ai hiutaleet tolli",
+    "words": [
+     {
+      "w": "Tämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (3rd person singular)"
+     },
+     {
+      "w": "jo",
+      "p": "",
+      "base": "jo",
+      "he": "already"
+     },
+     {
+      "w": "todella",
+      "p": "",
+      "base": "todella",
+      "he": "really"
+     },
+     {
+      "w": "pannava",
+      "p": ",",
+      "base": "pannava",
+      "he": "pannava [unclear]"
+     },
+     {
+      "w": "ainakaan",
+      "p": "",
+      "base": "ainakin",
+      "he": "at least"
+     },
+     {
+      "w": "huomaamaan",
+      "p": "",
+      "base": "huomata",
+      "he": "to notice (3rd infinitive illative)"
+     },
+     {
+      "w": "tästä",
+      "p": "",
+      "base": "tämä",
+      "he": "from this (elative singular)"
+     },
+     {
+      "w": "miten",
+      "p": "",
+      "base": "miten",
+      "he": "how"
+     },
+     {
+      "w": "nuo",
+      "p": "",
+      "base": "nuo",
+      "he": "those"
+     },
+     {
+      "w": "ai",
+      "p": "",
+      "base": "ai",
+      "he": "oh / ai"
+     },
+     {
+      "w": "hiutaleet",
+      "p": "",
+      "base": "hiutale",
+      "he": "flakes (nominative plural)"
+     },
+     {
+      "w": "tolli",
+      "p": "",
+      "base": "tolli",
+      "he": "[unclear]"
+     }
+    ]
+   },
+   {
+    "start": 924.9,
+    "end": 927.42,
+    "fi": "taas meillä täällä on seuraava",
+    "he": "again we here have the next",
+    "std": "taas meillä täällä on seuraava",
+    "words": [
+     {
+      "w": "taas",
+      "p": "",
+      "base": "taas",
+      "he": "again"
+     },
+     {
+      "w": "meillä",
+      "p": "",
+      "base": "minä",
+      "he": "we (adessive plural meillä)"
+     },
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (3rd person singular)"
+     },
+     {
+      "w": "seuraava",
+      "p": "",
+      "base": "seuraava",
+      "he": "next"
+     }
+    ]
+   },
+   {
+    "start": 930.76,
+    "end": 937.98,
+    "fi": "eetu, kitaran kaula playstationla ja kotti bändipaita, kuulokkeet ja herkkuja",
+    "he": "eetu, guitar neck playstationla and kotti band shirt, headphones and treats",
+    "std": "eetu, kitaran kaula playstationilla ja koti bändipaita, kuulokkeet ja herkkuja",
+    "words": [
+     {
+      "w": "eetu",
+      "p": ",",
+      "base": "eetu",
+      "he": "eetu"
+     },
+     {
+      "w": "kitaran",
+      "p": "",
+      "base": "kitara",
+      "he": "guitar's (genitive singular)"
+     },
+     {
+      "w": "kaula",
+      "p": "",
+      "base": "kaula",
+      "he": "neck"
+     },
+     {
+      "w": "playstationla",
+      "p": "",
+      "base": "playstationla",
+      "he": "playstation (misspelled adessive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "kotti",
+      "p": "",
+      "base": "kotti",
+      "he": "home (misspelled koti)"
+     },
+     {
+      "w": "bändipaita",
+      "p": ",",
+      "base": "bändipaita",
+      "he": "band shirt"
+     },
+     {
+      "w": "kuulokkeet",
+      "p": "",
+      "base": "kuulokkeet",
+      "he": "headphones"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "herkkuja",
+      "p": "",
+      "base": "herkku",
+      "he": "treats (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 939.3,
+    "end": 940.36,
+    "fi": "bändipaita",
+    "he": "band shirt",
+    "std": "bändipaita",
+    "words": [
+     {
+      "w": "bändipaita",
+      "p": "",
+      "base": "bändipaita",
+      "he": "band shirt"
+     }
+    ]
+   },
+   {
+    "start": 943.06,
+    "end": 953.84,
+    "fi": "mikäköhän bändi on kyseessä jälleen täytyy soittaa tänään on kyllä erityisen paljon näitä että täytyy varmistella täältä",
+    "he": "I wonder which band is in question again I have to call today there is indeed exceptionally many these that I have to confirm from here",
+    "std": "mikäköhän bändi on kyseessä jälleen täytyy soittaa tänään on kyllä erityisen paljon näitä että täytyy varmistella täältä",
+    "words": [
+     {
+      "w": "mikäköhän",
+      "p": "",
+      "base": "mikäköhän",
+      "he": "I wonder which"
+     },
+     {
+      "w": "bändi",
+      "p": "",
+      "base": "bändi",
+      "he": "band"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (3rd person singular)"
+     },
+     {
+      "w": "kyseessä",
+      "p": "",
+      "base": "kyseessä",
+      "he": "in question"
+     },
+     {
+      "w": "jälleen",
+      "p": "",
+      "base": "jälleen",
+      "he": "again"
+     },
+     {
+      "w": "täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "soittaa",
+      "p": "",
+      "base": "soittaa",
+      "he": "to call (1st infinitive)"
+     },
+     {
+      "w": "tänään",
+      "p": "",
+      "base": "tänään",
+      "he": "today"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (3rd person singular)"
+     },
+     {
+      "w": "kyllä",
+      "p": "",
+      "base": "kyllä",
+      "he": "indeed"
+     },
+     {
+      "w": "erityisen",
+      "p": "",
+      "base": "erityinen",
+      "he": "especially (adessive singular)"
+     },
+     {
+      "w": "paljon",
+      "p": "",
+      "base": "paljon",
+      "he": "much / a lot"
+     },
+     {
+      "w": "näitä",
+      "p": "",
+      "base": "tämä",
+      "he": "these (partitive plural)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "varmistella",
+      "p": "",
+      "base": "varmistella",
+      "he": "to confirm (1st infinitive)"
+     },
+     {
+      "w": "täältä",
+      "p": "",
+      "base": "täältä",
+      "he": "from here"
+     }
+    ]
+   },
+   {
+    "start": 956.26,
+    "end": 964.12,
+    "fi": "Etu oli toivonut bändipaitaa, niin olikohan siellä tiedossa jossakin, että mikäköhän bändi on kyseessä?",
+    "he": "Eetu had wished for a band shirt, so was it known somewhere, that I wonder which band is in question?",
+    "std": "Eetu oli toivonut bändipaitaa, niin olikohan siellä tiedossa jossakin, että mikäköhän bändi on kyseessä?",
+    "words": [
+     {
+      "w": "Etu",
+      "p": "",
+      "base": "etu",
+      "he": "Eetu (misspelled Etu)"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "had (past 3rd person singular)"
+     },
+     {
+      "w": "toivonut",
+      "p": "",
+      "base": "toivoa",
+      "he": "wished (past participle)"
+     },
+     {
+      "w": "bändipaitaa",
+      "p": ",",
+      "base": "bändipaita",
+      "he": "band shirt (partitive singular)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "olikohan",
+      "p": "",
+      "base": "olla",
+      "he": "was (past 3rd person + klisi)"
+     },
+     {
+      "w": "siellä",
+      "p": "",
+      "base": "siellä",
+      "he": "there"
+     },
+     {
+      "w": "tiedossa",
+      "p": "",
+      "base": "tieto",
+      "he": "known (inessive singular)"
+     },
+     {
+      "w": "jossakin",
+      "p": ",",
+      "base": "jossakin",
+      "he": "somewhere"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mikäköhän",
+      "p": "",
+      "base": "mikäköhän",
+      "he": "I wonder which"
+     },
+     {
+      "w": "bändi",
+      "p": "",
+      "base": "bändi",
+      "he": "band"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (3rd person singular)"
+     },
+     {
+      "w": "kyseessä",
+      "p": "?",
+      "base": "kyseessä",
+      "he": "in question"
+     }
+    ]
+   },
+   {
+    "start": 965.7,
+    "end": 967.1,
+    "fi": "Selvä, kiitos!",
+    "he": "Alright, thanks!",
+    "std": "Selvä, kiitos!",
+    "words": [
+     {
+      "w": "Selvä",
+      "p": ",",
+      "base": "selvä",
+      "he": "alright"
+     },
+     {
+      "w": "kiitos",
+      "p": "!",
+      "base": "kiitos",
+      "he": "thanks"
+     }
+    ]
+   },
+   {
+    "start": 984.9,
+    "end": 985.82,
+    "fi": "tuolla on jo vinopinen",
+    "he": "[unclear transcription] there is already a sloping pin",
+    "std": "tuolla on jo vinopinen",
+    "words": [
+     {
+      "w": "tuolla",
+      "p": "",
+      "base": "tuolla",
+      "he": "over there"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (3rd person singular)"
+     },
+     {
+      "w": "jo",
+      "p": "",
+      "base": "jo",
+      "he": "already"
+     },
+     {
+      "w": "vinopinen",
+      "p": "",
+      "base": "vinopinen",
+      "he": "[unclear]"
+     }
+    ]
+   },
+   {
+    "start": 986.9,
+    "end": 996.9,
+    "fi": "käynti ja toiipinta Heidi toivoo Marimekon unikkolautasia kaksi kappaletta veden sinisiä kastehelmi juomalaseja Geisha Chocolat",
+    "he": "visit and toiipinta Heidi wishes for Marimekko's poppy plates two pieces water blue Kastehelmi drinking glasses Geisha Chocolat",
+    "std": "käynti ja toiveena Heidi toivoo Marimekon unikkolautasia kaksi kappaletta vedensinisiä kastehelmi-juomalaseja Geisha Chocolat",
+    "words": [
+     {
+      "w": "käynti",
+      "p": "",
+      "base": "käynti",
+      "he": "visit"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "toiipinta",
+      "p": "",
+      "base": "toiipinta",
+      "he": "as a wish (misspelled toiveena)"
+     },
+     {
+      "w": "Heidi",
+      "p": "",
+      "base": "Heidi",
+      "he": "Heidi"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "wishes (3rd person singular)"
+     },
+     {
+      "w": "Marimekon",
+      "p": "",
+      "base": "Marimekko",
+      "he": "Marimekko's (genitive singular)"
+     },
+     {
+      "w": "unikkolautasia",
+      "p": "",
+      "base": "unikkolautanen",
+      "he": "poppy plates (partitive plural)"
+     },
+     {
+      "w": "kaksi",
+      "p": "",
+      "base": "kaksi",
+      "he": "two"
+     },
+     {
+      "w": "kappaletta",
+      "p": "",
+      "base": "kappale",
+      "he": "pieces (partitive singular)"
+     },
+     {
+      "w": "veden",
+      "p": "",
+      "base": "vesi",
+      "he": "water (compounding element)"
+     },
+     {
+      "w": "sinisiä",
+      "p": "",
+      "base": "sininen",
+      "he": "blue (partitive plural, misspelled as veden sinisiä)"
+     },
+     {
+      "w": "kastehelmi",
+      "p": "",
+      "base": "kastehelmi",
+      "he": "Kastehelmi"
+     },
+     {
+      "w": "juomalaseja",
+      "p": "",
+      "base": "juomalasi",
+      "he": "drinking glasses (partitive plural)"
+     },
+     {
+      "w": "Geisha",
+      "p": "",
+      "base": "Geisha",
+      "he": "Geisha"
+     },
+     {
+      "w": "Chocolat",
+      "p": "",
+      "base": "Chocolat",
+      "he": "Chocolat"
+     }
+    ]
+   },
+   {
+    "start": 996.9,
+    "end": 999.9,
+    "fi": "ja Ida Warkin Vanilla Delight laajapakkausta",
+    "he": "and Ida Warki's Vanilla Delight wide pack",
+    "std": "ja Ida Warkin Vanilla Delight -laajapakkausta",
+    "words": [
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "Ida",
+      "p": "",
+      "base": "Ida",
+      "he": "Ida"
+     },
+     {
+      "w": "Warkin",
+      "p": "",
+      "base": "Wark",
+      "he": "Warki's (genitive singular)"
+     },
+     {
+      "w": "Vanilla",
+      "p": "",
+      "base": "Vanilla",
+      "he": "Vanilla"
+     },
+     {
+      "w": "Delight",
+      "p": "",
+      "base": "Delight",
+      "he": "Delight"
+     },
+     {
+      "w": "laajapakkausta",
+      "p": "",
+      "base": "laajapakkaus",
+      "he": "wide package (partitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 1000.9,
+    "end": 1008.46,
+    "fi": "veden sinisiä kastehelmi juomalaseja mutta niitä on kahdenlaisia onko kyseessä nyt jalalliset vai jalattomat juomalaiset",
+    "he": "Water blue Kastehelmi drinking glasses, but there are two kinds, are they now with stems or stemless drinking glasses",
+    "std": "veden sinisiä Kastehelmi-juomalaseja, mutta niitä on kahdenlaisia, onko kyseessä nyt jalalliset vai jalattomat juomalasit",
+    "words": [
+     {
+      "w": "veden",
+      "p": "",
+      "base": "vesi",
+      "he": "water (genitive)"
+     },
+     {
+      "w": "sinisiä",
+      "p": "",
+      "base": "sininen",
+      "he": "blue (plural partitive)"
+     },
+     {
+      "w": "kastehelmi",
+      "p": "",
+      "base": "kastehelmi",
+      "he": "dewdrop (part of compound name)"
+     },
+     {
+      "w": "juomalaseja",
+      "p": "",
+      "base": "juomalasi",
+      "he": "drinking glass (plural partitive)"
+     },
+     {
+      "w": "mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "niitä",
+      "p": "",
+      "base": "ne",
+      "he": "they (partitive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "kahdenlaisia",
+      "p": "",
+      "base": "kahdenlainen",
+      "he": "of two kinds (partitive)"
+     },
+     {
+      "w": "onko",
+      "p": "",
+      "base": "olla",
+      "he": "is (interrogative)"
+     },
+     {
+      "w": "kyseessä",
+      "p": "",
+      "base": "kyseessä",
+      "he": "at issue"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "jalalliset",
+      "p": "",
+      "base": "jalallinen",
+      "he": "with stems (plural nominative)"
+     },
+     {
+      "w": "vai",
+      "p": "",
+      "base": "vai",
+      "he": "or"
+     },
+     {
+      "w": "jalattomat",
+      "p": "",
+      "base": "jalaton",
+      "he": "stemless (plural nominative)"
+     },
+     {
+      "w": "juomalaiset",
+      "p": "",
+      "base": "juomalainen",
+      "he": "drinking glasses (misheard/slang for juomalasit)"
+     }
+    ]
+   },
+   {
+    "start": 1014.9,
+    "end": 1016.4,
+    "fi": "Onko tiedusteluyksikössä?",
+    "he": "Is anyone in the reconnaissance unit?",
+    "std": "Onko tiedusteluyksikössä ketään?",
+    "words": [
+     {
+      "w": "Onko",
+      "p": "",
+      "base": "olla",
+      "he": "is (interrogative)"
+     },
+     {
+      "w": "tiedusteluyksikössä",
+      "p": "?",
+      "base": "tiedusteluyksikkö",
+      "he": "reconnaissance unit (inessive)"
+     }
+    ]
+   },
+   {
+    "start": 1016.48,
+    "end": 1019.58,
+    "fi": "Taas täytyisi lähettää Heidi luokse tiedustelijoita.",
+    "he": "Again, scouts would need to be sent to Heidi.",
+    "std": "Taas täytyisi lähettää Heidille tiedustelijoita.",
+    "words": [
+     {
+      "w": "Taas",
+      "p": "",
+      "base": "taas",
+      "he": "again"
+     },
+     {
+      "w": "täytyisi",
+      "p": "",
+      "base": "täytyisi",
+      "he": "would need to"
+     },
+     {
+      "w": "lähettää",
+      "p": "",
+      "base": "lähettää",
+      "he": "to send"
+     },
+     {
+      "w": "Heidi",
+      "p": "",
+      "base": "Heidi",
+      "he": "Heidi (allative)"
+     },
+     {
+      "w": "luokse",
+      "p": "",
+      "base": "luokse",
+      "he": "to the place of"
+     },
+     {
+      "w": "tiedustelijoita",
+      "p": ".",
+      "base": "tiedustelija",
+      "he": "reconnaissance scout (plural partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1020.32,
+    "end": 1023.38,
+    "fi": "Hän toivoo veden sinisiä kastehelmi-juomalaseja.",
+    "he": "She wishes for water-blue Kastehelmi drinking glasses.",
+    "std": "Hän toivoo veden sinisiä Kastehelmi-juomalaseja.",
+    "words": [
+     {
+      "w": "Hän",
+      "p": "",
+      "base": "hän",
+      "he": "she"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoo",
+      "he": "wishes"
+     },
+     {
+      "w": "veden",
+      "p": "",
+      "base": "vesi",
+      "he": "water (genitive)"
+     },
+     {
+      "w": "sinisiä",
+      "p": "",
+      "base": "sininen",
+      "he": "blue (plural partitive)"
+     },
+     {
+      "w": "kastehelmi-juomalaseja",
+      "p": ".",
+      "base": "kastehelmi-juomalasi",
+      "he": "Kastehelmi drinking glass (plural partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1023.48,
+    "end": 1032.96,
+    "fi": "Mutta nyt tarvitsisi tietää, onko Heidillä jalallisia vai jalattomia kastehelmi-juomalaseja,",
+    "he": "But now it would be necessary to know whether Heidi has stemmed or stemless Kastehelmi drinking glasses,",
+    "std": "Mutta nyt pitäisi tietää, onko Heidillä jalallisia vai jalattomia Kastehelmi-juomalaseja,",
+    "words": [
+     {
+      "w": "Mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "tarvitsisi",
+      "p": "",
+      "base": "tarvita",
+      "he": "would need (conditional)"
+     },
+     {
+      "w": "tietää",
+      "p": ",",
+      "base": "tietää",
+      "he": "to know"
+     },
+     {
+      "w": "onko",
+      "p": "",
+      "base": "olla",
+      "he": "is (interrogative)"
+     },
+     {
+      "w": "Heidillä",
+      "p": "",
+      "base": "Heidi",
+      "he": "Heidi (adessive)"
+     },
+     {
+      "w": "jalallisia",
+      "p": "",
+      "base": "jalallinen",
+      "he": "with stems (plural partitive)"
+     },
+     {
+      "w": "vai",
+      "p": "",
+      "base": "vai",
+      "he": "or"
+     },
+     {
+      "w": "jalattomia",
+      "p": "",
+      "base": "jalaton",
+      "he": "stemless (plural partitive)"
+     },
+     {
+      "w": "kastehelmi-juomalaseja",
+      "p": ",",
+      "base": "kastehelmi-juomalasi",
+      "he": "Kastehelmi drinking glass (plural partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1033.7,
+    "end": 1036.88,
+    "fi": "jos lähetät sinne jonkun tarkistamaan tilanteen.",
+    "he": "if you send someone there to check the situation.",
+    "std": "jos lähetät sinne jonkun tarkistamaan tilanteen.",
+    "words": [
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "lähetät",
+      "p": "",
+      "base": "lähetät",
+      "he": "you send"
+     },
+     {
+      "w": "sinne",
+      "p": "",
+      "base": "sinne",
+      "he": "there"
+     },
+     {
+      "w": "jonkun",
+      "p": "",
+      "base": "joku",
+      "he": "someone (partitive)"
+     },
+     {
+      "w": "tarkistamaan",
+      "p": "",
+      "base": "tarkistaa",
+      "he": "to check (illative action)"
+     },
+     {
+      "w": "tilanteen",
+      "p": ".",
+      "base": "tilanne",
+      "he": "situation (genitive)"
+     }
+    ]
+   },
+   {
+    "start": 1040.0,
+    "end": 1041.12,
+    "fi": "Kiitos.",
+    "he": "Thank you.",
+    "std": "Kiitos.",
+    "words": [
+     {
+      "w": "Kiitos",
+      "p": ".",
+      "base": "kiitos",
+      "he": "thank you"
+     }
+    ]
+   },
+   {
+    "start": 1041.12,
+    "end": 1046.2,
+    "fi": "Eli nyt on tarkistuksessa sitten kasteita.",
+    "he": "So now dews are being checked then.",
+    "std": "Eli nyt on tarkistuksessa sitten kastehelmet.",
+    "words": [
+     {
+      "w": "Eli",
+      "p": "",
+      "base": "eli",
+      "he": "so"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tarkistuksessa",
+      "p": "",
+      "base": "tarkistus",
+      "he": "check, inspection (inessive)"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "kasteita",
+      "p": ".",
+      "base": "kaste",
+      "he": "dew (plural partitive, likely meant Kastehelmi)"
+     }
+    ]
+   },
+   {
+    "start": 1058.02,
+    "end": 1065.52,
+    "fi": "Elsa toivoo lainerautaa, imuria, leivänpahdinta, lakanoita ja pökkää.",
+    "he": "Elsa wishes for a curling iron, a vacuum cleaner, a toaster, bedsheets, and a plug/knob.",
+    "std": "Elsa toivoo hiustenkiharrinta, imuria, leivänpaahdinta, lakanoita ja johtoa.",
+    "words": [
+     {
+      "w": "Elsa",
+      "p": "",
+      "base": "Elsa",
+      "he": "Elsa"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoo",
+      "he": "wishes"
+     },
+     {
+      "w": "lainerautaa",
+      "p": ",",
+      "base": "lainerauta",
+      "he": "hair waver (partitive)"
+     },
+     {
+      "w": "imuria",
+      "p": ",",
+      "base": "imuri",
+      "he": "vacuum cleaner (partitive)"
+     },
+     {
+      "w": "leivänpahdinta",
+      "p": ",",
+      "base": "leivänpahdin",
+      "he": "toaster (misspelled, partitive)"
+     },
+     {
+      "w": "lakanoita",
+      "p": "",
+      "base": "lakana",
+      "he": "bedsheet (plural partitive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "pökkää",
+      "p": ".",
+      "base": "pökkää",
+      "he": "pökkää (colloquial/misheard word)"
+     }
+    ]
+   },
+   {
+    "start": 1066.42,
+    "end": 1069.0,
+    "fi": "Onnistuu, onnistuu, onnistuu.",
+    "he": "Succeeds, succeeds, succeeds.",
+    "std": "Onnistuu, onnistuu, onnistuu.",
+    "words": [
+     {
+      "w": "Onnistuu",
+      "p": ",",
+      "base": "onnistua",
+      "he": "succeeds"
+     },
+     {
+      "w": "onnistuu",
+      "p": ",",
+      "base": "onnistua",
+      "he": "succeeds"
+     },
+     {
+      "w": "onnistuu",
+      "p": ".",
+      "base": "onnistua",
+      "he": "succeeds"
+     }
+    ]
+   },
+   {
+    "start": 1073.96,
+    "end": 1080.9,
+    "fi": "Titi toivoo ASMR mukia, näppäimurhaa, pelikiertää ja nappikurkkuja",
+    "he": "Titi wishes for an ASMR mug, a keyboard vacuum, a game tour and button cucumbers",
+    "std": "Titi toivoo ASMR-mukia, näppäimistöimuria, pelikiertuetta ja nappikurkkuja",
+    "words": [
+     {
+      "w": "Titi",
+      "p": "",
+      "base": "Titi",
+      "he": "Titi"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoo",
+      "he": "wishes"
+     },
+     {
+      "w": "ASMR",
+      "p": "",
+      "base": "ASMR",
+      "he": "ASMR"
+     },
+     {
+      "w": "mukia",
+      "p": ",",
+      "base": "muki",
+      "he": "mug (partitive)"
+     },
+     {
+      "w": "näppäimurhaa",
+      "p": ",",
+      "base": "näppäimurhaa",
+      "he": "keyboard vacuum (misheard/slang)"
+     },
+     {
+      "w": "pelikiertää",
+      "p": "",
+      "base": "pelikiertää",
+      "he": "game tour (misheard)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "nappikurkkuja",
+      "p": "",
+      "base": "nappikurkku",
+      "he": "button cucumber (plural partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1084.22,
+    "end": 1087.92,
+    "fi": "aloittaako hän sitten oman ASMR kanavaan?",
+    "he": "is she then starting her own ASMR channel?",
+    "std": "aloittaako hän sitten oman ASMR-kanavansa?",
+    "words": [
+     {
+      "w": "aloittaako",
+      "p": "",
+      "base": "aloittaa",
+      "he": "starts (interrogative)"
+     },
+     {
+      "w": "hän",
+      "p": "",
+      "base": "hän",
+      "he": "she"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "oman",
+      "p": "",
+      "base": "oma",
+      "he": "own (genitive)"
+     },
+     {
+      "w": "ASMR",
+      "p": "",
+      "base": "ASMR",
+      "he": "ASMR"
+     },
+     {
+      "w": "kanavaan",
+      "p": "?",
+      "base": "kanava",
+      "he": "channel (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1088.02,
+    "end": 1097.6,
+    "fi": "täytyy käydä kurkkaamassa jos näin on toivotan hänelle paljon onnea ja menestystä ja rohkeutta",
+    "he": "must go and take a peek if this is so, I wish her a lot of luck and success and courage",
+    "std": "täytyy käydä kurkkaamassa, jos näin on, toivotan hänelle paljon onnea, menestystä ja rohkeutta",
+    "words": [
+     {
+      "w": "täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "käydä",
+      "p": "",
+      "base": "käydä",
+      "he": "to visit"
+     },
+     {
+      "w": "kurkkaamassa",
+      "p": "",
+      "base": "kurkata",
+      "he": "to peek (illative action)"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "näin",
+      "p": "",
+      "base": "näin",
+      "he": "like this"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "toivotan",
+      "p": "",
+      "base": "toivottaa",
+      "he": "I wish"
+     },
+     {
+      "w": "hänelle",
+      "p": "",
+      "base": "hän",
+      "he": "she (allative)"
+     },
+     {
+      "w": "paljon",
+      "p": "",
+      "base": "paljon",
+      "he": "a lot"
+     },
+     {
+      "w": "onnea",
+      "p": "",
+      "base": "onni",
+      "he": "luck (partitive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "menestystä",
+      "p": "",
+      "base": "menestys",
+      "he": "success (partitive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "rohkeutta",
+      "p": "",
+      "base": "rohkeus",
+      "he": "courage (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1100.2,
+    "end": 1103.24,
+    "fi": "Sensei551, toi voi olla bleikka lahjakortti",
+    "he": "Sensei551, that might be a blank gift card",
+    "std": "Sensei551, tuo voi olla vaikka lahjakortti",
+    "words": [
+     {
+      "w": "Sensei551",
+      "p": ",",
+      "base": "Sensei551",
+      "he": "Sensei551"
+     },
+     {
+      "w": "toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that"
+     },
+     {
+      "w": "voi",
+      "p": "",
+      "base": "voi",
+      "he": "can"
+     },
+     {
+      "w": "olla",
+      "p": "",
+      "base": "olla",
+      "he": "be"
+     },
+     {
+      "w": "bleikka",
+      "p": "",
+      "base": "bleikka",
+      "he": "blank (misheard/slang)"
+     },
+     {
+      "w": "lahjakortti",
+      "p": "",
+      "base": "lahjakortti",
+      "he": "gift card"
+     }
+    ]
+   },
+   {
+    "start": 1107.6,
+    "end": 1108.0,
+    "fi": "Sensei?",
+    "he": "Sensei?",
+    "std": "Sensei?",
+    "words": [
+     {
+      "w": "Sensei",
+      "p": "?",
+      "base": "Sensei",
+      "he": "Sensei"
+     }
+    ]
+   },
+   {
+    "start": 1109.92,
+    "end": 1111.82,
+    "fi": "Kyllä minä hänet muistan",
+    "he": "Sure I remember him",
+    "std": "Kyllä minä hänet muistan",
+    "words": [
+     {
+      "w": "Kyllä",
+      "p": "",
+      "base": "kyllä",
+      "he": "indeed"
+     },
+     {
+      "w": "minä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "hänet",
+      "p": "",
+      "base": "hän",
+      "he": "he/she (accusative)"
+     },
+     {
+      "w": "muistan",
+      "p": "",
+      "base": "muistaa",
+      "he": "I remember"
+     }
+    ]
+   },
+   {
+    "start": 1114.02,
+    "end": 1114.98,
+    "fi": "Onnistuu",
+    "he": "Succeeds",
+    "std": "Onnistuu",
+    "words": [
+     {
+      "w": "Onnistuu",
+      "p": "",
+      "base": "onnistua",
+      "he": "succeeds"
+     }
+    ]
+   },
+   {
+    "start": 1118.6,
+    "end": 1120.72,
+    "fi": "Onpas tiukasti laitettu",
+    "he": "It is tightly put",
+    "std": "Onpas tiukasti laitettu",
+    "words": [
+     {
+      "w": "Onpas",
+      "p": "",
+      "base": "olla",
+      "he": "is (emphatic)"
+     },
+     {
+      "w": "tiukasti",
+      "p": "",
+      "base": "tiukasti",
+      "he": "tightly"
+     },
+     {
+      "w": "laitettu",
+      "p": "",
+      "base": "laittaa",
+      "he": "put (past participle)"
+     }
+    ]
+   },
+   {
+    "start": 1130.9,
+    "end": 1142.66,
+    "fi": "tästäkin puuttui lähettäjä sääkammasarja, pörrösukat, suklaata, jouluinen ristikylät ja lautapeli mikäkään lautapeli on kyseessä",
+    "he": "this one also lacked a sender weather comb set, fluffy socks, chocolate, a Christmas cross village and a board game what board game is in question",
+    "std": "tästäkin puuttui lähettäjä, säätiedotussarja, pörrösukat, suklaata, jouluinen ristipistotyö ja lautapeli, mikäkään lautapeli on kyseessä",
+    "words": [
+     {
+      "w": "tästäkin",
+      "p": "",
+      "base": "tämä",
+      "he": "this (elative + kin)"
+     },
+     {
+      "w": "puuttui",
+      "p": "",
+      "base": "puuttua",
+      "he": "was missing"
+     },
+     {
+      "w": "lähettäjä",
+      "p": "",
+      "base": "lähettäjä",
+      "he": "sender"
+     },
+     {
+      "w": "sääkammasarja",
+      "p": ",",
+      "base": "sääkammasarja",
+      "he": "weather comb set (unclear)"
+     },
+     {
+      "w": "pörrösukat",
+      "p": ",",
+      "base": "pörrösukka",
+      "he": "fluffy sock (plural nominative)"
+     },
+     {
+      "w": "suklaata",
+      "p": ",",
+      "base": "suklaa",
+      "he": "chocolate (partitive)"
+     },
+     {
+      "w": "jouluinen",
+      "p": "",
+      "base": "jouluinen",
+      "he": "Christmas (nominative)"
+     },
+     {
+      "w": "ristikylät",
+      "p": "",
+      "base": "ristikylät",
+      "he": "cross villages (unclear)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "lautapeli",
+      "p": "",
+      "base": "lautapeli",
+      "he": "board game"
+     },
+     {
+      "w": "mikäkään",
+      "p": "",
+      "base": "mikäkään",
+      "he": "any (partitive/illative form)"
+     },
+     {
+      "w": "lautapeli",
+      "p": "",
+      "base": "lautapeli",
+      "he": "board game"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "kyseessä",
+      "p": "",
+      "base": "kyseessä",
+      "he": "at issue"
+     }
+    ]
+   },
+   {
+    "start": 1143.6,
+    "end": 1150.14,
+    "fi": "eli täytyy selvittää kuka ja mikä lautapeli on",
+    "he": "so it must be figured out who and what board game it is",
+    "std": "eli täytyy selvittää, kuka ja mikä lautapeli on kyseessä",
+    "words": [
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": "so"
+     },
+     {
+      "w": "täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "selvittää",
+      "p": "",
+      "base": "selvittää",
+      "he": "to figure out"
+     },
+     {
+      "w": "kuka",
+      "p": "",
+      "base": "kuka",
+      "he": "who"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "what"
+     },
+     {
+      "w": "lautapeli",
+      "p": "",
+      "base": "lautapeli",
+      "he": "board game"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     }
+    ]
+   },
+   {
+    "start": 1158.06,
+    "end": 1166.8,
+    "fi": "Onko tiedusteluyksikössä? Meillä puuttuu tämä asia jälleen. Lähettäjä on kadonnut tosi matkalla, mistä kirja on saapunut tänne.",
+    "he": "Is anyone in the reconnaissance unit? We are missing this matter again. The sender has disappeared on the real journey from where the book has arrived here.",
+    "std": "Onko tiedusteluyksikössä ketään? Meiltä puuttuu tämä asia jälleen. Lähettäjä on kadonnut jonnekin matkalla, mistä kirja on saapunut tänne.",
+    "words": [
+     {
+      "w": "Onko",
+      "p": "",
+      "base": "olla",
+      "he": "is (interrogative)"
+     },
+     {
+      "w": "tiedusteluyksikössä",
+      "p": "?",
+      "base": "tiedusteluyksikkö",
+      "he": "reconnaissance unit (inessive)"
+     },
+     {
+      "w": "Meillä",
+      "p": "",
+      "base": "me",
+      "he": "we (ablative)"
+     },
+     {
+      "w": "puuttuu",
+      "p": "",
+      "base": "puuttua",
+      "he": "is missing"
+     },
+     {
+      "w": "tämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "asia",
+      "p": "",
+      "base": "asia",
+      "he": "matter"
+     },
+     {
+      "w": "jälleen",
+      "p": ".",
+      "base": "jälleen",
+      "he": "again"
+     },
+     {
+      "w": "Lähettäjä",
+      "p": "",
+      "base": "lähettäjä",
+      "he": "sender"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has"
+     },
+     {
+      "w": "kadonnut",
+      "p": "",
+      "base": "kadota",
+      "he": "disappeared"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "matkalla",
+      "p": ",",
+      "base": "matka",
+      "he": "journey (adessive)"
+     },
+     {
+      "w": "mistä",
+      "p": "",
+      "base": "mistä",
+      "he": "from where"
+     },
+     {
+      "w": "kirja",
+      "p": "",
+      "base": "kirja",
+      "he": "book"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has"
+     },
+     {
+      "w": "saapunut",
+      "p": "",
+      "base": "saapua",
+      "he": "arrived"
+     },
+     {
+      "w": "tänne",
+      "p": ".",
+      "base": "tänne",
+      "he": "here"
+     }
+    ]
+   },
+   {
+    "start": 1166.98,
+    "end": 1172.32,
+    "fi": "Ja sitten täytyisi samalla vielä tiedustella, että mikä lautapeli on kyseessä.",
+    "he": "And then at the same time it would need to be inquired what board game is in question.",
+    "std": "Ja sitten täytyisi samalla vielä tiedustella, että mikä lautapeli on kyseessä.",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "täytyisi",
+      "p": "",
+      "base": "täytyisi",
+      "he": "would need to"
+     },
+     {
+      "w": "samalla",
+      "p": "",
+      "base": "samalla",
+      "he": "at the same time"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "still"
+     },
+     {
+      "w": "tiedustella",
+      "p": ",",
+      "base": "tiedustella",
+      "he": "to inquire"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "what"
+     },
+     {
+      "w": "lautapeli",
+      "p": "",
+      "base": "lautapeli",
+      "he": "board game"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "kyseessä",
+      "p": ".",
+      "base": "kyseessä",
+      "he": "at issue"
+     }
+    ]
+   },
+   {
+    "start": 1173.34,
+    "end": 1177.52,
+    "fi": "Mä laitan tämän tulemaan taas teille sinne, niin pääsette jälkiin.",
+    "he": "I'll have this coming to you there again, so you can get to the tracks.",
+    "std": "Mä laitan tämän tulemaan taas teille sinne, niin pääsette jäljille.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "laitan",
+      "p": "",
+      "base": "laittaa",
+      "he": "I put"
+     },
+     {
+      "w": "tämän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (partitive)"
+     },
+     {
+      "w": "tulemaan",
+      "p": "",
+      "base": "tulla",
+      "he": "coming (illative action)"
+     },
+     {
+      "w": "taas",
+      "p": "",
+      "base": "taas",
+      "he": "again"
+     },
+     {
+      "w": "teille",
+      "p": "",
+      "base": "sinä",
+      "he": "you (plural, allative)"
+     },
+     {
+      "w": "sinne",
+      "p": ",",
+      "base": "sinne",
+      "he": "there"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "pääsette",
+      "p": "",
+      "base": "päästä",
+      "he": "you get"
+     },
+     {
+      "w": "jälkiin",
+      "p": ".",
+      "base": "jälki",
+      "he": "tracks (illative plural, colloquial form)"
+     }
+    ]
+   },
+   {
+    "start": 1179.0,
+    "end": 1182.22,
+    "fi": "Noin, tuliko perille? No niin, hyvä, kiitos.",
+    "he": "There, did it arrive? Well then, good, thank you.",
+    "std": "Noin, tuliko perille? No niin, hyvä, kiitos.",
+    "words": [
+     {
+      "w": "Noin",
+      "p": ",",
+      "base": "noin",
+      "he": "like that"
+     },
+     {
+      "w": "tuliko",
+      "p": "",
+      "base": "tulla",
+      "he": "did arrive (interrogative)"
+     },
+     {
+      "w": "perille",
+      "p": "?",
+      "base": "perille",
+      "he": "to destination"
+     },
+     {
+      "w": "No",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "niin",
+      "p": ",",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "hyvä",
+      "p": ",",
+      "base": "hyvä",
+      "he": "good"
+     },
+     {
+      "w": "kiitos",
+      "p": ".",
+      "base": "kiitos",
+      "he": "thank you"
+     }
+    ]
+   },
+   {
+    "start": 1191.88,
+    "end": 1193.0,
+    "fi": "kuuluu?",
+    "he": "can be heard?",
+    "std": "kuuluu?",
+    "words": [
+     {
+      "w": "kuuluu",
+      "p": "?",
+      "base": "kuulua",
+      "he": "can be heard"
+     }
+    ]
+   },
+   {
+    "start": 1196.18,
+    "end": 1197.84,
+    "fi": "kylläkin on kuulu",
+    "he": "actually is heard",
+    "std": "kylläkin on kuuluva",
+    "words": [
+     {
+      "w": "kylläkin",
+      "p": "",
+      "base": "kylläkin",
+      "he": "indeed"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "kuulu",
+      "p": "",
+      "base": "kuulu",
+      "he": "heard"
+     }
+    ]
+   },
+   {
+    "start": 1202.1,
+    "end": 1205.24,
+    "fi": "kohta alkaa vuorovaipumaankin kuuluu",
+    "he": "soon starts to interact as well can be heard",
+    "std": "kohta alkaa vuorovaikuttaakin, kuuluu",
+    "words": [
+     {
+      "w": "kohta",
+      "p": "",
+      "base": "kohta",
+      "he": "soon"
+     },
+     {
+      "w": "alkaa",
+      "p": "",
+      "base": "alkaa",
+      "he": "starts"
+     },
+     {
+      "w": "vuorovaipumaankin",
+      "p": "",
+      "base": "vuorovaipumaankin",
+      "he": "to interact as well (misspelled)"
+     },
+     {
+      "w": "kuuluu",
+      "p": "",
+      "base": "kuulua",
+      "he": "is heard"
+     }
+    ]
+   },
+   {
+    "start": 1209.0,
+    "end": 1218.86,
+    "fi": "tuli alkaa hiipumaan tuolta mimi toivoo marimekon astioita, suoristusrauta Tää on meikkipeiliä valolla, meikkipussukka ja leppälippuja.",
+    "he": "the fire starts to fade from there Mimi wishes for Marimekko dishes, a straightening iron This is a makeup mirror with light, a makeup bag and flag banners.",
+    "std": "tuli alkaa hiipumaan tuolta. Mimi toivoo Marimekon astioita, suoristusrautaa, tällaisen meikkipeilin valolla, meikkipussukan ja leppälippuja.",
+    "words": [
+     {
+      "w": "tuli",
+      "p": "",
+      "base": "tuli",
+      "he": "fire"
+     },
+     {
+      "w": "alkaa",
+      "p": "",
+      "base": "alkaa",
+      "he": "starts"
+     },
+     {
+      "w": "hiipumaan",
+      "p": "",
+      "base": "hiipua",
+      "he": "to fade (illative action)"
+     },
+     {
+      "w": "tuolta",
+      "p": "",
+      "base": "tuolta",
+      "he": "from there"
+     },
+     {
+      "w": "mimi",
+      "p": "",
+      "base": "mimi",
+      "he": "Mimi"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoo",
+      "he": "wishes"
+     },
+     {
+      "w": "marimekon",
+      "p": "",
+      "base": "Marimekko",
+      "he": "Marimekko (genitive)"
+     },
+     {
+      "w": "astioita",
+      "p": ",",
+      "base": "astia",
+      "he": "dish (plural partitive)"
+     },
+     {
+      "w": "suoristusrauta",
+      "p": "",
+      "base": "suoristusrauta",
+      "he": "straightening iron (partitive)"
+     },
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tää",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "meikkipeiliä",
+      "p": "",
+      "base": "meikkipeili",
+      "he": "makeup mirror (partitive)"
+     },
+     {
+      "w": "valolla",
+      "p": ",",
+      "base": "valo",
+      "he": "light (adessive)"
+     },
+     {
+      "w": "meikkipussukka",
+      "p": "",
+      "base": "meikkipussukka",
+      "he": "makeup bag"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "leppälippuja",
+      "p": ".",
+      "base": "leppälippu",
+      "he": "alder flag/banner (plural partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1220.38,
+    "end": 1223.78,
+    "fi": "Voi miimi, mitkäkään Marimekon astiat on kyseessä.",
+    "he": "Oh Mimi, what Marimekko dishes are in question.",
+    "std": "Voi Mimi, mitkä Marimekon astiat ovat kyseessä.",
+    "words": [
+     {
+      "w": "Voi",
+      "p": "",
+      "base": "voi",
+      "he": "oh"
+     },
+     {
+      "w": "miimi",
+      "p": ",",
+      "base": "miimi",
+      "he": "Mimi"
+     },
+     {
+      "w": "mitkäkään",
+      "p": "",
+      "base": "mitkäkään",
+      "he": "any / what on earth (plural nominative)"
+     },
+     {
+      "w": "Marimekon",
+      "p": "",
+      "base": "Marimekko",
+      "he": "Marimekko (genitive)"
+     },
+     {
+      "w": "astiat",
+      "p": "",
+      "base": "astia",
+      "he": "dishes (plural nominative)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "are"
+     },
+     {
+      "w": "kyseessä",
+      "p": ".",
+      "base": "kyseessä",
+      "he": "at issue"
+     }
+    ]
+   },
+   {
+    "start": 1231.38,
+    "end": 1233.34,
+    "fi": "Onko tiedusteluyksikössä?",
+    "he": "Is anyone in the reconnaissance unit?",
+    "std": "Onko tiedusteluyksikössä ketään?",
+    "words": [
+     {
+      "w": "Onko",
+      "p": "",
+      "base": "olla",
+      "he": "is (interrogative)"
+     },
+     {
+      "w": "tiedusteluyksikössä",
+      "p": "?",
+      "base": "tiedusteluyksikkö",
+      "he": "reconnaissance unit (inessive)"
+     }
+    ]
+   },
+   {
+    "start": 1234.26,
+    "end": 1243.14,
+    "fi": "Mimi toivoo Marimekon astioita, mutta sinne olisi hyvä lähettää tiedustelijat, että menee varmasti sitten oikea sarja.",
+    "he": "Mimi hopes for Marimekko dishes, but it would be good to send scouts there so that the right series definitely goes.",
+    "std": "Mimi toivoo Marimekon astioita, mutta sinne olisi hyvä lähettää tiedustelijat, että menee varmasti sitten oikea sarja.",
+    "words": [
+     {
+      "w": "Mimi",
+      "p": "",
+      "base": "Mimi",
+      "he": "Mimi"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "hopes (present 3rd person singular)"
+     },
+     {
+      "w": "Marimekon",
+      "p": "",
+      "base": "Marimekko",
+      "he": "Marimekko's (genitive singular)"
+     },
+     {
+      "w": "astioita",
+      "p": ",",
+      "base": "astia",
+      "he": "dishes (partitive plural)"
+     },
+     {
+      "w": "mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "sinne",
+      "p": "",
+      "base": "sinne",
+      "he": "there"
+     },
+     {
+      "w": "olisi",
+      "p": "",
+      "base": "olla",
+      "he": "would be (conditional)"
+     },
+     {
+      "w": "hyvä",
+      "p": "",
+      "base": "hyvä",
+      "he": "good"
+     },
+     {
+      "w": "lähettää",
+      "p": "",
+      "base": "lähettää",
+      "he": "to send"
+     },
+     {
+      "w": "tiedustelijat",
+      "p": ",",
+      "base": "tiedustelija",
+      "he": "scouts (nominative plural)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "menee",
+      "p": "",
+      "base": "mennä",
+      "he": "goes (present 3rd person singular)"
+     },
+     {
+      "w": "varmasti",
+      "p": "",
+      "base": "varmasti",
+      "he": "surely"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "oikea",
+      "p": "",
+      "base": "oikea",
+      "he": "right"
+     },
+     {
+      "w": "sarja",
+      "p": ".",
+      "base": "sarja",
+      "he": "series"
+     }
+    ]
+   },
+   {
+    "start": 1243.8,
+    "end": 1244.78,
+    "fi": "Kiitos.",
+    "he": "Thank you.",
+    "std": "Kiitos.",
+    "words": [
+     {
+      "w": "Kiitos",
+      "p": ".",
+      "base": "kiitos",
+      "he": "thanks"
+     }
+    ]
+   },
+   {
+    "start": 1252.14,
+    "end": 1263.3,
+    "fi": "vielä on kolme kirjettä sitten on vuorolautta tältä leirältä nonna toivoo farsiimuria, hajuvettä",
+    "he": "there are still three letters then there is a scheduled ferry from this camp, Nonna hopes for face cream, perfume",
+    "std": "Vielä on kolme kirjettä, sitten on vuorolautta tältä leiriltä. Nonna toivoo kasvovoidetta, hajuvettä",
+    "words": [
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "still"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (present 3rd person singular)"
+     },
+     {
+      "w": "kolme",
+      "p": "",
+      "base": "kolme",
+      "he": "three"
+     },
+     {
+      "w": "kirjettä",
+      "p": "",
+      "base": "kirje",
+      "he": "letter (partitive singular)"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (present 3rd person singular)"
+     },
+     {
+      "w": "vuorolautta",
+      "p": "",
+      "base": "vuorolautta",
+      "he": "scheduled ferry"
+     },
+     {
+      "w": "tältä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (ablative singular)"
+     },
+     {
+      "w": "leirältä",
+      "p": "",
+      "base": "leiri",
+      "he": "camp (ablative singular)"
+     },
+     {
+      "w": "nonna",
+      "p": "",
+      "base": "Nonna",
+      "he": "Nonna"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "hopes (present 3rd person singular)"
+     },
+     {
+      "w": "farsiimuria",
+      "p": ",",
+      "base": "farsiimuria",
+      "he": "[unclear transcription] face cream (partitive singular)"
+     },
+     {
+      "w": "hajuvettä",
+      "p": "",
+      "base": "hajuvesi",
+      "he": "perfume (partitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 1263.3,
+    "end": 1268.78,
+    "fi": "lippuja palettiin polennan käsilaukko ja kerastaisin serumia",
+    "he": "[unclear transcription] tickets to palette, [unclear transcription] handbag and Kerastase serum",
+    "std": "[unclear transcription] lippuja palettiin, [unclear transcription] käsilaukku ja Kérastase-seerumia",
+    "words": [
+     {
+      "w": "lippuja",
+      "p": "",
+      "base": "lippu",
+      "he": "tickets (partitive plural)"
+     },
+     {
+      "w": "palettiin",
+      "p": "",
+      "base": "paletti",
+      "he": "palette (illative singular)"
+     },
+     {
+      "w": "polennan",
+      "p": "",
+      "base": "polenta",
+      "he": "[unclear transcription]"
+     },
+     {
+      "w": "käsilaukko",
+      "p": "",
+      "base": "käsilaukko",
+      "he": "handbag (colloquial)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "kerastaisin",
+      "p": "",
+      "base": "kerastaisin",
+      "he": "[unclear transcription] Kerastase (conditional 1st person singular)"
+     },
+     {
+      "w": "serumia",
+      "p": "",
+      "base": "seerumi",
+      "he": "serum (partitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 1272.06,
+    "end": 1273.46,
+    "fi": "nonna",
+    "he": "Nonna",
+    "std": "Nonna",
+    "words": [
+     {
+      "w": "nonna",
+      "p": "",
+      "base": "Nonna",
+      "he": "Nonna"
+     }
+    ]
+   },
+   {
+    "start": 1278.84,
+    "end": 1286.64,
+    "fi": "löytyikö täältä noin tiedot ja minun omasta takaa",
+    "he": "were the information found here and from my own accord",
+    "std": "Löytyikö täältä noin tiedot ja minun omasta takaa",
+    "words": [
+     {
+      "w": "löytyikö",
+      "p": "",
+      "base": "löytyä",
+      "he": "was found (past 3rd person singular + clitic)"
+     },
+     {
+      "w": "täältä",
+      "p": "",
+      "base": "täältä",
+      "he": "from here"
+     },
+     {
+      "w": "noin",
+      "p": "",
+      "base": "noin",
+      "he": "about"
+     },
+     {
+      "w": "tiedot",
+      "p": "",
+      "base": "tieto",
+      "he": "information (nominative plural)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "minun",
+      "p": "",
+      "base": "minä",
+      "he": "my (genitive singular)"
+     },
+     {
+      "w": "omasta",
+      "p": "",
+      "base": "oma",
+      "he": "own (elative singular)"
+     },
+     {
+      "w": "takaa",
+      "p": "",
+      "base": "takaa",
+      "he": "from behind"
+     }
+    ]
+   },
+   {
+    "start": 1290.02,
+    "end": 1293.18,
+    "fi": "tämän hajuvesilistosta tuosta",
+    "he": "from this perfume list over there",
+    "std": "tämän hajuvesilistosta tuosta",
+    "words": [
+     {
+      "w": "tämän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive singular)"
+     },
+     {
+      "w": "hajuvesilistosta",
+      "p": "",
+      "base": "hajuvesilista",
+      "he": "perfume list (elative singular)"
+     },
+     {
+      "w": "tuosta",
+      "p": "",
+      "base": "tuo",
+      "he": "that (elative singular)"
+     }
+    ]
+   },
+   {
+    "start": 1294.82,
+    "end": 1296.1,
+    "fi": "aah, no niin",
+    "he": "aah, well then",
+    "std": "Aah, no niin.",
+    "words": [
+     {
+      "w": "aah",
+      "p": ",",
+      "base": "aah",
+      "he": "aah"
+     },
+     {
+      "w": "no",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     }
+    ]
+   },
+   {
+    "start": 1303.34,
+    "end": 1306.6,
+    "fi": "Sitten meillä on vielä viimeiset kori",
+    "he": "Then we still have the last basket",
+    "std": "Sitten meillä on vielä viimeinen kori.",
+    "words": [
+     {
+      "w": "Sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "meillä",
+      "p": "",
+      "base": "minä",
+      "he": "we (adessive plural)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (present 3rd person singular)"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "still"
+     },
+     {
+      "w": "viimeiset",
+      "p": "",
+      "base": "viimeinen",
+      "he": "last (nominative plural/singular mixed)"
+     },
+     {
+      "w": "kori",
+      "p": "",
+      "base": "kori",
+      "he": "basket (nominative singular)"
+     }
+    ]
+   },
+   {
+    "start": 1310.8,
+    "end": 1322.52,
+    "fi": "Eltsu toivoo go-kart usd keulamopoon eli upside down keulaan legoja ja oven ja uudet sukat",
+    "he": "Eltsu hopes for go-kart usd front fork moped meaning upside down front fork, legos and a door and new socks",
+    "std": "Eltsu toivoo go-kart usd -keulamopoon eli upside down -keulaan legoja ja oven ja uudet sukat.",
+    "words": [
+     {
+      "w": "Eltsu",
+      "p": "",
+      "base": "Eltsu",
+      "he": "Eltsu"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "hopes (present 3rd person singular)"
+     },
+     {
+      "w": "go-kart",
+      "p": "",
+      "base": "go-kart",
+      "he": "go-kart"
+     },
+     {
+      "w": "usd",
+      "p": "",
+      "base": "usd",
+      "he": "usd"
+     },
+     {
+      "w": "keulamopoon",
+      "p": "",
+      "base": "keulamopo",
+      "he": "front fork moped (illative singular)"
+     },
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": "or"
+     },
+     {
+      "w": "upside",
+      "p": "",
+      "base": "upside",
+      "he": "upside"
+     },
+     {
+      "w": "down",
+      "p": "",
+      "base": "down",
+      "he": "down"
+     },
+     {
+      "w": "keulaan",
+      "p": "",
+      "base": "keula",
+      "he": "front fork (illative singular)"
+     },
+     {
+      "w": "legoja",
+      "p": "",
+      "base": "lego",
+      "he": "Legos (partitive plural)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "oven",
+      "p": "",
+      "base": "ovi",
+      "he": "door (genitive singular)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "uudet",
+      "p": "",
+      "base": "uusi",
+      "he": "new (nominative plural)"
+     },
+     {
+      "w": "sukat",
+      "p": "",
+      "base": "sukka",
+      "he": "socks (nominative plural)"
+     }
+    ]
+   },
+   {
+    "start": 1323.08,
+    "end": 1332.54,
+    "fi": "mihinköhän hän mahtaa ovea tarvita usd gulla, tietääköhän hän muukki mistä sellaisen helpoinen saa",
+    "he": "[unclear transcription] I wonder why he might need a door, does he even know where to get one easily",
+    "std": "[unclear transcription] Mihinköhän hän mahtaa ovea tarvita? Tietääköhän hän muuten, mistä sellaisen helpoiten saa?",
+    "words": [
+     {
+      "w": "mihinköhän",
+      "p": "",
+      "base": "mihin",
+      "he": "[unclear transcription] where (illative)"
+     },
+     {
+      "w": "hän",
+      "p": "",
+      "base": "hän",
+      "he": "he (nominative singular)"
+     },
+     {
+      "w": "mahtaa",
+      "p": "",
+      "base": "mahtaa",
+      "he": "might (present 3rd person singular)"
+     },
+     {
+      "w": "ovea",
+      "p": "",
+      "base": "ovi",
+      "he": "door (partitive singular)"
+     },
+     {
+      "w": "tarvita",
+      "p": "",
+      "base": "tarvita",
+      "he": "to need"
+     },
+     {
+      "w": "usd",
+      "p": "",
+      "base": "usd",
+      "he": "usd"
+     },
+     {
+      "w": "gulla",
+      "p": ",",
+      "base": "gulla",
+      "he": "[unclear transcription]"
+     },
+     {
+      "w": "tietääköhän",
+      "p": "",
+      "base": "tietää",
+      "he": "knows (present 3rd person singular + clitic)"
+     },
+     {
+      "w": "hän",
+      "p": "",
+      "base": "hän",
+      "he": "he (nominative singular)"
+     },
+     {
+      "w": "muukki",
+      "p": "",
+      "base": "muu",
+      "he": "[unclear transcription] else"
+     },
+     {
+      "w": "mistä",
+      "p": "",
+      "base": "mistä",
+      "he": "from where"
+     },
+     {
+      "w": "sellaisen",
+      "p": "",
+      "base": "sellainen",
+      "he": "such (genitive singular)"
+     },
+     {
+      "w": "helpoinen",
+      "p": "",
+      "base": "helpoin",
+      "he": "easiest (superlative adverb/form)"
+     },
+     {
+      "w": "saa",
+      "p": "",
+      "base": "saada",
+      "he": "gets (present 3rd person singular)"
+     }
+    ]
+   },
+   {
+    "start": 1332.54,
+    "end": 1335.34,
+    "fi": "ehkä hän tietää",
+    "he": "perhaps he knows",
+    "std": "Ehkä hän tietää.",
+    "words": [
+     {
+      "w": "ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "perhaps"
+     },
+     {
+      "w": "hän",
+      "p": "",
+      "base": "hän",
+      "he": "he (nominative singular)"
+     },
+     {
+      "w": "tietää",
+      "p": "",
+      "base": "tietää",
+      "he": "knows (present 3rd person singular)"
+     }
+    ]
+   },
+   {
+    "start": 1338.16,
+    "end": 1342.12,
+    "fi": "mainitaitoja, jotka minun tarkistaa tarkistustani ja muistaakseni",
+    "he": "[unclear transcription] skills, which I need to check, my check and as I remember",
+    "std": "[unclear transcription] mainitaitoja, jotka minun pitää tarkistaa, tarkistustani ja muistaakseni",
+    "words": [
+     {
+      "w": "mainitaitoja",
+      "p": ",",
+      "base": "mainitaitoja",
+      "he": "[unclear transcription] skills (partitive plural)"
+     },
+     {
+      "w": "jotka",
+      "p": "",
+      "base": "joka",
+      "he": "which (nominative plural)"
+     },
+     {
+      "w": "minun",
+      "p": "",
+      "base": "minä",
+      "he": "my (genitive singular)"
+     },
+     {
+      "w": "tarkistaa",
+      "p": "",
+      "base": "tarkistaa",
+      "he": "to check"
+     },
+     {
+      "w": "tarkistustani",
+      "p": "",
+      "base": "tarkistus",
+      "he": "check (partitive singular + possessive suffix)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "muistaakseni",
+      "p": "",
+      "base": "muistaa",
+      "he": "as I remember (first infinitive + possessive suffix)"
+     }
+    ]
+   },
+   {
+    "start": 1342.12,
+    "end": 1355.76,
+    "fi": "niin oli niin, että vuoden 1995 Crossfers on ollut tarjous, joten sellaisesta varmaan ehkä voisin helpoiten etsintäkokeen.",
+    "he": "so it was that the 1995 Crossfers has been an offer, so I could probably search for it most easily.",
+    "std": "Niin oli niin, että vuoden 1995 Crossfers on ollut tarjouksessa, joten sellaisesta varmaan ehkä voisin helpoiten etsiä.",
+    "words": [
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was (past 3rd person singular)"
+     },
+     {
+      "w": "niin",
+      "p": ",",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "vuoden",
+      "p": "",
+      "base": "vuosi",
+      "he": "year (genitive singular)"
+     },
+     {
+      "w": "1995",
+      "p": "",
+      "base": "1995",
+      "he": "1995"
+     },
+     {
+      "w": "Crossfers",
+      "p": "",
+      "base": "Crossfers",
+      "he": "Crossfers"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has been (perfect 3rd person singular)"
+     },
+     {
+      "w": "ollut",
+      "p": "",
+      "base": "olla",
+      "he": "been (past participle)"
+     },
+     {
+      "w": "tarjous",
+      "p": ",",
+      "base": "tarjous",
+      "he": "offer"
+     },
+     {
+      "w": "joten",
+      "p": "",
+      "base": "joten",
+      "he": "so"
+     },
+     {
+      "w": "sellaisesta",
+      "p": "",
+      "base": "sellainen",
+      "he": "such (elative singular)"
+     },
+     {
+      "w": "varmaan",
+      "p": "",
+      "base": "varmaan",
+      "he": "probably"
+     },
+     {
+      "w": "ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "perhaps"
+     },
+     {
+      "w": "voisin",
+      "p": "",
+      "base": "voida",
+      "he": "could (conditional 1st person singular)"
+     },
+     {
+      "w": "helpoiten",
+      "p": "",
+      "base": "helpoiten",
+      "he": "most easily"
+     },
+     {
+      "w": "etsintäkokeen",
+      "p": ".",
+      "base": "etsintäkoe",
+      "he": "search test (partitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 1368.68,
+    "end": 1379.66,
+    "fi": "Anonyymia? Voi ei, onpas nyt jotenkin tässä vuorossa paljon tällaisia uusipuhelinsuklaat, viettiviltti, mummilakanat ja led-valot.",
+    "he": "Anonymous? Oh no, there are somehow in this shift a lot of such new phone chocolates, internet blanket, grandma sheets and LED lights.",
+    "std": "Anonyymia? Voi ei, onpas nyt jotenkin tässä vuorossa paljon tällaisia uusi puhelin -suklaat, viettiviltti, mummilakanat ja led-valot.",
+    "words": [
+     {
+      "w": "Anonyymia",
+      "p": "?",
+      "base": "anonyymi",
+      "he": "anonymous (partitive singular)"
+     },
+     {
+      "w": "Voi",
+      "p": "",
+      "base": "voi",
+      "he": "oh"
+     },
+     {
+      "w": "ei",
+      "p": ",",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "onpas",
+      "p": "",
+      "base": "olla",
+      "he": "is (present 3rd person singular + clitic)"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "jotenkin",
+      "p": "",
+      "base": "jotenkin",
+      "he": "somehow"
+     },
+     {
+      "w": "tässä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (inessive singular)"
+     },
+     {
+      "w": "vuorossa",
+      "p": "",
+      "base": "vuoro",
+      "he": "shift (inessive singular)"
+     },
+     {
+      "w": "paljon",
+      "p": "",
+      "base": "paljon",
+      "he": "a lot"
+     },
+     {
+      "w": "tällaisia",
+      "p": "",
+      "base": "tällainen",
+      "he": "such (nominative plural)"
+     },
+     {
+      "w": "uusipuhelinsuklaat",
+      "p": ",",
+      "base": "uusipuhelinsuklaat",
+      "he": "new phone chocolates (compound word)"
+     },
+     {
+      "w": "viettiviltti",
+      "p": ",",
+      "base": "viettiviltti",
+      "he": "temptation blanket"
+     },
+     {
+      "w": "mummilakanat",
+      "p": "",
+      "base": "mummilakana",
+      "he": "grandma sheets (nominative plural)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "led-valot",
+      "p": ".",
+      "base": "led-valo",
+      "he": "LED lights (nominative plural)"
+     }
+    ]
+   },
+   {
+    "start": 1380.6,
+    "end": 1385.26,
+    "fi": "Onkohan kyseessä nyt sitten iPhone vai Android-puhelin?",
+    "he": "I wonder if it's an iPhone or an Android phone?",
+    "std": "Onkohan kyseessä nyt sitten iPhone vai Android-puhelin?",
+    "words": [
+     {
+      "w": "Onkohan",
+      "p": "",
+      "base": "olla",
+      "he": "is (present 3rd person singular + clitic)"
+     },
+     {
+      "w": "kyseessä",
+      "p": "",
+      "base": "kyseessä",
+      "he": "at issue (inessive)"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "iPhone",
+      "p": "",
+      "base": "iPhone",
+      "he": "iPhone"
+     },
+     {
+      "w": "vai",
+      "p": "",
+      "base": "vai",
+      "he": "or"
+     },
+     {
+      "w": "Android-puhelin",
+      "p": "?",
+      "base": "Android-puhelin",
+      "he": "Android phone"
+     }
+    ]
+   },
+   {
+    "start": 1393.76,
+    "end": 1395.8,
+    "fi": "Onko tiedustelu yksikössä?",
+    "he": "Is the scout unit there?",
+    "std": "Onko tiedusteluyksikkö paikalla?",
+    "words": [
+     {
+      "w": "Onko",
+      "p": "",
+      "base": "olla",
+      "he": "is (present 3rd person singular)"
+     },
+     {
+      "w": "tiedustelu",
+      "p": "",
+      "base": "tiedustelu",
+      "he": "scouting"
+     },
+     {
+      "w": "yksikössä",
+      "p": "?",
+      "base": "yksikkö",
+      "he": "unit (inessive singular)"
+     }
+    ]
+   },
+   {
+    "start": 1397.22,
+    "end": 1404.4,
+    "fi": "No hei, meillä jälleen täällä on kadonnut tämä kirjan lähettäjä ja hän toivoo myös uutta puhelinta.",
+    "he": "Well hello, we have here again lost this letter sender and he also hopes for a new phone.",
+    "std": "No hei, meillä jälleen täällä on kadonnut tämä kirjeen lähettäjä ja hän toivoo myös uutta puhelinta.",
+    "words": [
+     {
+      "w": "No",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "hei",
+      "p": ",",
+      "base": "hei",
+      "he": "hello"
+     },
+     {
+      "w": "meillä",
+      "p": "",
+      "base": "minä",
+      "he": "we (adessive plural)"
+     },
+     {
+      "w": "jälleen",
+      "p": "",
+      "base": "jälleen",
+      "he": "again"
+     },
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (present 3rd person singular)"
+     },
+     {
+      "w": "kadonnut",
+      "p": "",
+      "base": "kadota",
+      "he": "lost (past participle)"
+     },
+     {
+      "w": "tämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "kirjan",
+      "p": "",
+      "base": "kirje",
+      "he": "letter's (genitive singular)"
+     },
+     {
+      "w": "lähettäjä",
+      "p": "",
+      "base": "lähettäjä",
+      "he": "sender"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "hän",
+      "p": "",
+      "base": "hän",
+      "he": "he (nominative singular)"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "hopes (present 3rd person singular)"
+     },
+     {
+      "w": "myös",
+      "p": "",
+      "base": "myös",
+      "he": "also"
+     },
+     {
+      "w": "uutta",
+      "p": "",
+      "base": "uusi",
+      "he": "new (partitive singular)"
+     },
+     {
+      "w": "puhelinta",
+      "p": ".",
+      "base": "puhelin",
+      "he": "phone (partitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 1404.44,
+    "end": 1408.98,
+    "fi": "Mutta olisi hyvä selvittää, että onko se aivoon vai Android puhelin.",
+    "he": "But it would be good to clarify whether it's an iPhone or an Android phone.",
+    "std": "Mutta olisi hyvä selvittää, että onko se iPhone vai Android-puhelin.",
+    "words": [
+     {
+      "w": "Mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "olisi",
+      "p": "",
+      "base": "olla",
+      "he": "would be (conditional)"
+     },
+     {
+      "w": "hyvä",
+      "p": "",
+      "base": "hyvä",
+      "he": "good"
+     },
+     {
+      "w": "selvittää",
+      "p": ",",
+      "base": "selvittää",
+      "he": "to clarify"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "onko",
+      "p": "",
+      "base": "olla",
+      "he": "is (present 3rd person singular + clitic)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "aivoon",
+      "p": "",
+      "base": "aivoon",
+      "he": "[unclear transcription] iPhone (illative singular)"
+     },
+     {
+      "w": "vai",
+      "p": "",
+      "base": "vai",
+      "he": "or"
+     },
+     {
+      "w": "Android",
+      "p": "",
+      "base": "Android",
+      "he": "Android"
+     },
+     {
+      "w": "puhelin",
+      "p": ".",
+      "base": "puhelin",
+      "he": "phone"
+     }
+    ]
+   },
+   {
+    "start": 1410.4,
+    "end": 1412.18,
+    "fi": "Minä laitan tuonne maan tältä.",
+    "he": "I will put the earth there from this.",
+    "std": "Minä laitan tuonne maan tältä.",
+    "words": [
+     {
+      "w": "Minä",
+      "p": "",
+      "base": "minä",
+      "he": "I (nominative singular)"
+     },
+     {
+      "w": "laitan",
+      "p": "",
+      "base": "laittaa",
+      "he": "put (present 1st person singular)"
+     },
+     {
+      "w": "tuonne",
+      "p": "",
+      "base": "tuonne",
+      "he": "there"
+     },
+     {
+      "w": "maan",
+      "p": "",
+      "base": "maa",
+      "he": "earth (partitive/genitive singular)"
+     },
+     {
+      "w": "tältä",
+      "p": ".",
+      "base": "tämä",
+      "he": "this (ablative singular)"
+     }
+    ]
+   },
+   {
+    "start": 1417.08,
+    "end": 1418.96,
+    "fi": "tuliko perille?",
+    "he": "did it arrive?",
+    "std": "Tuliko perille?",
+    "words": [
+     {
+      "w": "tuliko",
+      "p": "",
+      "base": "tulla",
+      "he": "did arrive (past 3rd person singular + clitic)"
+     },
+     {
+      "w": "perille",
+      "p": "?",
+      "base": "perille",
+      "he": "to destination"
+     }
+    ]
+   },
+   {
+    "start": 1419.76,
+    "end": 1425.78,
+    "fi": "kiitos ja vielä vuoron viimeinen kirje ennen sitä",
+    "he": "thank you and still the last letter of the shift before that",
+    "std": "Kiitos ja vielä vuoron viimeinen kirje ennen sitä,",
+    "words": [
+     {
+      "w": "kiitos",
+      "p": "",
+      "base": "kiitos",
+      "he": "thanks"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "still"
+     },
+     {
+      "w": "vuoron",
+      "p": "",
+      "base": "vuoro",
+      "he": "shift's (genitive singular)"
+     },
+     {
+      "w": "viimeinen",
+      "p": "",
+      "base": "viimeinen",
+      "he": "last"
+     },
+     {
+      "w": "kirje",
+      "p": "",
+      "base": "kirje",
+      "he": "letter"
+     },
+     {
+      "w": "ennen",
+      "p": "",
+      "base": "ennen",
+      "he": "before"
+     },
+     {
+      "w": "sitä",
+      "p": "",
+      "base": "se",
+      "he": "that (partitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 1439.76,
+    "end": 1446.92,
+    "fi": "ennen sitä pieni välitauko karkkutauko tai herkkutauko",
+    "he": "before that a small break, candy break or treat break",
+    "std": "ennen sitä pieni välitauko, karkkutauko tai herkkutauko.",
+    "words": [
+     {
+      "w": "ennen",
+      "p": "",
+      "base": "ennen",
+      "he": "before"
+     },
+     {
+      "w": "sitä",
+      "p": "",
+      "base": "se",
+      "he": "that (partitive singular)"
+     },
+     {
+      "w": "pieni",
+      "p": "",
+      "base": "pieni",
+      "he": "small"
+     },
+     {
+      "w": "välitauko",
+      "p": "",
+      "base": "välitauko",
+      "he": "intermission"
+     },
+     {
+      "w": "karkkutauko",
+      "p": "",
+      "base": "karkkutauko",
+      "he": "candy break"
+     },
+     {
+      "w": "tai",
+      "p": "",
+      "base": "tai",
+      "he": "or"
+     },
+     {
+      "w": "herkkutauko",
+      "p": "",
+      "base": "herkkutauko",
+      "he": "treat break"
+     }
+    ]
+   },
+   {
+    "start": 1447.9,
+    "end": 1458.74,
+    "fi": "kasveilla täällä viimeisenä on Julius herkkuja, sähdökamppeita, vaatteita bleikkaohjaimia ja hyvä joulumieli",
+    "he": "[unclear transcription] here last is Julius goodies, power gear, clothes, controller and a good Christmas spirit",
+    "std": "[unclear transcription] Täällä viimeisenä on Julius: herkkuja, sähkökamppeita, vaatteita, pleikkaohjaimia ja hyvä joulumieli.",
+    "words": [
+     {
+      "w": "kasveilla",
+      "p": "",
+      "base": "kasvi",
+      "he": "[unclear transcription] plants (adessive plural)"
+     },
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "viimeisenä",
+      "p": "",
+      "base": "viimeinen",
+      "he": "last (essive singular)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (present 3rd person singular)"
+     },
+     {
+      "w": "Julius",
+      "p": "",
+      "base": "Julius",
+      "he": "Julius"
+     },
+     {
+      "w": "herkkuja",
+      "p": ",",
+      "base": "herkku",
+      "he": "treats (partitive plural)"
+     },
+     {
+      "w": "sähdökamppeita",
+      "p": ",",
+      "base": "sähdökamppeita",
+      "he": "[unclear transcription] power gear (partitive plural)"
+     },
+     {
+      "w": "vaatteita",
+      "p": "",
+      "base": "vaate",
+      "he": "clothes (partitive plural)"
+     },
+     {
+      "w": "bleikkaohjaimia",
+      "p": "",
+      "base": "bleikkaohjaimista",
+      "he": "[unclear transcription] PlayStation controllers (partitive plural)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "hyvä",
+      "p": "",
+      "base": "hyvä",
+      "he": "good"
+     },
+     {
+      "w": "joulumieli",
+      "p": "",
+      "base": "joulumieli",
+      "he": "Christmas spirit"
+     }
+    ]
+   },
+   {
+    "start": 1458.74,
+    "end": 1469.1,
+    "fi": "onnistuu bleikkaohjaimia toivookaan hän nyt ihan vaan tavallista bleikkaohjainta vai tavallista bleikkaohjainta ja sellaista proohjainta",
+    "he": "success controllers does he hope for now just a plain controller or a plain controller and such a pro controller",
+    "std": "Onnistuuko? Pleikkaohjaimia toivookaan hän nyt ihan vaan tavallista pleikkaohjainta vai tavallista pleikkaohjainta ja sellaista pro-ohjainta?",
+    "words": [
+     {
+      "w": "onnistuu",
+      "p": "",
+      "base": "onnistua",
+      "he": "succeeds (present 3rd person singular)"
+     },
+     {
+      "w": "bleikkaohjaimia",
+      "p": "",
+      "base": "bleikkaohjaimia",
+      "he": "PlayStation controllers (partitive plural)"
+     },
+     {
+      "w": "toivookaan",
+      "p": "",
+      "base": "toivoa",
+      "he": "hopes (present 3rd person singular + clitic)"
+     },
+     {
+      "w": "hän",
+      "p": "",
+      "base": "hän",
+      "he": "he (nominative singular)"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "quite"
+     },
+     {
+      "w": "vaan",
+      "p": "",
+      "base": "vaan",
+      "he": "just"
+     },
+     {
+      "w": "tavallista",
+      "p": "",
+      "base": "tavallinen",
+      "he": "ordinary (partitive singular)"
+     },
+     {
+      "w": "bleikkaohjainta",
+      "p": "",
+      "base": "bleikkaohjainta",
+      "he": "PlayStation controller (partitive singular)"
+     },
+     {
+      "w": "vai",
+      "p": "",
+      "base": "vai",
+      "he": "or"
+     },
+     {
+      "w": "tavallista",
+      "p": "",
+      "base": "tavallinen",
+      "he": "ordinary (partitive singular)"
+     },
+     {
+      "w": "bleikkaohjainta",
+      "p": "",
+      "base": "bleikkaohjainta",
+      "he": "PlayStation controller (partitive singular)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sellaista",
+      "p": "",
+      "base": "sellainen",
+      "he": "such (partitive singular)"
+     },
+     {
+      "w": "proohjainta",
+      "p": "",
+      "base": "proohjainta",
+      "he": "pro controller (partitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 1469.1,
+    "end": 1475.24,
+    "fi": "missä on ne takanepöimet Täytyy ehkä vielä kerran soittaa tiedusteluyksikköön.",
+    "he": "where are those back buttons? Must perhaps call the scout unit once more.",
+    "std": "Missä on ne takanapit? Täytyy ehkä vielä kerran soittaa tiedusteluyksikköön.",
+    "words": [
+     {
+      "w": "missä",
+      "p": "",
+      "base": "missä",
+      "he": "where"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "are (present 3rd person plural)"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "se",
+      "he": "those (nominative plural)"
+     },
+     {
+      "w": "takanepöimet",
+      "p": "",
+      "base": "takanepöimet",
+      "he": "[unclear transcription] back buttons (nominative plural)"
+     },
+     {
+      "w": "Täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "perhaps"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "still"
+     },
+     {
+      "w": "kerran",
+      "p": "",
+      "base": "kerta",
+      "he": "time (essive singular)"
+     },
+     {
+      "w": "soittaa",
+      "p": "",
+      "base": "soittaa",
+      "he": "to call"
+     },
+     {
+      "w": "tiedusteluyksikköön",
+      "p": ".",
+      "base": "tiedusteluyksikkö",
+      "he": "scout unit (illative singular)"
+     }
+    ]
+   },
+   {
+    "start": 1487.5,
+    "end": 1491.34,
+    "fi": "Onko tiedusteluyksikössä Nilsi täällä?",
+    "he": "Is Nilsi here in the scout unit?",
+    "std": "Onko tiedusteluyksikössä? Nilsi täällä?",
+    "words": [
+     {
+      "w": "Onko",
+      "p": "",
+      "base": "olla",
+      "he": "is (present 3rd person singular)"
+     },
+     {
+      "w": "tiedusteluyksikössä",
+      "p": "",
+      "base": "tiedusteluyksikkö",
+      "he": "scout unit (inessive singular)"
+     },
+     {
+      "w": "Nilsi",
+      "p": "",
+      "base": "Nilsi",
+      "he": "Nilsi"
+     },
+     {
+      "w": "täällä",
+      "p": "?",
+      "base": "täällä",
+      "he": "here"
+     }
+    ]
+   },
+   {
+    "start": 1491.44,
+    "end": 1496.26,
+    "fi": "Julius toivoo uusia Blake-ohjaimia. Monikos Blake-ohjaimia.",
+    "he": "Julius hopes for new Blake controllers. Which Blake controllers?",
+    "std": "Julius toivoo uusia pleikkaohjaimia. Moniko pleikkaohjaimia.",
+    "words": [
+     {
+      "w": "Julius",
+      "p": "",
+      "base": "Julius",
+      "he": "Julius"
+     },
+     {
+      "w": "toivoo",
+      "p": "",
+      "base": "toivoa",
+      "he": "hopes (present 3rd person singular)"
+     },
+     {
+      "w": "uusia",
+      "p": "",
+      "base": "uusi",
+      "he": "new (partitive plural)"
+     },
+     {
+      "w": "Blake-ohjaimia",
+      "p": ".",
+      "base": "Blake-ohjain",
+      "he": "Blake controllers (partitive plural)"
+     },
+     {
+      "w": "Monikos",
+      "p": "",
+      "base": "monikos",
+      "he": "how many (colloquial + clitic)"
+     },
+     {
+      "w": "Blake-ohjaimia",
+      "p": ".",
+      "base": "Blake-ohjain",
+      "he": "Blake controllers (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 1496.26,
+    "end": 1506.24,
+    "fi": "Onkaan kyseessä tavalliset ohjaimet vai tällainen uusi pro-ohjain, missä on ne takanapit?",
+    "he": "Is it about regular controllers or this kind of new pro controller, where the back buttons are?",
+    "std": "Onkohan kyseessä tavalliset ohjaimet vai tällainen uusi pro-ohjain, missä on ne takanapit?",
+    "words": [
+     {
+      "w": "Onkaan",
+      "p": "",
+      "base": "olla",
+      "he": "is (present 3rd person singular + clitic)"
+     },
+     {
+      "w": "kyseessä",
+      "p": "",
+      "base": "kyseessä",
+      "he": "at issue (inessive)"
+     },
+     {
+      "w": "tavalliset",
+      "p": "",
+      "base": "tavallinen",
+      "he": "ordinary (nominative plural)"
+     },
+     {
+      "w": "ohjaimet",
+      "p": "",
+      "base": "ohjain",
+      "he": "controllers (nominative plural)"
+     },
+     {
+      "w": "vai",
+      "p": "",
+      "base": "vai",
+      "he": "or"
+     },
+     {
+      "w": "tällainen",
+      "p": "",
+      "base": "tällainen",
+      "he": "such (nominative singular)"
+     },
+     {
+      "w": "uusi",
+      "p": "",
+      "base": "uusi",
+      "he": "new"
+     },
+     {
+      "w": "pro-ohjain",
+      "p": ",",
+      "base": "pro-ohjain",
+      "he": "pro controller"
+     },
+     {
+      "w": "missä",
+      "p": "",
+      "base": "missä",
+      "he": "where"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "are (present 3rd person singular)"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "se",
+      "he": "those (nominative plural)"
+     },
+     {
+      "w": "takanapit",
+      "p": "?",
+      "base": "takanappi",
+      "he": "back buttons (nominative plural)"
+     }
+    ]
+   },
+   {
+    "start": 1507.46,
+    "end": 1514.56,
+    "fi": "Voisiko sinne lähettää tiedustelijan, että menee varmasti oikein ja monikossa pleikka-ohjaimia?",
+    "he": "Could a scout be sent there so that it definitely goes right, and in the plural PlayStation controllers?",
+    "std": "Voisiko sinne lähettää tiedustelijan, että menee varmasti oikein ja monikossako pleikkaohjaimia?",
+    "words": [
+     {
+      "w": "Voisiko",
+      "p": "",
+      "base": "voida",
+      "he": "could (conditional 3rd person singular)"
+     },
+     {
+      "w": "sinne",
+      "p": "",
+      "base": "sinne",
+      "he": "there"
+     },
+     {
+      "w": "lähettää",
+      "p": "",
+      "base": "lähettää",
+      "he": "to send"
+     },
+     {
+      "w": "tiedustelijan",
+      "p": ",",
+      "base": "tiedustelija",
+      "he": "scout (partitive singular)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "menee",
+      "p": "",
+      "base": "mennä",
+      "he": "goes (present 3rd person singular)"
+     },
+     {
+      "w": "varmasti",
+      "p": "",
+      "base": "varmasti",
+      "he": "surely"
+     },
+     {
+      "w": "oikein",
+      "p": "",
+      "base": "oikein",
+      "he": "right"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "monikossa",
+      "p": "",
+      "base": "monikko",
+      "he": "plural (inessive singular)"
+     },
+     {
+      "w": "pleikka-ohjaimia",
+      "p": "?",
+      "base": "pleikka-ohjain",
+      "he": "PlayStation controllers (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 1515.98,
+    "end": 1519.02,
+    "fi": "Kiitos. Minä laitan tämän lapun eteenpäin.",
+    "he": "Thank you. I will pass this note forward.",
+    "std": "Kiitos. Minä laitan tämän lapun eteenpäin.",
+    "words": [
+     {
+      "w": "Kiitos",
+      "p": ".",
+      "base": "kiitos",
+      "he": "Thank you"
+     },
+     {
+      "w": "Minä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "laitan",
+      "p": "",
+      "base": "laittaa",
+      "he": "put (1st person singular)"
+     },
+     {
+      "w": "tämän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive/accusative)"
+     },
+     {
+      "w": "lapun",
+      "p": "",
+      "base": "lappu",
+      "he": "note (genitive)"
+     },
+     {
+      "w": "eteenpäin",
+      "p": ".",
+      "base": "eteenpäin",
+      "he": "forward"
+     }
+    ]
+   },
+   {
+    "start": 1526.26,
+    "end": 1528.92,
+    "fi": "Tuliko perille? Hyvä, kiitos.",
+    "he": "Did it arrive? Good, thank you.",
+    "std": "Tuliko perille? Hyvä, kiitos.",
+    "words": [
+     {
+      "w": "Tuliko",
+      "p": "",
+      "base": "tulla",
+      "he": "came (past with question suffix)"
+     },
+     {
+      "w": "perille",
+      "p": "?",
+      "base": "perille",
+      "he": "to the destination"
+     },
+     {
+      "w": "Hyvä",
+      "p": ",",
+      "base": "hyvä",
+      "he": "good"
+     },
+     {
+      "w": "kiitos",
+      "p": ".",
+      "base": "kiitos",
+      "he": "thanks"
+     }
+    ]
+   },
+   {
+    "start": 1533.26,
+    "end": 1536.86,
+    "fi": "Nyt on kaikki käyty läpi tältä päivältä.",
+    "he": "Now everything has been gone through for today.",
+    "std": "Nyt on kaikki käyty läpi tältä päivältä.",
+    "words": [
+     {
+      "w": "Nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "kaikki",
+      "p": "",
+      "base": "kaikki",
+      "he": "everything"
+     },
+     {
+      "w": "käyty",
+      "p": "",
+      "base": "käydä",
+      "he": "gone through (past participle)"
+     },
+     {
+      "w": "läpi",
+      "p": "",
+      "base": "läpi",
+      "he": "through"
+     },
+     {
+      "w": "tältä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (ablative)"
+     },
+     {
+      "w": "päivältä",
+      "p": ".",
+      "base": "päivä",
+      "he": "day (ablative)"
+     }
+    ]
+   },
+   {
+    "start": 1544.26,
+    "end": 1548.9,
+    "fi": "Nyt täytyy vielä soittaa keskukseen, että seuraavan vuoro alkaa.",
+    "he": "Now I still need to call the center so the next shift begins.",
+    "std": "Nyt täytyy vielä soittaa keskukseen, että seuraavan vuoro alkaa.",
+    "words": [
+     {
+      "w": "Nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "täytyy",
+      "p": "",
+      "base": "täytyy",
+      "he": "must"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "still"
+     },
+     {
+      "w": "soittaa",
+      "p": "",
+      "base": "soittaa",
+      "he": "to call"
+     },
+     {
+      "w": "keskukseen",
+      "p": ",",
+      "base": "keskus",
+      "he": "center (illative)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "seuraavan",
+      "p": "",
+      "base": "seuraava",
+      "he": "next (genitive)"
+     },
+     {
+      "w": "vuoro",
+      "p": "",
+      "base": "vuoro",
+      "he": "shift"
+     },
+     {
+      "w": "alkaa",
+      "p": ".",
+      "base": "alkaa",
+      "he": "begins"
+     }
+    ]
+   },
+   {
+    "start": 1553.26,
+    "end": 1554.48,
+    "fi": "Mikäköhän se numero oli?",
+    "he": "I wonder what that number was?",
+    "std": "Mikäköhän se numero oli?",
+    "words": [
+     {
+      "w": "Mikäköhän",
+      "p": "",
+      "base": "mikä",
+      "he": "what (with doubt suffix)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "that"
+     },
+     {
+      "w": "numero",
+      "p": "",
+      "base": "numero",
+      "he": "number"
+     },
+     {
+      "w": "oli",
+      "p": "?",
+      "base": "olla",
+      "he": "was"
+     }
+    ]
+   },
+   {
+    "start": 1554.48,
+    "end": 1556.04,
+    "fi": "Se lukee, että...",
+    "he": "It reads that...",
+    "std": "Se lukee, että...",
+    "words": [
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "lukee",
+      "p": ",",
+      "base": "lukea",
+      "he": "reads"
+     },
+     {
+      "w": "että",
+      "p": "...",
+      "base": "että",
+      "he": "that"
+     }
+    ]
+   },
+   {
+    "start": 1568.16,
+    "end": 1571.96,
+    "fi": "Hei, onko keskusyksikössä? Nelsi täällä.",
+    "he": "Hello, is anyone at the central unit? Nelsi here.",
+    "std": "Hei, onko keskusyksikössä? Nelsi täällä.",
+    "words": [
+     {
+      "w": "Hei",
+      "p": ",",
+      "base": "hei",
+      "he": "hello"
+     },
+     {
+      "w": "onko",
+      "p": "",
+      "base": "olla",
+      "he": "is (with question suffix)"
+     },
+     {
+      "w": "keskusyksikössä",
+      "p": "?",
+      "base": "keskusyksikkö",
+      "he": "central unit (inessive)"
+     },
+     {
+      "w": "Nelsi",
+      "p": "",
+      "base": "Nelsi",
+      "he": "Nelsi"
+     },
+     {
+      "w": "täällä",
+      "p": ".",
+      "base": "täällä",
+      "he": "here"
+     }
+    ]
+   },
+   {
+    "start": 1572.84,
+    "end": 1583.72,
+    "fi": "Sain kaikki laajatoiveet käytäen läpi omalta osaltani, joten seuraava vuorolainen voi suunnata kohti tätä laajayksikköä.",
+    "he": "I got all the broad wishes gone through on my part, so the next shift worker can head towards this broad unit.",
+    "std": "Sain kaikki laajatoiveet käytyä läpi omalta osaltani, joten seuraava vuorolainen voi suunnata kohti tätä laajayksikköä.",
+    "words": [
+     {
+      "w": "Sain",
+      "p": "",
+      "base": "saada",
+      "he": "got (1st person singular)"
+     },
+     {
+      "w": "kaikki",
+      "p": "",
+      "base": "kaikki",
+      "he": "all (plural accusative)"
+     },
+     {
+      "w": "laajatoiveet",
+      "p": "",
+      "base": "laajatoive",
+      "he": "broad wishes (plural accusative)"
+     },
+     {
+      "w": "käytäen",
+      "p": "",
+      "base": "käyttää",
+      "he": "using (misheard/colloquial for käytyä)"
+     },
+     {
+      "w": "läpi",
+      "p": "",
+      "base": "läpi",
+      "he": "through"
+     },
+     {
+      "w": "omalta",
+      "p": "",
+      "base": "oma",
+      "he": "own (ablative)"
+     },
+     {
+      "w": "osaltani",
+      "p": ",",
+      "base": "osa",
+      "he": "part (ablative with possessive suffix)"
+     },
+     {
+      "w": "joten",
+      "p": "",
+      "base": "joten",
+      "he": "so"
+     },
+     {
+      "w": "seuraava",
+      "p": "",
+      "base": "seuraava",
+      "he": "next"
+     },
+     {
+      "w": "vuorolainen",
+      "p": "",
+      "base": "vuorolainen",
+      "he": "shift worker"
+     },
+     {
+      "w": "voi",
+      "p": "",
+      "base": "voi",
+      "he": "can"
+     },
+     {
+      "w": "suunnata",
+      "p": "",
+      "base": "suunnata",
+      "he": "to head"
+     },
+     {
+      "w": "kohti",
+      "p": "",
+      "base": "kohti",
+      "he": "towards"
+     },
+     {
+      "w": "tätä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (partitive)"
+     },
+     {
+      "w": "laajayksikköä",
+      "p": ".",
+      "base": "laajayksikkö",
+      "he": "broad unit (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1584.92,
+    "end": 1585.96,
+    "fi": "kirjeyksikköä",
+    "he": "letter unit",
+    "std": "kirjeyksikköä",
+    "words": [
+     {
+      "w": "kirjeyksikköä",
+      "p": "",
+      "base": "kirjeyksikkö",
+      "he": "letter unit (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1587.14,
+    "end": 1589.8,
+    "fi": "kiitos hei",
+    "he": "thanks bye",
+    "std": "kiitos hei",
+    "words": [
+     {
+      "w": "kiitos",
+      "p": "",
+      "base": "kiitos",
+      "he": "thanks"
+     },
+     {
+      "w": "hei",
+      "p": "",
+      "base": "hei",
+      "he": "bye"
+     }
+    ]
+   },
+   {
+    "start": 1602.68,
+    "end": 1610.38,
+    "fi": "toivotaan kuitenkin että kaikille lähtee myös hyvää joulumieltä ehkä minä laitan sen vielä tänne että puhuttiin, että",
+    "he": "it is hoped however that good Christmas spirit goes out to everyone as well, maybe I'll put it here yet that we talked that",
+    "std": "toivotaan kuitenkin että kaikille lähtee myös hyvää joulumieltä ehkä minä laitan sen vielä tänne että puhuttiin, että",
+    "words": [
+     {
+      "w": "toivotaan",
+      "p": "",
+      "base": "toivoa",
+      "he": "is hoped (passive)"
+     },
+     {
+      "w": "kuitenkin",
+      "p": "",
+      "base": "kuitenkin",
+      "he": "however"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "kaikille",
+      "p": "",
+      "base": "kaikki",
+      "he": "everyone (allative)"
+     },
+     {
+      "w": "lähtee",
+      "p": "",
+      "base": "lähteä",
+      "he": "leaves / goes"
+     },
+     {
+      "w": "myös",
+      "p": "",
+      "base": "myös",
+      "he": "also"
+     },
+     {
+      "w": "hyvää",
+      "p": "",
+      "base": "hyvä",
+      "he": "good (partitive)"
+     },
+     {
+      "w": "joulumieltä",
+      "p": "",
+      "base": "joulumieli",
+      "he": "Christmas spirit (partitive)"
+     },
+     {
+      "w": "ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "maybe"
+     },
+     {
+      "w": "minä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "laitan",
+      "p": "",
+      "base": "laittaa",
+      "he": "put (1st person singular)"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "it (accusative)"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "still"
+     },
+     {
+      "w": "tänne",
+      "p": "",
+      "base": "tänne",
+      "he": "here"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "puhuttiin",
+      "p": ",",
+      "base": "puhua",
+      "he": "was talked (passive past)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     }
+    ]
+   },
+   {
+    "start": 1611.46,
+    "end": 1614.34,
+    "fi": "jää rauhallista joukkoon",
+    "he": "[unclear transcription] remains peaceful in the crowd",
+    "std": "jää rauhallista joukkoon",
+    "words": [
+     {
+      "w": "jää",
+      "p": "",
+      "base": "jäädä",
+      "he": "remains"
+     },
+     {
+      "w": "rauhallista",
+      "p": "",
+      "base": "rauhallinen",
+      "he": "peaceful (partitive)"
+     },
+     {
+      "w": "joukkoon",
+      "p": "",
+      "base": "joukko",
+      "he": "crowd / group (illative)"
+     }
+    ]
+   },
+   {
+    "start": 1647.2,
+    "end": 1652.3,
+    "fi": "Kiitos kun katsoit!",
+    "he": "Thanks for watching!",
+    "std": "Kiitos kun katsoit!",
+    "words": [
+     {
+      "w": "Kiitos",
+      "p": "",
+      "base": "kiitos",
+      "he": "thanks"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "katsoit",
+      "p": "!",
+      "base": "katsoa",
+      "he": "watched (2nd person singular past)"
+     }
+    ]
+   }
+  ],
+  "title": "ASMR_SUOMI_tonttu_tarkistaa_joululahjatoiveet_christmas_elf_roleplay"
  }
 ];
