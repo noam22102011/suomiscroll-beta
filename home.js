@@ -94766,5 +94766,13304 @@ window.HOME = [
    }
   ],
   "title": "ASMR_SUOMI_tonttu_tarkistaa_joululahjatoiveet_christmas_elf_roleplay"
+ },
+ {
+  "file": "ASMR_SUOMI_joululahjojen_esittely_what_i_got_for_christmas_kuiskailua_ja_triggereit__.mp3",
+  "segments": [
+   {
+    "start": 2.0,
+    "end": 8.24,
+    "fi": "Moikka, moikka, moikka ja tervetuloa joululaajan esittelyvideon pariin.",
+    "he": "Hi, hi, hi and welcome to the haul presentation video.",
+    "std": "Moikka, moikka, moikka ja tervetuloa joululahjojen esittelyvideon pariin.",
+    "words": [
+     {
+      "w": "Moikka",
+      "p": ",",
+      "base": "moikka",
+      "he": "hi"
+     },
+     {
+      "w": "moikka",
+      "p": ",",
+      "base": "moikka",
+      "he": "hi"
+     },
+     {
+      "w": "moikka",
+      "p": "",
+      "base": "moikka",
+      "he": "hi"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "tervetuloa",
+      "p": "",
+      "base": "tervetuloa",
+      "he": "welcome"
+     },
+     {
+      "w": "joululaajan",
+      "p": "",
+      "base": "joululahja",
+      "he": "Christmas present (genitive plural, colloquial)"
+     },
+     {
+      "w": "esittelyvideon",
+      "p": "",
+      "base": "esittelyvideo",
+      "he": "presentation video (genitive singular)"
+     },
+     {
+      "w": "pariin",
+      "p": ".",
+      "base": "pariin",
+      "he": "towards / into (illative singular)"
+     }
+    ]
+   },
+   {
+    "start": 9.22,
+    "end": 16.76,
+    "fi": "Tuolla ulkona sataa vettä, niin se sateenropina saattaa kuulua tähän videolle.",
+    "he": "It's raining water outside, so that sound of rain might be heard on this video.",
+    "std": "Tuolla ulkona sataa vettä, niin se sateenropina saattaa kuulua tähän videolle.",
+    "words": [
+     {
+      "w": "Tuolla",
+      "p": "",
+      "base": "tuolla",
+      "he": "over there"
+     },
+     {
+      "w": "ulkona",
+      "p": "",
+      "base": "ulkona",
+      "he": "outside"
+     },
+     {
+      "w": "sataa",
+      "p": "",
+      "base": "sataa",
+      "he": "rains"
+     },
+     {
+      "w": "vettä",
+      "p": ",",
+      "base": "vesi",
+      "he": "water (partitive singular)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "that"
+     },
+     {
+      "w": "sateenropina",
+      "p": "",
+      "base": "sateenropina",
+      "he": "patter of rain"
+     },
+     {
+      "w": "saattaa",
+      "p": "",
+      "base": "saattaa",
+      "he": "might"
+     },
+     {
+      "w": "kuulua",
+      "p": "",
+      "base": "kuulua",
+      "he": "be heard"
+     },
+     {
+      "w": "tähän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (illative singular)"
+     },
+     {
+      "w": "videolle",
+      "p": ".",
+      "base": "video",
+      "he": "video (allative singular)"
+     }
+    ]
+   },
+   {
+    "start": 17.92,
+    "end": 20.08,
+    "fi": "Niin, toivottavasti se ei haittaa.",
+    "he": "Well, hopefully it doesn't matter.",
+    "std": "Niin, toivottavasti se ei haittaa.",
+    "words": [
+     {
+      "w": "Niin",
+      "p": ",",
+      "base": "niin",
+      "he": "well"
+     },
+     {
+      "w": "toivottavasti",
+      "p": "",
+      "base": "toivottavasti",
+      "he": "hopefully"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "doesn't"
+     },
+     {
+      "w": "haittaa",
+      "p": ".",
+      "base": "haittaa",
+      "he": "matter"
+     }
+    ]
+   },
+   {
+    "start": 20.3,
+    "end": 27.46,
+    "fi": "Mä toivon, että sulla on ollut ihana joulu tähän mennessä ja että oot saanut viettää aikaa sun läheisten kanssa.",
+    "he": "I hope you have had a lovely Christmas so far and that you've got to spend time with your loved ones.",
+    "std": "Mä toivon, että sulla on ollut ihana joulu tähän mennessä ja että oot saanut viettää aikaa sun läheisten kanssa.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "toivon",
+      "p": ",",
+      "base": "toivoa",
+      "he": "hope (1st person singular)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "sulla",
+      "p": "",
+      "base": "sinä",
+      "he": "you (adessive singular, colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has"
+     },
+     {
+      "w": "ollut",
+      "p": "",
+      "base": "olla",
+      "he": "been"
+     },
+     {
+      "w": "ihana",
+      "p": "",
+      "base": "ihana",
+      "he": "lovely"
+     },
+     {
+      "w": "joulu",
+      "p": "",
+      "base": "joulu",
+      "he": "Christmas"
+     },
+     {
+      "w": "tähän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (illative singular)"
+     },
+     {
+      "w": "mennessä",
+      "p": "",
+      "base": "mennessä",
+      "he": "by"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "oot",
+      "p": "",
+      "base": "olla",
+      "he": "have (colloquial 2nd person singular)"
+     },
+     {
+      "w": "saanut",
+      "p": "",
+      "base": "saada",
+      "he": "got (past participle)"
+     },
+     {
+      "w": "viettää",
+      "p": "",
+      "base": "viettää",
+      "he": "spend"
+     },
+     {
+      "w": "aikaa",
+      "p": "",
+      "base": "aika",
+      "he": "time (partitive singular)"
+     },
+     {
+      "w": "sun",
+      "p": "",
+      "base": "sinä",
+      "he": "your (possessive suffix, colloquial)"
+     },
+     {
+      "w": "läheisten",
+      "p": "",
+      "base": "läheinen",
+      "he": "loved one (genitive plural)"
+     },
+     {
+      "w": "kanssa",
+      "p": ".",
+      "base": "kanssa",
+      "he": "with"
+     }
+    ]
+   },
+   {
+    "start": 27.46,
+    "end": 33.88,
+    "fi": "Ja lähetän myös paljon rakkautta sinne, että jos tää joulun aika on vaikeeta.",
+    "he": "And I also send a lot of love there, just in case this Christmas time is difficult.",
+    "std": "Ja lähetän myös paljon rakkautta sinne, että jos tää joulun aika on vaikeeta.",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "lähetän",
+      "p": "",
+      "base": "lähettää",
+      "he": "send (1st person singular)"
+     },
+     {
+      "w": "myös",
+      "p": "",
+      "base": "myös",
+      "he": "also"
+     },
+     {
+      "w": "paljon",
+      "p": "",
+      "base": "paljon",
+      "he": "a lot"
+     },
+     {
+      "w": "rakkautta",
+      "p": "",
+      "base": "rakkaus",
+      "he": "love (partitive singular)"
+     },
+     {
+      "w": "sinne",
+      "p": ",",
+      "base": "sinne",
+      "he": "there"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "joulun",
+      "p": "",
+      "base": "joulu",
+      "he": "Christmas (genitive singular)"
+     },
+     {
+      "w": "aika",
+      "p": "",
+      "base": "aika",
+      "he": "time"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "vaikeeta",
+      "p": ".",
+      "base": "vaikea",
+      "he": "difficult (partitive singular, colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 34.44,
+    "end": 40.66,
+    "fi": "Jos joulun aika on vaikeeta sulle, niin olet mielessäni. Lähetän paljon aleja sinne.",
+    "he": "If the Christmas time is difficult for you, you are on my mind. I'll send a lot of sales there.",
+    "std": "Jos joulun aika on vaikeeta sulle, niin olet mielessäni. Lähetän paljon haleja sinne.",
+    "words": [
+     {
+      "w": "Jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "joulun",
+      "p": "",
+      "base": "joulu",
+      "he": "Christmas (genitive singular)"
+     },
+     {
+      "w": "aika",
+      "p": "",
+      "base": "aika",
+      "he": "time"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "vaikeeta",
+      "p": "",
+      "base": "vaikea",
+      "he": "difficult (partitive singular, colloquial)"
+     },
+     {
+      "w": "sulle",
+      "p": ",",
+      "base": "sinä",
+      "he": "you (allative singular, colloquial)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "then"
+     },
+     {
+      "w": "olet",
+      "p": "",
+      "base": "olla",
+      "he": "are (2nd person singular)"
+     },
+     {
+      "w": "mielessäni",
+      "p": ".",
+      "base": "mieli",
+      "he": "mind (inessive singular + possessive suffix)"
+     },
+     {
+      "w": "Lähetän",
+      "p": "",
+      "base": "lähettää",
+      "he": "send (1st person singular)"
+     },
+     {
+      "w": "paljon",
+      "p": "",
+      "base": "paljon",
+      "he": "a lot"
+     },
+     {
+      "w": "aleja",
+      "p": "",
+      "base": "hali",
+      "he": "hug (partitive plural, ASR error: aleja)"
+     },
+     {
+      "w": "sinne",
+      "p": ".",
+      "base": "sinne",
+      "he": "there"
+     }
+    ]
+   },
+   {
+    "start": 41.12,
+    "end": 46.78,
+    "fi": "Mutta pidemmittä puheitta mennään asiaan. Mulla on jotenkin harvinaisen vähän tilaa tässä.",
+    "he": "But without further ado, let's get to the point. Somehow I have unusually little space here.",
+    "std": "Mutta pidemmittä puheitta mennään asiaan. Mulla on jotenkin harvinaisen vähän tilaa tässä.",
+    "words": [
+     {
+      "w": "Mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "pidemmittä",
+      "p": "",
+      "base": "pitkä",
+      "he": "long (abessive plural comparative)"
+     },
+     {
+      "w": "puheitta",
+      "p": "",
+      "base": "puhe",
+      "he": "speech (abessive plural)"
+     },
+     {
+      "w": "mennään",
+      "p": "",
+      "base": "mennä",
+      "he": "go (passive present)"
+     },
+     {
+      "w": "asiaan",
+      "p": ".",
+      "base": "asia",
+      "he": "matter (illative singular)"
+     },
+     {
+      "w": "Mulla",
+      "p": "",
+      "base": "minä",
+      "he": "I (adessive singular, colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "have"
+     },
+     {
+      "w": "jotenkin",
+      "p": "",
+      "base": "jotenkin",
+      "he": "somehow"
+     },
+     {
+      "w": "harvinaisen",
+      "p": "",
+      "base": "harvinainen",
+      "he": "unusually (genitive singular as adverb)"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "little"
+     },
+     {
+      "w": "tilaa",
+      "p": "",
+      "base": "tila",
+      "he": "space (partitive singular)"
+     },
+     {
+      "w": "tässä",
+      "p": ".",
+      "base": "tämä",
+      "he": "this (inessive singular)"
+     }
+    ]
+   },
+   {
+    "start": 47.98,
+    "end": 55.36,
+    "fi": "Mä en tiedä, miksi mä valitsin maailman pienemmän kohdan täältä huoneesta, missä mä kuvaan tän videon.",
+    "he": "I don't know why I chose the world's smallest spot from here in the room where I'm filming this video.",
+    "std": "Mä en tiedä, miksi mä valitsin maailman pienemmän kohdan täältä huoneesta, missä mä kuvaan tän videon.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "don't (1st person singular)"
+     },
+     {
+      "w": "tiedä",
+      "p": ",",
+      "base": "tietää",
+      "he": "know"
+     },
+     {
+      "w": "miksi",
+      "p": "",
+      "base": "miksi",
+      "he": "why"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "valitsin",
+      "p": "",
+      "base": "valita",
+      "he": "chose (1st person singular past)"
+     },
+     {
+      "w": "maailman",
+      "p": "",
+      "base": "maailma",
+      "he": "world (genitive singular)"
+     },
+     {
+      "w": "pienemmän",
+      "p": "",
+      "base": "pieni",
+      "he": "small (genitive singular comparative)"
+     },
+     {
+      "w": "kohdan",
+      "p": "",
+      "base": "kohta",
+      "he": "spot (partitive singular)"
+     },
+     {
+      "w": "täältä",
+      "p": "",
+      "base": "täältä",
+      "he": "from here"
+     },
+     {
+      "w": "huoneesta",
+      "p": ",",
+      "base": "huone",
+      "he": "room (elative singular)"
+     },
+     {
+      "w": "missä",
+      "p": "",
+      "base": "missä",
+      "he": "where"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "kuvaan",
+      "p": "",
+      "base": "kuvata",
+      "he": "film (1st person singular)"
+     },
+     {
+      "w": "tän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive singular, colloquial)"
+     },
+     {
+      "w": "videon",
+      "p": ".",
+      "base": "video",
+      "he": "video (genitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 55.36,
+    "end": 61.98,
+    "fi": "Mutta aloitetaan vaikka näistä kirjoista.",
+    "he": "But let's start with these books, for example.",
+    "std": "Mutta aloitetaan vaikka näistä kirjoista.",
+    "words": [
+     {
+      "w": "Mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "aloitetaan",
+      "p": "",
+      "base": "aloittaa",
+      "he": "start (passive present)"
+     },
+     {
+      "w": "vaikka",
+      "p": "",
+      "base": "vaikka",
+      "he": "for example"
+     },
+     {
+      "w": "näistä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (elative plural)"
+     },
+     {
+      "w": "kirjoista",
+      "p": ".",
+      "base": "kirja",
+      "he": "book (elative plural)"
+     }
+    ]
+   },
+   {
+    "start": 62.12,
+    "end": 75.9,
+    "fi": "Mä mun mielestä jollain videolla puhuin, että olin toivonut kirjoja jollain ajaksi juurikin näitä kyseisiä, mitä sain.",
+    "he": "I think I talked in some video that I had wished for books for some time, precisely these specific ones that I got.",
+    "std": "Mä mun mielestä jollain videolla puhuin, että olin toivonut kirjoja jollekin ajalle juurikin näitä kyseisiä, mitä sain.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (possessive suffix, colloquial)"
+     },
+     {
+      "w": "mielestä",
+      "p": "",
+      "base": "mieli",
+      "he": "mind (essive singular + possessive suffix)"
+     },
+     {
+      "w": "jollain",
+      "p": "",
+      "base": "joku",
+      "he": "some (adessive singular)"
+     },
+     {
+      "w": "videolla",
+      "p": "",
+      "base": "video",
+      "he": "video (adessive singular)"
+     },
+     {
+      "w": "puhuin",
+      "p": ",",
+      "base": "puhua",
+      "he": "talked (1st person singular past)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "olin",
+      "p": "",
+      "base": "olla",
+      "he": "had (1st person singular past)"
+     },
+     {
+      "w": "toivonut",
+      "p": "",
+      "base": "toivoa",
+      "he": "wished (past participle)"
+     },
+     {
+      "w": "kirjoja",
+      "p": "",
+      "base": "kirja",
+      "he": "book (partitive plural)"
+     },
+     {
+      "w": "jollain",
+      "p": "",
+      "base": "joku",
+      "he": "some (allative singular)"
+     },
+     {
+      "w": "ajaksi",
+      "p": "",
+      "base": "aika",
+      "he": "time (allative singular)"
+     },
+     {
+      "w": "juurikin",
+      "p": "",
+      "base": "juurikin",
+      "he": "precisely"
+     },
+     {
+      "w": "näitä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (partitive plural)"
+     },
+     {
+      "w": "kyseisiä",
+      "p": ",",
+      "base": "kyseinen",
+      "he": "specific (partitive plural)"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive plural)"
+     },
+     {
+      "w": "sain",
+      "p": ".",
+      "base": "saada",
+      "he": "got (1st person singular past)"
+     }
+    ]
+   },
+   {
+    "start": 75.9,
+    "end": 94.18,
+    "fi": "Eli tää on tähän, onks tää sit Love, ei ku Lake from the Billionaires sarjan tää kakkoskirja, koska mulla on se ykkönen ja kolmonen ja mä luin sen ekan osan silloin kun me oltiin siellä Kreikassa.",
+    "he": "So this is to this, is this then Love, no wait Lake from the Billionaires series, this second book, because I have the first one and the third one and I read the first part back when we were there in Greece.",
+    "std": "Eli tää on tähän, onks tää sit Love, ei ku Lake from the Billionaires -sarjan tää kakkoskirja, koska mulla on se ykkönen ja kolmonen ja mä luin sen ekan osan silloin kun me oltiin siellä Kreikassa.",
+    "words": [
+     {
+      "w": "Eli",
+      "p": "",
+      "base": "eli",
+      "he": "so"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tähän",
+      "p": ",",
+      "base": "tämä",
+      "he": "this (illative singular)"
+     },
+     {
+      "w": "onks",
+      "p": "",
+      "base": "olla",
+      "he": "is (colloquial question)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "Love",
+      "p": ",",
+      "base": "Love",
+      "he": "Love"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "no"
+     },
+     {
+      "w": "ku",
+      "p": "",
+      "base": "kuin",
+      "he": "wait (colloquial)"
+     },
+     {
+      "w": "Lake",
+      "p": "",
+      "base": "Lake",
+      "he": "Lake"
+     },
+     {
+      "w": "from",
+      "p": "",
+      "base": "from",
+      "he": "from"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "Billionaires",
+      "p": "",
+      "base": "Billionaires",
+      "he": "Billionaires"
+     },
+     {
+      "w": "sarjan",
+      "p": "",
+      "base": "sarja",
+      "he": "series (genitive singular)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "kakkoskirja",
+      "p": ",",
+      "base": "kakkoskirja",
+      "he": "second book"
+     },
+     {
+      "w": "koska",
+      "p": "",
+      "base": "koska",
+      "he": "because"
+     },
+     {
+      "w": "mulla",
+      "p": "",
+      "base": "minä",
+      "he": "I (adessive singular, colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "have"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "that"
+     },
+     {
+      "w": "ykkönen",
+      "p": "",
+      "base": "ykkönen",
+      "he": "first one"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "kolmonen",
+      "p": "",
+      "base": "kolmonen",
+      "he": "third one"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "luin",
+      "p": "",
+      "base": "lukea",
+      "he": "read (1st person singular past)"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "that (genitive singular)"
+     },
+     {
+      "w": "ekan",
+      "p": "",
+      "base": "eka",
+      "he": "first (genitive singular, colloquial)"
+     },
+     {
+      "w": "osan",
+      "p": "",
+      "base": "osa",
+      "he": "part (partitive singular)"
+     },
+     {
+      "w": "silloin",
+      "p": "",
+      "base": "silloin",
+      "he": "then"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "me",
+      "p": "",
+      "base": "minä",
+      "he": "we (colloquial)"
+     },
+     {
+      "w": "oltiin",
+      "p": "",
+      "base": "olla",
+      "he": "were (past participle)"
+     },
+     {
+      "w": "siellä",
+      "p": "",
+      "base": "siellä",
+      "he": "there"
+     },
+     {
+      "w": "Kreikassa",
+      "p": ".",
+      "base": "Kreikka",
+      "he": "Greece (inessive singular)"
+     }
+    ]
+   },
+   {
+    "start": 95.56,
+    "end": 104.7,
+    "fi": "Mä tein syksyllä sellasen syksyn hoitut kirjat videon, jos et sä oot nähnyt sitä, niin jos tykkäät kirjavideoista, niin käy kurkkaan sen.",
+    "he": "I made an autumn reading books video in the autumn, if you haven't seen it, then if you like book videos, go check it out.",
+    "std": "Mä tein syksyllä sellaisen syksyn hoituvat kirjat -videon, jos et sä oo nähnyt sitä, niin jos tykkäät kirjavideoista, niin käy kurkkaamassa sen.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "tein",
+      "p": "",
+      "base": "tehdä",
+      "he": "made (1st person singular past)"
+     },
+     {
+      "w": "syksyllä",
+      "p": "",
+      "base": "syksy",
+      "he": "autumn (adessive singular)"
+     },
+     {
+      "w": "sellasen",
+      "p": "",
+      "base": "sellainen",
+      "he": "such (genitive singular, colloquial)"
+     },
+     {
+      "w": "syksyn",
+      "p": "",
+      "base": "syksy",
+      "he": "autumn (genitive singular)"
+     },
+     {
+      "w": "hoitut",
+      "p": "",
+      "base": "hoitua",
+      "he": "getting cared for (participle, ASR error)"
+     },
+     {
+      "w": "kirjat",
+      "p": "",
+      "base": "kirja",
+      "he": "book (plural)"
+     },
+     {
+      "w": "videon",
+      "p": ",",
+      "base": "video",
+      "he": "video (genitive singular)"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "ei",
+      "he": "don't (2nd person singular)"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial)"
+     },
+     {
+      "w": "oot",
+      "p": "",
+      "base": "olla",
+      "he": "have (colloquial)"
+     },
+     {
+      "w": "nähnyt",
+      "p": "",
+      "base": "nähdä",
+      "he": "seen (past participle)"
+     },
+     {
+      "w": "sitä",
+      "p": ",",
+      "base": "se",
+      "he": "it (partitive singular)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "then"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "tykkäät",
+      "p": "",
+      "base": "tykätä",
+      "he": "like (2nd person singular)"
+     },
+     {
+      "w": "kirjavideoista",
+      "p": ",",
+      "base": "kirjavideo",
+      "he": "book video (elative plural)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "then"
+     },
+     {
+      "w": "käy",
+      "p": "",
+      "base": "käydä",
+      "he": "go (imperative)"
+     },
+     {
+      "w": "kurkkaan",
+      "p": "",
+      "base": "kurkata",
+      "he": "check out (illative of 3rd infinitive, colloquial)"
+     },
+     {
+      "w": "sen",
+      "p": ".",
+      "base": "se",
+      "he": "it (genitive singular, colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 104.7,
+    "end": 115.52,
+    "fi": "Niin tämän Love Unwritten kirjan sain. Mä luen siis englanniksi, niin tämän englannin englannin kielellä.",
+    "he": "So I got this Love Unwritten book. I read in English, so in this English, English language.",
+    "std": "Niin tämän Love Unwritten -kirjan sain. Mä luen siis englanniksi, niin tämän englannin kielellä.",
+    "words": [
+     {
+      "w": "Niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "tämän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive singular)"
+     },
+     {
+      "w": "Love",
+      "p": "",
+      "base": "Love",
+      "he": "Love"
+     },
+     {
+      "w": "Unwritten",
+      "p": "",
+      "base": "Unwritten",
+      "he": "Unwritten"
+     },
+     {
+      "w": "kirjan",
+      "p": "",
+      "base": "kirja",
+      "he": "book (genitive singular)"
+     },
+     {
+      "w": "sain",
+      "p": ".",
+      "base": "saada",
+      "he": "got (1st person singular past)"
+     },
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "luen",
+      "p": "",
+      "base": "lukea",
+      "he": "read (1st person singular)"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "so"
+     },
+     {
+      "w": "englanniksi",
+      "p": ",",
+      "base": "englanti",
+      "he": "in English (essive singular)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "tämän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive singular)"
+     },
+     {
+      "w": "englannin",
+      "p": "",
+      "base": "englanti",
+      "he": "English (genitive singular)"
+     },
+     {
+      "w": "englannin",
+      "p": "",
+      "base": "englanti",
+      "he": "English (ASR repetition)"
+     },
+     {
+      "w": "kielellä",
+      "p": ".",
+      "base": "kieli",
+      "he": "language (adessive singular)"
+     }
+    ]
+   },
+   {
+    "start": 117.02,
+    "end": 119.78,
+    "fi": "Laitetaan vaikka tänne mun taakse noin kaikki.",
+    "he": "Let's put all of them here behind me, for example.",
+    "std": "Laitetaan vaikka tänne mun taakse noin kaikki.",
+    "words": [
+     {
+      "w": "Laitetaan",
+      "p": "",
+      "base": "laittaa",
+      "he": "put (passive present)"
+     },
+     {
+      "w": "vaikka",
+      "p": "",
+      "base": "vaikka",
+      "he": "for example"
+     },
+     {
+      "w": "tänne",
+      "p": "",
+      "base": "tänne",
+      "he": "here"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (possessive suffix, colloquial)"
+     },
+     {
+      "w": "taakse",
+      "p": "",
+      "base": "taakse",
+      "he": "behind"
+     },
+     {
+      "w": "noin",
+      "p": "",
+      "base": "noin",
+      "he": "about"
+     },
+     {
+      "w": "kaikki",
+      "p": ".",
+      "base": "kaikki",
+      "he": "all"
+     }
+    ]
+   },
+   {
+    "start": 120.62,
+    "end": 126.8,
+    "fi": "Sitten mä sain täältä Taylor Jenkins Reidilta tämän Atmosphere kirjan.",
+    "he": "Then I got this Atmosphere book here from Taylor Jenkins Reid.",
+    "std": "Sitten mä sain täältä Taylor Jenkins Reidiltä tämän Atmosphere-kirjan.",
+    "words": [
+     {
+      "w": "Sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "sain",
+      "p": "",
+      "base": "saada",
+      "he": "got (1st person singular past)"
+     },
+     {
+      "w": "täältä",
+      "p": "",
+      "base": "täältä",
+      "he": "from here"
+     },
+     {
+      "w": "Taylor",
+      "p": "",
+      "base": "Taylor",
+      "he": "Taylor"
+     },
+     {
+      "w": "Jenkins",
+      "p": "",
+      "base": "Jenkins",
+      "he": "Jenkins"
+     },
+     {
+      "w": "Reidilta",
+      "p": "",
+      "base": "Reid",
+      "he": "Reid (ablative singular)"
+     },
+     {
+      "w": "tämän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive singular)"
+     },
+     {
+      "w": "Atmosphere",
+      "p": "",
+      "base": "Atmosphere",
+      "he": "Atmosphere"
+     },
+     {
+      "w": "kirjan",
+      "p": ".",
+      "base": "kirja",
+      "he": "book (genitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 126.8,
+    "end": 133.76,
+    "fi": "Eli tämä kirjailija on kirjoittanut se mun lempikirjan, eli The Seven Husbands of Evelyn Yugo.",
+    "he": "So this author has written my favorite book, which is The Seven Husbands of Evelyn Hugo.",
+    "std": "Eli tämä kirjailija on kirjoittanut sen mun lempikirjan, eli The Seven Husbands of Evelyn Hugon.",
+    "words": [
+     {
+      "w": "Eli",
+      "p": "",
+      "base": "eli",
+      "he": "so"
+     },
+     {
+      "w": "tämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "kirjailija",
+      "p": "",
+      "base": "kirjailija",
+      "he": "author"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has"
+     },
+     {
+      "w": "kirjoittanut",
+      "p": "",
+      "base": "kirjoittaa",
+      "he": "written (past participle)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "that (genitive singular, colloquial)"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (possessive suffix, colloquial)"
+     },
+     {
+      "w": "lempikirjan",
+      "p": ",",
+      "base": "lempikirja",
+      "he": "favorite book (genitive singular)"
+     },
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": "meaning"
+     },
+     {
+      "w": "The",
+      "p": "",
+      "base": "The",
+      "he": "The"
+     },
+     {
+      "w": "Seven",
+      "p": "",
+      "base": "Seven",
+      "he": "Seven"
+     },
+     {
+      "w": "Husbands",
+      "p": "",
+      "base": "Husbands",
+      "he": "Husbands"
+     },
+     {
+      "w": "of",
+      "p": "",
+      "base": "of",
+      "he": "of"
+     },
+     {
+      "w": "Evelyn",
+      "p": "",
+      "base": "Evelyn",
+      "he": "Evelyn"
+     },
+     {
+      "w": "Yugo",
+      "p": ".",
+      "base": "Yugo",
+      "he": "Yugo (ASR spelling for Hugo)"
+     }
+    ]
+   },
+   {
+    "start": 133.86,
+    "end": 135.54,
+    "fi": "The Seven Husbands of Evelyn Yugo.",
+    "he": "The Seven Husbands of Evelyn Hugo.",
+    "std": "The Seven Husbands of Evelyn Hugon.",
+    "words": [
+     {
+      "w": "The",
+      "p": "",
+      "base": "The",
+      "he": "The"
+     },
+     {
+      "w": "Seven",
+      "p": "",
+      "base": "Seven",
+      "he": "Seven"
+     },
+     {
+      "w": "Husbands",
+      "p": "",
+      "base": "Husbands",
+      "he": "Husbands"
+     },
+     {
+      "w": "of",
+      "p": "",
+      "base": "of",
+      "he": "of"
+     },
+     {
+      "w": "Evelyn",
+      "p": "",
+      "base": "Evelyn",
+      "he": "Evelyn"
+     },
+     {
+      "w": "Yugo",
+      "p": ".",
+      "base": "Yugo",
+      "he": "Yugo"
+     }
+    ]
+   },
+   {
+    "start": 136.02,
+    "end": 137.18,
+    "fi": "Sen kirjan.",
+    "he": "That book.",
+    "std": "Sen kirjan.",
+    "words": [
+     {
+      "w": "Sen",
+      "p": "",
+      "base": "se",
+      "he": "that (genitive singular)"
+     },
+     {
+      "w": "kirjan",
+      "p": ".",
+      "base": "kirja",
+      "he": "book (genitive singular)"
+     }
+    ]
+   },
+   {
+    "start": 137.74,
+    "end": 139.18,
+    "fi": "Niin, katsotaan.",
+    "he": "Well, let's see.",
+    "std": "Niin, katsotaan.",
+    "words": [
+     {
+      "w": "Niin",
+      "p": ",",
+      "base": "niin",
+      "he": "well"
+     },
+     {
+      "w": "katsotaan",
+      "p": ".",
+      "base": "katsoa",
+      "he": "see (passive present)"
+     }
+    ]
+   },
+   {
+    "start": 139.54,
+    "end": 143.58,
+    "fi": "Mä halusin katsoa, että millainen kirja tämä on.",
+    "he": "I wanted to see what kind of book this is.",
+    "std": "Mä halusin katsoa, että millainen kirja tämä on.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "halusin",
+      "p": "",
+      "base": "haluta",
+      "he": "wanted (1st person singular past)"
+     },
+     {
+      "w": "katsoa",
+      "p": ",",
+      "base": "katsoa",
+      "he": "see"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "millainen",
+      "p": "",
+      "base": "millainen",
+      "he": "what kind of"
+     },
+     {
+      "w": "kirja",
+      "p": "",
+      "base": "kirja",
+      "he": "book"
+     },
+     {
+      "w": "tämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "on",
+      "p": ".",
+      "base": "olla",
+      "he": "is"
+     }
+    ]
+   },
+   {
+    "start": 151.34,
+    "end": 155.98,
+    "fi": "Tässä on ainakin tosi hieno tämä kansikuva.",
+    "he": "At least this cover image is really cool here.",
+    "std": "Tässä on ainakin tosi hieno tämä kansikuva.",
+    "words": [
+     {
+      "w": "Tässä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (inessive singular)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "ainakin",
+      "p": "",
+      "base": "ainakin",
+      "he": "at least"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "hieno",
+      "p": "",
+      "base": "hieno",
+      "he": "cool"
+     },
+     {
+      "w": "tämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "kansikuva",
+      "p": ".",
+      "base": "kansikuva",
+      "he": "cover image"
+     }
+    ]
+   },
+   {
+    "start": 158.04,
+    "end": 163.62,
+    "fi": "Sitten tähän Windy City-sarjaan, joka on ehkä siis mun lempparikirjasarja.",
+    "he": "Then to this Windy City series, which is maybe, like, my favorite book series.",
+    "std": "Sitten tähän Windy City -sarjaan, joka on ehkä siis mun lempparikirjasarja.",
+    "words": [
+     {
+      "w": "Sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "tähän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (illative singular)"
+     },
+     {
+      "w": "Windy",
+      "p": "",
+      "base": "Windy",
+      "he": "Windy"
+     },
+     {
+      "w": "City-sarjaan",
+      "p": ",",
+      "base": "City-sarja",
+      "he": "City series (illative singular)"
+     },
+     {
+      "w": "joka",
+      "p": "",
+      "base": "joka",
+      "he": "which"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "maybe"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "so"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (possessive suffix, colloquial)"
+     },
+     {
+      "w": "lempparikirjasarja",
+      "p": ".",
+      "base": "lempparikirjasarja",
+      "he": "favorite book series"
+     }
+    ]
+   },
+   {
+    "start": 164.42,
+    "end": 167.3,
+    "fi": "Jopa mun mielestä parempi kuin Twisted Series.",
+    "he": "Even better in my opinion than the Twisted Series.",
+    "std": "Jopa mun mielestä parempi kuin Twisted Series.",
+    "words": [
+     {
+      "w": "Jopa",
+      "p": "",
+      "base": "jopa",
+      "he": "even"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (possessive suffix, colloquial)"
+     },
+     {
+      "w": "mielestä",
+      "p": "",
+      "base": "mieli",
+      "he": "mind (essive singular + possessive suffix)"
+     },
+     {
+      "w": "parempi",
+      "p": "",
+      "base": "hyvä",
+      "he": "better (comparative)"
+     },
+     {
+      "w": "kuin",
+      "p": "",
+      "base": "kuin",
+      "he": "than"
+     },
+     {
+      "w": "Twisted",
+      "p": "",
+      "base": "Twisted",
+      "he": "Twisted"
+     },
+     {
+      "w": "Series",
+      "p": ".",
+      "base": "Series",
+      "he": "Series"
+     }
+    ]
+   },
+   {
+    "start": 167.78,
+    "end": 169.98,
+    "fi": "Mitä mieltä sä oot, jos sä oot lukenut nämä molemmat?",
+    "he": "What do you think, if you have read both of these?",
+    "std": "Mitä mieltä sä oot, jos sä oot lukenut nämä molemmat?",
+    "words": [
+     {
+      "w": "Mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive singular)"
+     },
+     {
+      "w": "mieltä",
+      "p": "",
+      "base": "mieli",
+      "he": "mind (partitive singular)"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial)"
+     },
+     {
+      "w": "oot",
+      "p": ",",
+      "base": "olla",
+      "he": "are (colloquial)"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial)"
+     },
+     {
+      "w": "oot",
+      "p": "",
+      "base": "olla",
+      "he": "have (colloquial)"
+     },
+     {
+      "w": "lukenut",
+      "p": "",
+      "base": "lukea",
+      "he": "read (past participle)"
+     },
+     {
+      "w": "nämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (nominative plural)"
+     },
+     {
+      "w": "molemmat",
+      "p": "?",
+      "base": "molemmat",
+      "he": "both"
+     }
+    ]
+   },
+   {
+    "start": 171.78,
+    "end": 175.58,
+    "fi": "Eli tää on Rewind It Back.",
+    "he": "So this is Rewind It Back.",
+    "std": "Eli tää on Rewind It Back.",
+    "words": [
+     {
+      "w": "Eli",
+      "p": "",
+      "base": "eli",
+      "he": "so"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "Rewind",
+      "p": "",
+      "base": "Rewind",
+      "he": "Rewind"
+     },
+     {
+      "w": "It",
+      "p": "",
+      "base": "It",
+      "he": "It"
+     },
+     {
+      "w": "Back",
+      "p": ".",
+      "base": "Back",
+      "he": "Back"
+     }
+    ]
+   },
+   {
+    "start": 177.94,
+    "end": 181.98,
+    "fi": "Tuolla saattaa kuulua, kun mun äiti on siis kipeä, niin tuolla saattaa kuulua taustalla.",
+    "he": "It might be heard over there, since my mom is sick, so it might be heard in the background over there.",
+    "std": "Tuolla saattaa kuulua, kun mun äiti on siis kipeä, niin tuolla saattaa kuulua taustalla.",
+    "words": [
+     {
+      "w": "Tuolla",
+      "p": "",
+      "base": "tuolla",
+      "he": "over there"
+     },
+     {
+      "w": "saattaa",
+      "p": "",
+      "base": "saattaa",
+      "he": "might"
+     },
+     {
+      "w": "kuulua",
+      "p": ",",
+      "base": "kuulua",
+      "he": "be heard"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (possessive suffix, colloquial)"
+     },
+     {
+      "w": "äiti",
+      "p": "",
+      "base": "äiti",
+      "he": "mother"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "so"
+     },
+     {
+      "w": "kipeä",
+      "p": ",",
+      "base": "kipeä",
+      "he": "sick"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "tuolla",
+      "p": "",
+      "base": "tuolla",
+      "he": "over there"
+     },
+     {
+      "w": "saattaa",
+      "p": "",
+      "base": "saattaa",
+      "he": "might"
+     },
+     {
+      "w": "kuulua",
+      "p": "",
+      "base": "kuulua",
+      "he": "be heard"
+     },
+     {
+      "w": "taustalla",
+      "p": ".",
+      "base": "tausta",
+      "he": "background (adessive singular)"
+     }
+    ]
+   },
+   {
+    "start": 182.64,
+    "end": 184.94,
+    "fi": "Jos se yskii, niin älä hätää nyt.",
+    "he": "If she coughs, don't worry now.",
+    "std": "Jos se yskii, niin älä hätää nyt.",
+    "words": [
+     {
+      "w": "Jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "she"
+     },
+     {
+      "w": "yskii",
+      "p": ",",
+      "base": "yskii",
+      "he": "coughs"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "then"
+     },
+     {
+      "w": "älä",
+      "p": "",
+      "base": "ei",
+      "he": "don't (imperative 2nd person singular)"
+     },
+     {
+      "w": "hätää",
+      "p": "",
+      "base": "hätäillä",
+      "he": "worry (imperative present, colloquial)"
+     },
+     {
+      "w": "nyt",
+      "p": ".",
+      "base": "nyt",
+      "he": "now"
+     }
+    ]
+   },
+   {
+    "start": 184.94,
+    "end": 192.24,
+    "fi": "Toivottavasti sä oot muuten pysynyt terveellä, kun nyt on liikkeellä jotain ihme superfunksaa, niin toivottavasti sä oot pysynyt terveellä.",
+    "he": "Hopefully you have otherwise stayed healthy, since now there is some weird super funk going around, so hopefully you have stayed healthy.",
+    "std": "Toivottavasti sä oot muuten pysynyt terveenä, kun nyt on liikkeellä jotain ihme superfunksaa, niin toivottavasti sä oot pysynyt terveenä.",
+    "words": [
+     {
+      "w": "Toivottavasti",
+      "p": "",
+      "base": "toivottavasti",
+      "he": "hopefully"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial)"
+     },
+     {
+      "w": "oot",
+      "p": "",
+      "base": "olla",
+      "he": "have (colloquial)"
+     },
+     {
+      "w": "muuten",
+      "p": "",
+      "base": "muuten",
+      "he": "otherwise"
+     },
+     {
+      "w": "pysynyt",
+      "p": "",
+      "base": "pysyä",
+      "he": "stayed (past participle)"
+     },
+     {
+      "w": "terveellä",
+      "p": ",",
+      "base": "terve",
+      "he": "healthy (essive singular, ASR error: terveellä)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "since"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "liikkeellä",
+      "p": "",
+      "base": "liikkeellä",
+      "he": "around / circulating"
+     },
+     {
+      "w": "jotain",
+      "p": "",
+      "base": "joku",
+      "he": "some (partitive singular)"
+     },
+     {
+      "w": "ihme",
+      "p": "",
+      "base": "ihme",
+      "he": "weird"
+     },
+     {
+      "w": "superfunksaa",
+      "p": ",",
+      "base": "superfunksaa",
+      "he": "super funk (partitive singular, colloquial)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "toivottavasti",
+      "p": "",
+      "base": "toivottavasti",
+      "he": "hopefully"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial)"
+     },
+     {
+      "w": "oot",
+      "p": "",
+      "base": "olla",
+      "he": "have (colloquial)"
+     },
+     {
+      "w": "pysynyt",
+      "p": "",
+      "base": "pysyä",
+      "he": "stayed (past participle)"
+     },
+     {
+      "w": "terveellä",
+      "p": ".",
+      "base": "terve",
+      "he": "healthy (essive singular, ASR error: terveellä)"
+     }
+    ]
+   },
+   {
+    "start": 193.48,
+    "end": 198.04,
+    "fi": "Jos et, jos olet sairastunut, niin lähetän paljon, paljon paranemisia.",
+    "he": "If not, if you have fallen ill, then I send lots and lots of healing wishes.",
+    "std": "Jos et, jos olet sairastunut, niin lähetän paljon, paljon paranemisia.",
+    "words": [
+     {
+      "w": "Jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "et",
+      "p": ",",
+      "base": "ei",
+      "he": "not (2nd person singular)"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "olet",
+      "p": "",
+      "base": "olla",
+      "he": "have (2nd person singular)"
+     },
+     {
+      "w": "sairastunut",
+      "p": ",",
+      "base": "sairastua",
+      "he": "fallen ill (past participle)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "then"
+     },
+     {
+      "w": "lähetän",
+      "p": "",
+      "base": "lähettää",
+      "he": "send (1st person singular)"
+     },
+     {
+      "w": "paljon",
+      "p": ",",
+      "base": "paljon",
+      "he": "a lot"
+     },
+     {
+      "w": "paljon",
+      "p": "",
+      "base": "paljon",
+      "he": "a lot"
+     },
+     {
+      "w": "paranemisia",
+      "p": ".",
+      "base": "paraneminen",
+      "he": "healing wishes (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 200.78,
+    "end": 205.86,
+    "fi": "Mutta tää on tähän Liz Tomfordin Rewind It Back.",
+    "he": "But this is Liz Tomforde's Rewind It Back.",
+    "std": "Mutta tää on tähän Liz Tomfordin Rewind It Back.",
+    "words": [
+     {
+      "w": "Mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tähän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (illative singular)"
+     },
+     {
+      "w": "Liz",
+      "p": "",
+      "base": "Liz",
+      "he": "Liz"
+     },
+     {
+      "w": "Tomfordin",
+      "p": "",
+      "base": "Tomforde",
+      "he": "Tomforde's (genitive singular)"
+     },
+     {
+      "w": "Rewind",
+      "p": "",
+      "base": "Rewind",
+      "he": "Rewind"
+     },
+     {
+      "w": "It",
+      "p": "",
+      "base": "It",
+      "he": "It"
+     },
+     {
+      "w": "Back",
+      "p": ".",
+      "base": "Back",
+      "he": "Back"
+     }
+    ]
+   },
+   {
+    "start": 209.14,
+    "end": 210.5,
+    "fi": "Rewind It Back.",
+    "he": "Rewind It Back.",
+    "std": "Rewind It Back.",
+    "words": [
+     {
+      "w": "Rewind",
+      "p": "",
+      "base": "Rewind",
+      "he": "Rewind"
+     },
+     {
+      "w": "It",
+      "p": "",
+      "base": "It",
+      "he": "It"
+     },
+     {
+      "w": "Back",
+      "p": ".",
+      "base": "Back",
+      "he": "Back"
+     }
+    ]
+   },
+   {
+    "start": 211.88,
+    "end": 214.58,
+    "fi": "Mä oon kyllä tosi innoissani näistä kaikista.",
+    "he": "I'm really excited about all of these.",
+    "std": "Minä olen kyllä todella innoissani näistä kaikista.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "oon",
+      "p": "",
+      "base": "olla",
+      "he": "am (colloquial)"
+     },
+     {
+      "w": "kyllä",
+      "p": "",
+      "base": "kyllä",
+      "he": "indeed"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "innoissani",
+      "p": "",
+      "base": "innoissani",
+      "he": "excited (essive form with possessive suffix)"
+     },
+     {
+      "w": "näistä",
+      "p": "",
+      "base": "tämä",
+      "he": "these (elative plural)"
+     },
+     {
+      "w": "kaikista",
+      "p": ".",
+      "base": "kaikki",
+      "he": "all (elative plural)"
+     }
+    ]
+   },
+   {
+    "start": 216.42,
+    "end": 219.42,
+    "fi": "Mä oon alkanut siis taas pelaa heideitä.",
+    "he": "So I've started playing DayZ again.",
+    "std": "Minä olen alkanut siis taas pelata DayZ:tä.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "oon",
+      "p": "",
+      "base": "olla",
+      "he": "have (colloquial)"
+     },
+     {
+      "w": "alkanut",
+      "p": "",
+      "base": "alkaa",
+      "he": "started"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "so"
+     },
+     {
+      "w": "taas",
+      "p": "",
+      "base": "taas",
+      "he": "again"
+     },
+     {
+      "w": "pelaa",
+      "p": "",
+      "base": "pelata",
+      "he": "to play (colloquial 3rd infinitive short form)"
+     },
+     {
+      "w": "heideitä",
+      "p": ".",
+      "base": "DayZ",
+      "he": "DayZ (partitive plural colloquial form)"
+     }
+    ]
+   },
+   {
+    "start": 219.56,
+    "end": 225.78,
+    "fi": "Jos haluat liittyä mun naapurustoon, niin laita kommenttia, niin mä voin kommentoida sen naapurustokoodin.",
+    "he": "If you want to join my neighborhood, leave a comment so I can share that neighborhood code.",
+    "std": "Jos haluat liittyä minun naapurustooni, niin laita kommenttia, niin minä voin kommentoida sen naapurustokoodin.",
+    "words": [
+     {
+      "w": "Jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "haluat",
+      "p": "",
+      "base": "haluta",
+      "he": "you want"
+     },
+     {
+      "w": "liittyä",
+      "p": "",
+      "base": "liittyä",
+      "he": "to join"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial)"
+     },
+     {
+      "w": "naapurustoon",
+      "p": ",",
+      "base": "naapurusto",
+      "he": "neighborhood (illative)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "then"
+     },
+     {
+      "w": "laita",
+      "p": "",
+      "base": "laita",
+      "he": "put"
+     },
+     {
+      "w": "kommenttia",
+      "p": ",",
+      "base": "kommentti",
+      "he": "comment (partitive)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I"
+     },
+     {
+      "w": "voin",
+      "p": "",
+      "base": "voida",
+      "he": "can"
+     },
+     {
+      "w": "kommentoida",
+      "p": "",
+      "base": "kommentoida",
+      "he": "to comment"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "that (genitive)"
+     },
+     {
+      "w": "naapurustokoodin",
+      "p": ".",
+      "base": "naapurustokoodi",
+      "he": "neighborhood code (accusative)"
+     }
+    ]
+   },
+   {
+    "start": 225.88,
+    "end": 230.44,
+    "fi": "Tai jos haluat pyytää mua siellä kaveriksi, niin voin laittaa senkin käyttäjään tagin.",
+    "he": "Or if you want to add me as a friend there, I can put its username tag too.",
+    "std": "Tai jos haluat pyytää minua siellä kaveriksi, niin voin laittaa senkin käyttäjätunnisteen.",
+    "words": [
+     {
+      "w": "Tai",
+      "p": "",
+      "base": "tai",
+      "he": "or"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "haluat",
+      "p": "",
+      "base": "haluta",
+      "he": "you want"
+     },
+     {
+      "w": "pyytää",
+      "p": "",
+      "base": "pyytää",
+      "he": "to ask"
+     },
+     {
+      "w": "mua",
+      "p": "",
+      "base": "minä",
+      "he": "me (colloquial)"
+     },
+     {
+      "w": "siellä",
+      "p": "",
+      "base": "siellä",
+      "he": "there"
+     },
+     {
+      "w": "kaveriksi",
+      "p": ",",
+      "base": "kaveri",
+      "he": "as a friend (translative)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "then"
+     },
+     {
+      "w": "voin",
+      "p": "",
+      "base": "voida",
+      "he": "can"
+     },
+     {
+      "w": "laittaa",
+      "p": "",
+      "base": "laittaa",
+      "he": "to put"
+     },
+     {
+      "w": "senkin",
+      "p": "",
+      "base": "se",
+      "he": "that too (-kin)"
+     },
+     {
+      "w": "käyttäjään",
+      "p": "",
+      "base": "käyttäjä",
+      "he": "user (inessive)"
+     },
+     {
+      "w": "tagin",
+      "p": ".",
+      "base": "tagi",
+      "he": "tag (accusative)"
+     }
+    ]
+   },
+   {
+    "start": 231.22,
+    "end": 238.64,
+    "fi": "Mutta tossa on 23. ja 24. välisenä yönä, niin siis sieltä tuli sellainen suunnittelutapahtuma.",
+    "he": "But between the night of the 23rd and 24th, well, a design event came up there.",
+    "std": "Mutta tuossa on 23. ja 24. välisenä yönä, niin siis sieltä tuli sellainen suunnittelutapahtuma.",
+    "words": [
+     {
+      "w": "Mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "tossa",
+      "p": "",
+      "base": "tuossa",
+      "he": "there"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "23",
+      "p": ".",
+      "base": "23",
+      "he": "23rd"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "24",
+      "p": ".",
+      "base": "24",
+      "he": "24th"
+     },
+     {
+      "w": "välisenä",
+      "p": "",
+      "base": "välinen",
+      "he": "between (essive)"
+     },
+     {
+      "w": "yönä",
+      "p": ",",
+      "base": "yö",
+      "he": "night (essive)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "I mean"
+     },
+     {
+      "w": "sieltä",
+      "p": "",
+      "base": "sieltä",
+      "he": "from there"
+     },
+     {
+      "w": "tuli",
+      "p": "",
+      "base": "tulla",
+      "he": "came"
+     },
+     {
+      "w": "sellainen",
+      "p": "",
+      "base": "sellainen",
+      "he": "such"
+     },
+     {
+      "w": "suunnittelutapahtuma",
+      "p": ".",
+      "base": "suunnittelutapahtuma",
+      "he": "design event"
+     }
+    ]
+   },
+   {
+    "start": 238.64,
+    "end": 240.58,
+    "fi": "niin mä aloin suunnittelee sitä",
+    "he": "so I started planning it",
+    "std": "niin minä aloin suunnitella sitä",
+    "words": [
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "aloin",
+      "p": "",
+      "base": "alkaa",
+      "he": "started"
+     },
+     {
+      "w": "suunnittelee",
+      "p": "",
+      "base": "suunnitella",
+      "he": "to plan (colloquial 3rd infinitive short form)"
+     },
+     {
+      "w": "sitä",
+      "p": "",
+      "base": "se",
+      "he": "it (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 242.24,
+    "end": 245.02,
+    "fi": "niin sitten kun siinä ei nää mitä kello on niin",
+    "he": "and then because you can't see what time it is there",
+    "std": "niin sitten kun siinä ei näe, mitä kello on, niin",
+    "words": [
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "siinä",
+      "p": "",
+      "base": "siinä",
+      "he": "in it"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not"
+     },
+     {
+      "w": "nää",
+      "p": "",
+      "base": "nähdä",
+      "he": "see (colloquial)"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "kello",
+      "p": "",
+      "base": "kello",
+      "he": "clock / time"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     }
+    ]
+   },
+   {
+    "start": 247.64,
+    "end": 249.42,
+    "fi": "yhtäkkii kello olikin kolme",
+    "he": "suddenly it was already three o'clock",
+    "std": "yhtäkkiä kello olikin kolme",
+    "words": [
+     {
+      "w": "yhtäkkii",
+      "p": "",
+      "base": "yhtäkkiä",
+      "he": "suddenly (colloquial spelling)"
+     },
+     {
+      "w": "kello",
+      "p": "",
+      "base": "kello",
+      "he": "time"
+     },
+     {
+      "w": "olikin",
+      "p": "",
+      "base": "olla",
+      "he": "was indeed (-kin)"
+     },
+     {
+      "w": "kolme",
+      "p": "",
+      "base": "kolme",
+      "he": "three"
+     }
+    ]
+   },
+   {
+    "start": 251.58,
+    "end": 259.42,
+    "fi": "kello olikin kolme niin sit mä olin et huppistakenka niin sit mä olin eilen niin väsyny eli aattoiltana mä olin niin väsyny",
+    "he": "it was already three o'clock so I was like oops, so I was so tired yesterday, meaning on Christmas Eve I was so tired",
+    "std": "kello olikin kolme, niin sitten minä olin, että hupsista, niin sitten minä olin eilen niin väsynyt, eli aattoiltana minä olin niin väsynyt",
+    "words": [
+     {
+      "w": "kello",
+      "p": "",
+      "base": "kello",
+      "he": "time"
+     },
+     {
+      "w": "olikin",
+      "p": "",
+      "base": "olla",
+      "he": "was indeed (-kin)"
+     },
+     {
+      "w": "kolme",
+      "p": "",
+      "base": "kolme",
+      "he": "three"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "olin",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "että",
+      "he": "that / like"
+     },
+     {
+      "w": "huppistakenka",
+      "p": "",
+      "base": "huppistakenka",
+      "he": "[unclear transcription] oops"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "olin",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "eilen",
+      "p": "",
+      "base": "eilen",
+      "he": "yesterday"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "väsyny",
+      "p": "",
+      "base": "väsynyt",
+      "he": "tired (colloquial form)"
+     },
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": "meaning / or"
+     },
+     {
+      "w": "aattoiltana",
+      "p": "",
+      "base": "aattoilta",
+      "he": "Christmas Eve evening (inessive)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "olin",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "väsyny",
+      "p": "",
+      "base": "väsynyt",
+      "he": "tired (colloquial form)"
+     }
+    ]
+   },
+   {
+    "start": 259.42,
+    "end": 271.26,
+    "fi": "et mä en jaksanut alkaa lukee kun mä oisin halunnu niin sit mä kävin jo vaan nukkuu niin jos mä jaksaisin tänään alkaa lukemaan ja muista",
+    "he": "that I didn't have the energy to start reading, even though I would have wanted to, so I just went to sleep already, so if I'd have the energy to start reading today and remember",
+    "std": "että minä en jaksanut alkaa lukea, kun minä olisin halunnut, niin sitten minä kävin jo vaan nukkumaan, niin jos minä jaksaisin tänään alkaa lukemaan ja muistaa",
+    "words": [
+     {
+      "w": "et",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "didn't"
+     },
+     {
+      "w": "jaksanut",
+      "p": "",
+      "base": "jaksaa",
+      "he": "had the energy"
+     },
+     {
+      "w": "alkaa",
+      "p": "",
+      "base": "alkaa",
+      "he": "to start"
+     },
+     {
+      "w": "lukee",
+      "p": "",
+      "base": "lukea",
+      "he": "to read (colloquial short form)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "oisin",
+      "p": "",
+      "base": "olla",
+      "he": "would have"
+     },
+     {
+      "w": "halunnu",
+      "p": "",
+      "base": "haluta",
+      "he": "wanted"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "kävin",
+      "p": "",
+      "base": "käydä",
+      "he": "went"
+     },
+     {
+      "w": "jo",
+      "p": "",
+      "base": "jo",
+      "he": "already"
+     },
+     {
+      "w": "vaan",
+      "p": "",
+      "base": "vaan",
+      "he": "just"
+     },
+     {
+      "w": "nukkuu",
+      "p": "",
+      "base": "nukkua",
+      "he": "to sleep (colloquial illative form)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "jaksaisin",
+      "p": "",
+      "base": "jaksaa",
+      "he": "would have the energy"
+     },
+     {
+      "w": "tänään",
+      "p": "",
+      "base": "tänään",
+      "he": "today"
+     },
+     {
+      "w": "alkaa",
+      "p": "",
+      "base": "alkaa",
+      "he": "to start"
+     },
+     {
+      "w": "lukemaan",
+      "p": "",
+      "base": "lukea",
+      "he": "to read"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "muista",
+      "p": "",
+      "base": "muistaa",
+      "he": "to remember"
+     }
+    ]
+   },
+   {
+    "start": 271.26,
+    "end": 281.98,
+    "fi": "että mua tulee sunnuntaina myös myös video semmonen 2026 suosikit koska mä oon nyt joka vuosi tehnyt sellasen niin mä aattelin että",
+    "he": "that a 2026 favorites video is also coming out on Sunday, because I've done one every year now, so I thought that",
+    "std": "että minulle tulee sunnuntaina myös myös video semmoinen 2026 suosikit, koska minä olen nyt joka vuosi tehnyt sellaisen, niin minä ajattelin, että",
+    "words": [
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mua",
+      "p": "",
+      "base": "minä",
+      "he": "me (colloquial)"
+     },
+     {
+      "w": "tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "is coming"
+     },
+     {
+      "w": "sunnuntaina",
+      "p": "",
+      "base": "sunnuntai",
+      "he": "on Sunday"
+     },
+     {
+      "w": "myös",
+      "p": "",
+      "base": "myös",
+      "he": "also"
+     },
+     {
+      "w": "myös",
+      "p": "",
+      "base": "myös",
+      "he": "also"
+     },
+     {
+      "w": "video",
+      "p": "",
+      "base": "video",
+      "he": "video"
+     },
+     {
+      "w": "semmonen",
+      "p": "",
+      "base": "semmoinen",
+      "he": "such (colloquial)"
+     },
+     {
+      "w": "2026",
+      "p": "",
+      "base": "2026",
+      "he": "2026"
+     },
+     {
+      "w": "suosikit",
+      "p": "",
+      "base": "suosikki",
+      "he": "favorites"
+     },
+     {
+      "w": "koska",
+      "p": "",
+      "base": "koska",
+      "he": "because"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "oon",
+      "p": "",
+      "base": "olla",
+      "he": "have (colloquial)"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "joka",
+      "p": "",
+      "base": "joka",
+      "he": "every"
+     },
+     {
+      "w": "vuosi",
+      "p": "",
+      "base": "vuosi",
+      "he": "year"
+     },
+     {
+      "w": "tehnyt",
+      "p": "",
+      "base": "tehdä",
+      "he": "made"
+     },
+     {
+      "w": "sellasen",
+      "p": "",
+      "base": "sellainen",
+      "he": "such (partitive)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "aattelin",
+      "p": "",
+      "base": "ajatella",
+      "he": "thought (colloquial)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     }
+    ]
+   },
+   {
+    "start": 283.26,
+    "end": 286.24,
+    "fi": "että siitä on nyt tullut perinne et mun on pakko",
+    "he": "that it has now become a tradition that I have to",
+    "std": "että siitä on nyt tullut perinne, että minun on pakko",
+    "words": [
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "siitä",
+      "p": "",
+      "base": "se",
+      "he": "from it (elative)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "tullut",
+      "p": "",
+      "base": "tulla",
+      "he": "become"
+     },
+     {
+      "w": "perinne",
+      "p": "",
+      "base": "perinne",
+      "he": "tradition"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "I must (genitive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "pakko",
+      "p": "",
+      "base": "pakko",
+      "he": "must / have to"
+     }
+    ]
+   },
+   {
+    "start": 287.26,
+    "end": 287.66,
+    "fi": "pakko tehdä",
+    "he": "have to do it",
+    "std": "pakko tehdä",
+    "words": [
+     {
+      "w": "pakko",
+      "p": "",
+      "base": "pakko",
+      "he": "must"
+     },
+     {
+      "w": "tehdä",
+      "p": "",
+      "base": "tehdä",
+      "he": "to do"
+     }
+    ]
+   },
+   {
+    "start": 289.26,
+    "end": 294.32,
+    "fi": "mennään eteenpäin jos haluut niin kerro vaikka kommenteissa mikä oli sun lempiohjelma",
+    "he": "let's move on, if you want, tell me in the comments what your favorite show was",
+    "std": "mennään eteenpäin, jos haluat, niin kerro vaikka kommenteissa, mikä oli sinun lempiohjelmasi",
+    "words": [
+     {
+      "w": "mennään",
+      "p": "",
+      "base": "mennä",
+      "he": "let's go"
+     },
+     {
+      "w": "eteenpäin",
+      "p": "",
+      "base": "eteenpäin",
+      "he": "forward"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "haluut",
+      "p": "",
+      "base": "haluta",
+      "he": "you want (colloquial)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "then"
+     },
+     {
+      "w": "kerro",
+      "p": "",
+      "base": "kertoa",
+      "he": "tell"
+     },
+     {
+      "w": "vaikka",
+      "p": "",
+      "base": "vaikka",
+      "he": "for example"
+     },
+     {
+      "w": "kommenteissa",
+      "p": "",
+      "base": "kommentti",
+      "he": "comments (inessive)"
+     },
+     {
+      "w": "mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "what"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "sun",
+      "p": "",
+      "base": "sinä",
+      "he": "your (colloquial)"
+     },
+     {
+      "w": "lempiohjelma",
+      "p": "",
+      "base": "lempiohjelma",
+      "he": "favorite show"
+     }
+    ]
+   },
+   {
+    "start": 294.32,
+    "end": 306.94,
+    "fi": "Sitten sain vuoden 2027 kalenterin, koska rakastan tällaisia fyysisiä kalentereita.",
+    "he": "Then I got the 2027 calendar, because I love physical calendars like this.",
+    "std": "Sitten sain vuoden 2027 kalenterin, koska rakastan tällaisia fyysisiä kalentereita.",
+    "words": [
+     {
+      "w": "Sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "sain",
+      "p": "",
+      "base": "saada",
+      "he": "I got"
+     },
+     {
+      "w": "vuoden",
+      "p": "",
+      "base": "vuosi",
+      "he": "year (genitive)"
+     },
+     {
+      "w": "2027",
+      "p": "",
+      "base": "2027",
+      "he": "2027"
+     },
+     {
+      "w": "kalenterin",
+      "p": ",",
+      "base": "kalenteri",
+      "he": "calendar (genitive/accusative)"
+     },
+     {
+      "w": "koska",
+      "p": "",
+      "base": "koska",
+      "he": "because"
+     },
+     {
+      "w": "rakastan",
+      "p": "",
+      "base": "rakastaa",
+      "he": "I love"
+     },
+     {
+      "w": "tällaisia",
+      "p": "",
+      "base": "tällainen",
+      "he": "such (partitive plural)"
+     },
+     {
+      "w": "fyysisiä",
+      "p": "",
+      "base": "fyysinen",
+      "he": "physical (partitive plural)"
+     },
+     {
+      "w": "kalentereita",
+      "p": ".",
+      "base": "kalenteri",
+      "he": "calendar (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 308.68,
+    "end": 318.72,
+    "fi": "Tänne aina kirjoitan, miten mulla on teitä ja mitä videoita haluan kuvata ja mikä päivä julkaisen mitäkin.",
+    "he": "Here I always write how I have you guys and what videos I want to film and what day I'll publish what.",
+    "std": "Tänne aina kirjoitan, miten minulla on teitä ja mitä videoita haluan kuvata ja mikä päivä julkaisen mitäkin.",
+    "words": [
+     {
+      "w": "Tänne",
+      "p": "",
+      "base": "tänne",
+      "he": "here"
+     },
+     {
+      "w": "aina",
+      "p": "",
+      "base": "aina",
+      "he": "always"
+     },
+     {
+      "w": "kirjoitan",
+      "p": ",",
+      "base": "kirjoittaa",
+      "he": "I write"
+     },
+     {
+      "w": "miten",
+      "p": "",
+      "base": "miten",
+      "he": "how"
+     },
+     {
+      "w": "mulla",
+      "p": "",
+      "base": "minä",
+      "he": "I have (adessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "teitä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (partitive plural)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive plural)"
+     },
+     {
+      "w": "videoita",
+      "p": "",
+      "base": "video",
+      "he": "video (partitive plural)"
+     },
+     {
+      "w": "haluan",
+      "p": "",
+      "base": "haluta",
+      "he": "I want"
+     },
+     {
+      "w": "kuvata",
+      "p": "",
+      "base": "kuvata",
+      "he": "to film"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "what"
+     },
+     {
+      "w": "päivä",
+      "p": "",
+      "base": "päivä",
+      "he": "day"
+     },
+     {
+      "w": "julkaisen",
+      "p": "",
+      "base": "julkasta",
+      "he": "I publish"
+     },
+     {
+      "w": "mitäkin",
+      "p": ".",
+      "base": "mikä",
+      "he": "what (partitive with -kin)"
+     }
+    ]
+   },
+   {
+    "start": 318.72,
+    "end": 329.52,
+    "fi": "että aina keskiviikkona ja sunnuntaina tosiaan tulee video ja lähtökohtaisesti keskiviikon video on aina englanniksi ja sunnuntain suomeksi",
+    "he": "that a video indeed comes out always on Wednesday and Sunday, and as a rule, Wednesday's video is always in English and Sunday's in Finnish",
+    "std": "että aina keskiviikkona ja sunnuntaina tosiaan tulee video, ja lähtökohtaisesti keskiviikon video on aina englanniksi ja sunnuntain suomeksi",
+    "words": [
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "aina",
+      "p": "",
+      "base": "aina",
+      "he": "always"
+     },
+     {
+      "w": "keskiviikkona",
+      "p": "",
+      "base": "keskiviikko",
+      "he": "on Wednesday (essive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sunnuntaina",
+      "p": "",
+      "base": "sunnuntai",
+      "he": "on Sunday (essive)"
+     },
+     {
+      "w": "tosiaan",
+      "p": "",
+      "base": "tosiaan",
+      "he": "indeed"
+     },
+     {
+      "w": "tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "comes"
+     },
+     {
+      "w": "video",
+      "p": "",
+      "base": "video",
+      "he": "video"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "lähtökohtaisesti",
+      "p": "",
+      "base": "lähtökohtaisesti",
+      "he": "basically / as a rule"
+     },
+     {
+      "w": "keskiviikon",
+      "p": "",
+      "base": "keskiviikko",
+      "he": "Wednesday's (genitive)"
+     },
+     {
+      "w": "video",
+      "p": "",
+      "base": "video",
+      "he": "video"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "aina",
+      "p": "",
+      "base": "aina",
+      "he": "always"
+     },
+     {
+      "w": "englanniksi",
+      "p": "",
+      "base": "englanti",
+      "he": "in English (essive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sunnuntain",
+      "p": "",
+      "base": "sunnuntai",
+      "he": "Sunday's (genitive)"
+     },
+     {
+      "w": "suomeksi",
+      "p": "",
+      "base": "suomi",
+      "he": "in Finnish (essive)"
+     }
+    ]
+   },
+   {
+    "start": 329.52,
+    "end": 332.68,
+    "fi": "jos oot uusi täällä, niin",
+    "he": "if you're new here, then",
+    "std": "jos olet uusi täällä, niin",
+    "words": [
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "oot",
+      "p": "",
+      "base": "olla",
+      "he": "you are (colloquial)"
+     },
+     {
+      "w": "uusi",
+      "p": "",
+      "base": "uusi",
+      "he": "new"
+     },
+     {
+      "w": "täällä",
+      "p": ",",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "then"
+     }
+    ]
+   },
+   {
+    "start": 335.58,
+    "end": 339.32,
+    "fi": "mutta ihan tällanen perus fyysinen kalenteri",
+    "he": "but just this kind of basic physical calendar",
+    "std": "mutta ihan tällainen perus fyysinen kalenteri",
+    "words": [
+     {
+      "w": "mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "quite / just"
+     },
+     {
+      "w": "tällanen",
+      "p": "",
+      "base": "tällainen",
+      "he": "this kind of (colloquial spelling)"
+     },
+     {
+      "w": "perus",
+      "p": "",
+      "base": "perus",
+      "he": "basic"
+     },
+     {
+      "w": "fyysinen",
+      "p": "",
+      "base": "fyysinen",
+      "he": "physical"
+     },
+     {
+      "w": "kalenteri",
+      "p": "",
+      "base": "kalenteri",
+      "he": "calendar"
+     }
+    ]
+   },
+   {
+    "start": 340.48,
+    "end": 345.02,
+    "fi": "mä rakastan tällasen, tää on tämmönen pieni akkatoimi",
+    "he": "I love this kind of, this is this kind of little old lady chore",
+    "std": "minä rakastan tällaista, tämä on tällainen pieni akkatouhu",
+    "words": [
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "rakastan",
+      "p": "",
+      "base": "rakastaa",
+      "he": "love"
+     },
+     {
+      "w": "tällasen",
+      "p": ",",
+      "base": "tällainen",
+      "he": "this kind of (partitive colloquial)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tämmönen",
+      "p": "",
+      "base": "tämmöinen",
+      "he": "this kind of (colloquial)"
+     },
+     {
+      "w": "pieni",
+      "p": "",
+      "base": "pieni",
+      "he": "little"
+     },
+     {
+      "w": "akkatoimi",
+      "p": "",
+      "base": "akkatoimi",
+      "he": "old lady chore (colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 347.56,
+    "end": 370.36,
+    "fi": "Sitten mä sain tälläsiä, onks nää sit sytkäreitä, sytkäreitä, koska tarkastan kynttileitä, kynttileitä, tuollaki on kynttilä, kynttilä, kynttilä, missä se menee, mä en osaa jotenki hahmottaa tälleen, tuolla on kynttilä",
+    "he": "Then I got these, are these lighters then, lighters, because I check candles, candles, there's also a candle, candle, candle, where does it go, I somehow can't figure it out like this, there's a candle",
+    "std": "Sitten minä sain tällaisia, onko nämä sitten sytkäreitä, sytkäreitä, koska tarkastan kynttilöitä, kynttilöitä, tuollakin on kynttilä, kynttilä, kynttilä, missä se menee, minä en osaa jotenkin hahmottaa tälleen, tuolla on kynttilä",
+    "words": [
+     {
+      "w": "Sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "sain",
+      "p": "",
+      "base": "saada",
+      "he": "got"
+     },
+     {
+      "w": "tälläsiä",
+      "p": ",",
+      "base": "tällainen",
+      "he": "these kind of (partitive plural colloquial)"
+     },
+     {
+      "w": "onks",
+      "p": "",
+      "base": "olla",
+      "he": "are (with question suffix)"
+     },
+     {
+      "w": "nää",
+      "p": "",
+      "base": "tämä",
+      "he": "these (colloquial)"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "sytkäreitä",
+      "p": ",",
+      "base": "sytkäri",
+      "he": "lighters (partitive plural colloquial)"
+     },
+     {
+      "w": "sytkäreitä",
+      "p": ",",
+      "base": "sytkäri",
+      "he": "lighters (partitive plural colloquial)"
+     },
+     {
+      "w": "koska",
+      "p": "",
+      "base": "koska",
+      "he": "because"
+     },
+     {
+      "w": "tarkastan",
+      "p": "",
+      "base": "tarkastaa",
+      "he": "I check"
+     },
+     {
+      "w": "kynttileitä",
+      "p": ",",
+      "base": "kynttilä",
+      "he": "candles (partitive plural error/colloquial)"
+     },
+     {
+      "w": "kynttileitä",
+      "p": ",",
+      "base": "kynttilä",
+      "he": "candles (partitive plural error/colloquial)"
+     },
+     {
+      "w": "tuollaki",
+      "p": "",
+      "base": "tuolla",
+      "he": "over there (with -kin)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "kynttilä",
+      "p": ",",
+      "base": "kynttilä",
+      "he": "candle"
+     },
+     {
+      "w": "kynttilä",
+      "p": ",",
+      "base": "kynttilä",
+      "he": "candle"
+     },
+     {
+      "w": "kynttilä",
+      "p": ",",
+      "base": "kynttilä",
+      "he": "candle"
+     },
+     {
+      "w": "missä",
+      "p": "",
+      "base": "missä",
+      "he": "where"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "menee",
+      "p": ",",
+      "base": "mennä",
+      "he": "goes"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "don't"
+     },
+     {
+      "w": "osaa",
+      "p": "",
+      "base": "osata",
+      "he": "know how"
+     },
+     {
+      "w": "jotenki",
+      "p": "",
+      "base": "jotenkin",
+      "he": "somehow (colloquial)"
+     },
+     {
+      "w": "hahmottaa",
+      "p": "",
+      "base": "hahmottaa",
+      "he": "to figure out"
+     },
+     {
+      "w": "tälleen",
+      "p": ",",
+      "base": "tälleen",
+      "he": "like this (colloquial)"
+     },
+     {
+      "w": "tuolla",
+      "p": "",
+      "base": "tuolla",
+      "he": "over there"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "kynttilä",
+      "p": "",
+      "base": "kynttilä",
+      "he": "candle"
+     }
+    ]
+   },
+   {
+    "start": 370.36,
+    "end": 374.42,
+    "fi": "toi on hove tämmöstä ja toi tuoksuu ihan super hyvältä se nimi on silk",
+    "he": "that's hove like this and that smells super good its name is silk",
+    "std": "tuo on hove tällaista ja tuo tuoksuu ihan super hyvältä, sen nimi on silk",
+    "words": [
+     {
+      "w": "toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial toi)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "hove",
+      "p": "",
+      "base": "hove",
+      "he": "hove"
+     },
+     {
+      "w": "tämmöstä",
+      "p": "",
+      "base": "tällainen",
+      "he": "this kind of (partitive colloquial)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial toi)"
+     },
+     {
+      "w": "tuoksuu",
+      "p": "",
+      "base": "tuoksuu",
+      "he": "smells"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "quite / super"
+     },
+     {
+      "w": "super",
+      "p": "",
+      "base": "super",
+      "he": "super"
+     },
+     {
+      "w": "hyvältä",
+      "p": "",
+      "base": "hyvä",
+      "he": "good (ablative)"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "its (genitive)"
+     },
+     {
+      "w": "nimi",
+      "p": "",
+      "base": "nimi",
+      "he": "name"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "silk",
+      "p": "",
+      "base": "silk",
+      "he": "silk"
+     }
+    ]
+   },
+   {
+    "start": 375.72,
+    "end": 376.52,
+    "fi": "silk",
+    "he": "silk",
+    "std": "silk",
+    "words": [
+     {
+      "w": "silk",
+      "p": "",
+      "base": "silk",
+      "he": "silk"
+     }
+    ]
+   },
+   {
+    "start": 378.76,
+    "end": 379.56,
+    "fi": "tämmöset",
+    "he": "these kinds of",
+    "std": "tällaiset",
+    "words": [
+     {
+      "w": "tämmöset",
+      "p": "",
+      "base": "tällainen",
+      "he": "these kind of (colloquial plural)"
+     }
+    ]
+   },
+   {
+    "start": 380.7,
+    "end": 386.7,
+    "fi": "onks tää sytkärit lighter, utility lighter monikäyttöinen sytyti",
+    "he": "are these lighters lighter, utility lighter multipurpose lighter",
+    "std": "onko nämä sytkärit lighter, utility lighter monikäyttöinen sytytin",
+    "words": [
+     {
+      "w": "onks",
+      "p": "",
+      "base": "olla",
+      "he": "are (with question suffix)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "these (colloquial)"
+     },
+     {
+      "w": "sytkärit",
+      "p": "",
+      "base": "sytkäri",
+      "he": "lighters (colloquial plural)"
+     },
+     {
+      "w": "lighter",
+      "p": ",",
+      "base": "lighter",
+      "he": "lighter"
+     },
+     {
+      "w": "utility",
+      "p": "",
+      "base": "utility",
+      "he": "utility"
+     },
+     {
+      "w": "lighter",
+      "p": "",
+      "base": "lighter",
+      "he": "lighter"
+     },
+     {
+      "w": "monikäyttöinen",
+      "p": "",
+      "base": "monikäyttöinen",
+      "he": "multipurpose"
+     },
+     {
+      "w": "sytyti",
+      "p": "",
+      "base": "sytytin",
+      "he": "lighter"
+     }
+    ]
+   },
+   {
+    "start": 387.9,
+    "end": 390.44,
+    "fi": "ei ole uudelleen täytettävä luki tuolla",
+    "he": "not refillable it read over there",
+    "std": "ei ole uudelleentäytettävä luki tuolla",
+    "words": [
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "is not"
+     },
+     {
+      "w": "ole",
+      "p": "",
+      "base": "olla",
+      "he": "refillable"
+     },
+     {
+      "w": "uudelleen",
+      "p": "",
+      "base": "uudelleen",
+      "he": "again"
+     },
+     {
+      "w": "täytettävä",
+      "p": "",
+      "base": "täytettävä",
+      "he": "fillable"
+     },
+     {
+      "w": "luki",
+      "p": "",
+      "base": "lukea",
+      "he": "it read"
+     },
+     {
+      "w": "tuolla",
+      "p": "",
+      "base": "tuolla",
+      "he": "over there"
+     }
+    ]
+   },
+   {
+    "start": 391.76,
+    "end": 392.56,
+    "fi": "tällaiset",
+    "he": "these kinds of",
+    "std": "tällaiset",
+    "words": [
+     {
+      "w": "tällaiset",
+      "p": "",
+      "base": "tällainen",
+      "he": "these kind of (plural)"
+     }
+    ]
+   },
+   {
+    "start": 394.04,
+    "end": 395.64,
+    "fi": "sitten tietenkin",
+    "he": "then of course",
+    "std": "sitten tietenkin",
+    "words": [
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "tietenkin",
+      "p": "",
+      "base": "tietenkin",
+      "he": "of course"
+     }
+    ]
+   },
+   {
+    "start": 397.7,
+    "end": 398.5,
+    "fi": "kynttilä",
+    "he": "candle",
+    "std": "kynttilä",
+    "words": [
+     {
+      "w": "kynttilä",
+      "p": "",
+      "base": "kynttilä",
+      "he": "candle"
+     }
+    ]
+   },
+   {
+    "start": 400.86,
+    "end": 410.18,
+    "fi": "Malja, malja, malja merkin Mulla on siis entuudestaan Tän saman merkin Tai mun mielestä sama tuoksu Mutta ne on niin yhä tuoksuiset",
+    "he": "A candle, a candle, a candle of this brand. I have these from before, of this same brand. Or in my opinion the same scent, but they are still so fragrant.",
+    "std": "Malja, malja, malja merkin. Mulla on siis entuudestaan tän saman merkin tai mun mielestä sama tuoksu, mutta ne on niin yhä tuoksuiset",
+    "words": [
+     {
+      "w": "Malja",
+      "p": ",",
+      "base": "malja",
+      "he": "candle (colloquial for kynttilä)"
+     },
+     {
+      "w": "malja",
+      "p": ",",
+      "base": "malja",
+      "he": "candle (colloquial)"
+     },
+     {
+      "w": "malja",
+      "p": "",
+      "base": "malja",
+      "he": "candle (colloquial)"
+     },
+     {
+      "w": "merkin",
+      "p": "",
+      "base": "merkki",
+      "he": "of the brand (genitive)"
+     },
+     {
+      "w": "Mulla",
+      "p": "",
+      "base": "minä",
+      "he": "I have (colloquial mulla on)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "have (is)"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "so / I mean"
+     },
+     {
+      "w": "entuudestaan",
+      "p": "",
+      "base": "entuudestaan",
+      "he": "from before"
+     },
+     {
+      "w": "Tän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tän)"
+     },
+     {
+      "w": "saman",
+      "p": "",
+      "base": "sama",
+      "he": "same (genitive)"
+     },
+     {
+      "w": "merkin",
+      "p": "",
+      "base": "merkki",
+      "he": "brand (genitive)"
+     },
+     {
+      "w": "Tai",
+      "p": "",
+      "base": "tai",
+      "he": "or"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial mun)"
+     },
+     {
+      "w": "mielestä",
+      "p": "",
+      "base": "mieli",
+      "he": "in my opinion (inessive)"
+     },
+     {
+      "w": "sama",
+      "p": "",
+      "base": "sama",
+      "he": "same"
+     },
+     {
+      "w": "tuoksu",
+      "p": "",
+      "base": "tuoksu",
+      "he": "scent"
+     },
+     {
+      "w": "Mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "se",
+      "he": "they (colloquial ne)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "are (colloquial on)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "yhä",
+      "p": "",
+      "base": "yhä",
+      "he": "still"
+     },
+     {
+      "w": "tuoksuiset",
+      "p": "",
+      "base": "tuoksuinen",
+      "he": "fragrant (plural)"
+     }
+    ]
+   },
+   {
+    "start": 410.18,
+    "end": 414.22,
+    "fi": "Että mä en oikea annu polttaa niitä Ja ne on ollut mulla siis vuosia",
+    "he": "That I don't really want to burn them. And they have been with me for years, I mean.",
+    "std": "Että mä en oikein raaski polttaa niitä, ja ne on ollut mulla siis vuosia.",
+    "words": [
+     {
+      "w": "Että",
+      "p": "",
+      "base": "Että",
+      "he": ""
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "mä",
+      "he": ""
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "en",
+      "he": ""
+     },
+     {
+      "w": "oikea",
+      "p": "",
+      "base": "oikea",
+      "he": ""
+     },
+     {
+      "w": "annu",
+      "p": "",
+      "base": "annu",
+      "he": ""
+     },
+     {
+      "w": "polttaa",
+      "p": "",
+      "base": "polttaa",
+      "he": ""
+     },
+     {
+      "w": "niitä",
+      "p": "",
+      "base": "niitä",
+      "he": ""
+     },
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "Ja",
+      "he": ""
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "ne",
+      "he": ""
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "on",
+      "he": ""
+     },
+     {
+      "w": "ollut",
+      "p": "",
+      "base": "ollut",
+      "he": ""
+     },
+     {
+      "w": "mulla",
+      "p": "",
+      "base": "mulla",
+      "he": ""
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": ""
+     },
+     {
+      "w": "vuosia",
+      "p": "",
+      "base": "vuosia",
+      "he": ""
+     }
+    ]
+   },
+   {
+    "start": 415.46,
+    "end": 424.34,
+    "fi": "Mutta ne tuoksuu ihan silleen Että ne vaan on siinä yöpöydällä Niin mä ajattelin Että mä voin sit laittaa tain vaikka mun",
+    "he": "But they smell like this, like they are just there on the bedside table. So I thought that I can then put them or even my...",
+    "std": "Mutta ne tuoksuu ihan silleen, että ne vaan on siinä yöpöydällä. Niin mä ajattelin, että mä voin sit laittaa tai vaikka mun",
+    "words": [
+     {
+      "w": "Mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "se",
+      "he": "they (colloquial ne)"
+     },
+     {
+      "w": "tuoksuu",
+      "p": "",
+      "base": "tuoksua",
+      "he": "smell"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "quite / just"
+     },
+     {
+      "w": "silleen",
+      "p": "",
+      "base": "silleen",
+      "he": "like that"
+     },
+     {
+      "w": "Että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "se",
+      "he": "they (colloquial ne)"
+     },
+     {
+      "w": "vaan",
+      "p": "",
+      "base": "vaan",
+      "he": "just"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "are (colloquial on)"
+     },
+     {
+      "w": "siinä",
+      "p": "",
+      "base": "se",
+      "he": "there (inessive siinä)"
+     },
+     {
+      "w": "yöpöydällä",
+      "p": "",
+      "base": "yöpöytä",
+      "he": "on the bedside table (adessive)"
+     },
+     {
+      "w": "Niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "ajattelin",
+      "p": "",
+      "base": "ajatella",
+      "he": "thought (past 1st p.sg.)"
+     },
+     {
+      "w": "Että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "voin",
+      "p": "",
+      "base": "voida",
+      "he": "can"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then (colloquial sit)"
+     },
+     {
+      "w": "laittaa",
+      "p": "",
+      "base": "laittaa",
+      "he": "to put"
+     },
+     {
+      "w": "tain",
+      "p": "",
+      "base": "tai",
+      "he": "or (colloquial tain)"
+     },
+     {
+      "w": "vaikka",
+      "p": "",
+      "base": "vaikka",
+      "he": "even / for example"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial mun)"
+     }
+    ]
+   },
+   {
+    "start": 424.92,
+    "end": 429.8,
+    "fi": "Vähän niin kun ASMR Työhuoneeseen Mennään sitten sinne meidän uuteen kotiin.",
+    "he": "A little bit like ASMR into the studio room. Let's go then there to our new home.",
+    "std": "Vähän niin kuin ASMR työhuoneeseen. Mennään sitten sinne meidän uuteen kotiin.",
+    "words": [
+     {
+      "w": "Vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a little"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kuin",
+      "he": "as"
+     },
+     {
+      "w": "ASMR",
+      "p": "",
+      "base": "ASMR",
+      "he": "ASMR"
+     },
+     {
+      "w": "Työhuoneeseen",
+      "p": "",
+      "base": "työhuone",
+      "he": "into the study / office (illative)"
+     },
+     {
+      "w": "Mennään",
+      "p": "",
+      "base": "mennä",
+      "he": "let's go (passive)"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "sinne",
+      "p": "",
+      "base": "sinne",
+      "he": "there"
+     },
+     {
+      "w": "meidän",
+      "p": "",
+      "base": "minä",
+      "he": "our (genitive meidän)"
+     },
+     {
+      "w": "uuteen",
+      "p": "",
+      "base": "uusi",
+      "he": "new (illative)"
+     },
+     {
+      "w": "kotiin",
+      "p": ".",
+      "base": "koti",
+      "he": "to home (illative)"
+     }
+    ]
+   },
+   {
+    "start": 433.18,
+    "end": 437.48,
+    "fi": "Mutta nää on vissiin vähän silleen arvokkaampia kynttilöitä.",
+    "he": "But these are presumably a bit like more expensive candles.",
+    "std": "Mutta nää on vissiin vähän silleen arvokkaampia kynttilöitä.",
+    "words": [
+     {
+      "w": "Mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "nää",
+      "p": "",
+      "base": "tämä",
+      "he": "these (colloquial nää)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "are (colloquial on)"
+     },
+     {
+      "w": "vissiin",
+      "p": "",
+      "base": "vissiin",
+      "he": "presumably / I guess"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a bit"
+     },
+     {
+      "w": "silleen",
+      "p": "",
+      "base": "silleen",
+      "he": "like that"
+     },
+     {
+      "w": "arvokkaampia",
+      "p": "",
+      "base": "arvokas",
+      "he": "more expensive (partitive plural)"
+     },
+     {
+      "w": "kynttilöitä",
+      "p": ".",
+      "base": "kynttilä",
+      "he": "candles (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 438.74,
+    "end": 443.02,
+    "fi": "Senkään takia en oo viittinyt poltta, mut siis tää tuoksuu niin uskomattoman hyvältä.",
+    "he": "For that reason too I haven't bothered to burn them, but I mean this smells so unbelievably good.",
+    "std": "Senkään takia en oo viitsinyt polttaa, mut siis tää tuoksuu niin uskomattoman hyvältä.",
+    "words": [
+     {
+      "w": "Senkään",
+      "p": "",
+      "base": "se",
+      "he": "for that (genitive + -kään takia)"
+     },
+     {
+      "w": "takia",
+      "p": "",
+      "base": "takia",
+      "he": "because of"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "haven't (negative + oo)"
+     },
+     {
+      "w": "oo",
+      "p": "",
+      "base": "olla",
+      "he": "have (coll. oo)"
+     },
+     {
+      "w": "viittinyt",
+      "p": "",
+      "base": "viitsiä",
+      "he": "bothered (past participle viittinyt)"
+     },
+     {
+      "w": "poltta",
+      "p": ",",
+      "base": "polttaa",
+      "he": "to burn"
+     },
+     {
+      "w": "mut",
+      "p": "",
+      "base": "mutta",
+      "he": "but (colloquial mut)"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "I mean"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "tuoksuu",
+      "p": "",
+      "base": "tuoksua",
+      "he": "smells"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "uskomattoman",
+      "p": "",
+      "base": "uskomaton",
+      "he": "unbelievably (genitive/adverbial)"
+     },
+     {
+      "w": "hyvältä",
+      "p": ".",
+      "base": "hyvä",
+      "he": "good (ablative hyvältä)"
+     }
+    ]
+   },
+   {
+    "start": 444.66,
+    "end": 447.3,
+    "fi": "Eli tää on Amalia Moments.",
+    "he": "So this is Amalia Moments.",
+    "std": "Eli tää on Amalia Moments.",
+    "words": [
+     {
+      "w": "Eli",
+      "p": "",
+      "base": "eli",
+      "he": "so / meaning"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (colloquial on)"
+     },
+     {
+      "w": "Amalia",
+      "p": "",
+      "base": "Amalia",
+      "he": "Amalia"
+     },
+     {
+      "w": "Moments",
+      "p": ".",
+      "base": "Moments",
+      "he": "Moments"
+     }
+    ]
+   },
+   {
+    "start": 452.56,
+    "end": 456.8,
+    "fi": "Mä toivon että sä voisit tästä niinku tuoksuttaa.",
+    "he": "I hope that you could like smell this.",
+    "std": "Mä toivon, että sä voisit tästä niinku tuoksuttaa.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "toivon",
+      "p": "",
+      "base": "toivoa",
+      "he": "hope"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial sä)"
+     },
+     {
+      "w": "voisit",
+      "p": "",
+      "base": "voida",
+      "he": "could (conditional voisit)"
+     },
+     {
+      "w": "tästä",
+      "p": "",
+      "base": "tämä",
+      "he": "from this (elative tästä)"
+     },
+     {
+      "w": "niinku",
+      "p": "",
+      "base": "niin kuin",
+      "he": "like (colloquial niinku)"
+     },
+     {
+      "w": "tuoksuttaa",
+      "p": ".",
+      "base": "tuoksuttaa",
+      "he": "scent / smell"
+     }
+    ]
+   },
+   {
+    "start": 459.02,
+    "end": 467.78,
+    "fi": "kas tää on niin hyvä? Tää on vähän niinku koten mut tää on niinku... mä en osaa kuvailla tää on vaan ihan superhoituoksu",
+    "he": "[unclear transcription] like is this so good? This is a bit like... but this is like... I can't describe it, this is just an absolute super good scent",
+    "std": "Kas, tää on niin hyvä? Tää on vähän niinku... mutta tää on niinku... mä en osaa kuvailla, tää on vaan ihan superhyvä tuoksu.",
+    "words": [
+     {
+      "w": "kas",
+      "p": "",
+      "base": "kas",
+      "he": "oh / look"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (colloquial on)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "hyvä",
+      "p": "?",
+      "base": "hyvä",
+      "he": "good"
+     },
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (colloquial on)"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a little"
+     },
+     {
+      "w": "niinku",
+      "p": "",
+      "base": "niin kuin",
+      "he": "like (colloquial niinku)"
+     },
+     {
+      "w": "koten",
+      "p": "",
+      "base": "kohta",
+      "he": "garbled/koten"
+     },
+     {
+      "w": "mut",
+      "p": "",
+      "base": "mutta",
+      "he": "but (colloquial mut)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (colloquial on)"
+     },
+     {
+      "w": "niinku",
+      "p": "...",
+      "base": "niin kuin",
+      "he": "like (colloquial niinku)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "don't (negative en)"
+     },
+     {
+      "w": "osaa",
+      "p": "",
+      "base": "osata",
+      "he": "know how to"
+     },
+     {
+      "w": "kuvailla",
+      "p": "",
+      "base": "kuvailla",
+      "he": "describe"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (colloquial on)"
+     },
+     {
+      "w": "vaan",
+      "p": "",
+      "base": "vaan",
+      "he": "just"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "quite / absolute"
+     },
+     {
+      "w": "superhoituoksu",
+      "p": "",
+      "base": "superhoituoksu",
+      "he": "super good scent (garbled asr)"
+     }
+    ]
+   },
+   {
+    "start": 469.88,
+    "end": 472.82,
+    "fi": "jos ois tän tuoksunen ajuvesi",
+    "he": "if there was a perfume with this scent",
+    "std": "jos ois tän tuoksunen hajuvesi",
+    "words": [
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "ois",
+      "p": "",
+      "base": "olla",
+      "he": "there were (conditional ois)"
+     },
+     {
+      "w": "tän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tän)"
+     },
+     {
+      "w": "tuoksunen",
+      "p": "",
+      "base": "tuoksuinen",
+      "he": "scented (colloquial tuoksunen)"
+     },
+     {
+      "w": "ajuvesi",
+      "p": "",
+      "base": "hajuvesi",
+      "he": "perfume (colloquial ajuvesi)"
+     }
+    ]
+   },
+   {
+    "start": 475.94,
+    "end": 483.12,
+    "fi": "niin ostaisin tästä on olemassa myös semmosii diffuusereita niinku huonetuoksuja, niin sellanenkin ois varmaan ihan",
+    "he": "then I would buy it. There are also some diffusers like room scents available, so such a one would probably be quite",
+    "std": "niin ostaisin. Tästä on olemassa myös semmosia diffuusereita niinku huonetuoksuja, niin sellainenkin ois varmaan ihan",
+    "words": [
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "then"
+     },
+     {
+      "w": "ostaisin",
+      "p": "",
+      "base": "ostaa",
+      "he": "would buy (conditional ostaisin)"
+     },
+     {
+      "w": "tästä",
+      "p": "",
+      "base": "tämä",
+      "he": "of this (elative tästä)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "olemassa",
+      "p": "",
+      "base": "olemassa",
+      "he": "existing"
+     },
+     {
+      "w": "myös",
+      "p": "",
+      "base": "myös",
+      "he": "also"
+     },
+     {
+      "w": "semmosii",
+      "p": "",
+      "base": "semmoinen",
+      "he": "such (partitive plural semmosii)"
+     },
+     {
+      "w": "diffuusereita",
+      "p": "",
+      "base": "diffuusori",
+      "he": "diffusers (partitive plural diffuusereita)"
+     },
+     {
+      "w": "niinku",
+      "p": "",
+      "base": "niin kuin",
+      "he": "like (colloquial niinku)"
+     },
+     {
+      "w": "huonetuoksuja",
+      "p": ",",
+      "base": "huonetuoksu",
+      "he": "room scents (partitive plural)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "sellanenkin",
+      "p": "",
+      "base": "sellainen",
+      "he": "such a one too (sellainenkin)"
+     },
+     {
+      "w": "ois",
+      "p": "",
+      "base": "olla",
+      "he": "would be (conditional ois)"
+     },
+     {
+      "w": "varmaan",
+      "p": "",
+      "base": "varmaan",
+      "he": "probably"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "quite"
+     }
+    ]
+   },
+   {
+    "start": 484.34,
+    "end": 506.92,
+    "fi": "Sitten mä olin nähnyt Instagramissa tai somessa tästä shatavarista, että tämä voi auttaa menkkojen kanssa, koska mulla on tosi kivuliaat menkat ja sille auttaa tasapainottaa muutenkin ja tukea jotenkin hormonitoimintaa sellaista.",
+    "he": "Then I had seen on Instagram or social media about this shatavari, that this can help with periods, because I have really painful periods and it helps to balance anyway and support hormone function somehow like that.",
+    "std": "Sitten mä olin nähnyt Instagramissa tai somessa tästä shatavarista, että tämä voi auttaa menkkojen kanssa, koska mulla on tosi kivuliaat menkat, ja sille auttaa tasapainottaa muutenkin ja tukea jotenkin hormonitoimintaa sellaista.",
+    "words": [
+     {
+      "w": "Sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "olin",
+      "p": "",
+      "base": "olla",
+      "he": "had (olin)"
+     },
+     {
+      "w": "nähnyt",
+      "p": "",
+      "base": "nähdä",
+      "he": "seen (nähnyt)"
+     },
+     {
+      "w": "Instagramissa",
+      "p": "",
+      "base": "Instagram",
+      "he": "on Instagram (inessive)"
+     },
+     {
+      "w": "tai",
+      "p": "",
+      "base": "tai",
+      "he": "or"
+     },
+     {
+      "w": "somessa",
+      "p": "",
+      "base": "some",
+      "he": "on social media (inessive somessa)"
+     },
+     {
+      "w": "tästä",
+      "p": "",
+      "base": "tämä",
+      "he": "about this (elative tästä)"
+     },
+     {
+      "w": "shatavarista",
+      "p": ",",
+      "base": "shatavari",
+      "he": "shatavari (elative shatavarista)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "tämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "voi",
+      "p": "",
+      "base": "voida",
+      "he": "can"
+     },
+     {
+      "w": "auttaa",
+      "p": "",
+      "base": "auttaa",
+      "he": "help"
+     },
+     {
+      "w": "menkkojen",
+      "p": "",
+      "base": "menkat",
+      "he": "periods (genitive plural menkkojen)"
+     },
+     {
+      "w": "kanssa",
+      "p": ",",
+      "base": "kanssa",
+      "he": "with"
+     },
+     {
+      "w": "koska",
+      "p": "",
+      "base": "koska",
+      "he": "because"
+     },
+     {
+      "w": "mulla",
+      "p": "",
+      "base": "minä",
+      "he": "I have (adessive mulla on)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "kivuliaat",
+      "p": "",
+      "base": "kivulias",
+      "he": "painful (plural)"
+     },
+     {
+      "w": "menkat",
+      "p": "",
+      "base": "menkat",
+      "he": "periods"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sille",
+      "p": "",
+      "base": "se",
+      "he": "it (colloquial sille)"
+     },
+     {
+      "w": "auttaa",
+      "p": "",
+      "base": "auttaa",
+      "he": "helps"
+     },
+     {
+      "w": "tasapainottaa",
+      "p": "",
+      "base": "tasapainottaa",
+      "he": "to balance"
+     },
+     {
+      "w": "muutenkin",
+      "p": "",
+      "base": "muutenkin",
+      "he": "anyway"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "tukea",
+      "p": "",
+      "base": "tukea",
+      "he": "to support"
+     },
+     {
+      "w": "jotenkin",
+      "p": "",
+      "base": "jotenkin",
+      "he": "somehow"
+     },
+     {
+      "w": "hormonitoimintaa",
+      "p": "",
+      "base": "hormonitoiminta",
+      "he": "hormone function (partitive)"
+     },
+     {
+      "w": "sellaista",
+      "p": ".",
+      "base": "sellainen",
+      "he": "such (partitive sellaista)"
+     }
+    ]
+   },
+   {
+    "start": 506.92,
+    "end": 512.8,
+    "fi": "Niin mä aattelin, että mä kokeilen tätä nyt ja voin vaikka raportoida, että miten tää toimii.",
+    "he": "So I thought that I'll try this now and can report for example how this works.",
+    "std": "Niin mä aattelin, että mä kokeilen tätä nyt ja voin vaikka raportoida, että miten tää toimii.",
+    "words": [
+     {
+      "w": "Niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "aattelin",
+      "p": ",",
+      "base": "ajatella",
+      "he": "thought (colloquial aattelin)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mä)"
+     },
+     {
+      "w": "kokeilen",
+      "p": "",
+      "base": "kokeilla",
+      "he": "try"
+     },
+     {
+      "w": "tätä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (partitive tätä)"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "voin",
+      "p": "",
+      "base": "voida",
+      "he": "can"
+     },
+     {
+      "w": "vaikka",
+      "p": "",
+      "base": "vaikka",
+      "he": "for example"
+     },
+     {
+      "w": "raportoida",
+      "p": ",",
+      "base": "raportoida",
+      "he": "to report"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "miten",
+      "p": "",
+      "base": "miten",
+      "he": "how"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "toimii",
+      "p": ".",
+      "base": "toimia",
+      "he": "works"
+     }
+    ]
+   },
+   {
+    "start": 513.62,
+    "end": 517.92,
+    "fi": "Täällä lukee, että sanoisa tavari tarkoittaa suomeksi laittamista.",
+    "he": "[unclear transcription] It says here that the word tavari means putting in Finnish.",
+    "std": "[unclear transcription] Täällä lukee, että sana shatavari tarkoittaa suomeksi laittamista.",
+    "words": [
+     {
+      "w": "Täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "lukee",
+      "p": ",",
+      "base": "lukea",
+      "he": "says"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "sanoisa",
+      "p": "",
+      "base": "sanoisa",
+      "he": "word (unclear ASR)"
+     },
+     {
+      "w": "tavari",
+      "p": "",
+      "base": "tavari",
+      "he": "tavari (unclear ASR)"
+     },
+     {
+      "w": "tarkoittaa",
+      "p": "",
+      "base": "tarkoittaa",
+      "he": "means"
+     },
+     {
+      "w": "suomeksi",
+      "p": "",
+      "base": "suomi",
+      "he": "in Finnish (essive)"
+     },
+     {
+      "w": "laittamista",
+      "p": ".",
+      "base": "laittaa",
+      "he": "putting (noun form laittamista)"
+     }
+    ]
+   },
+   {
+    "start": 518.12,
+    "end": 521.42,
+    "fi": "Sitä tavaria on vuosittain aiheutettu intialaisissa aiheissa.",
+    "he": "[unclear transcription] That stuff has been caused annually in Indian topics.",
+    "std": "[unclear transcription] Sitä tavaraa on vuosittain käytetty intialaisessa lääkinnässä.",
+    "words": [
+     {
+      "w": "Sitä",
+      "p": "",
+      "base": "se",
+      "he": "that (partitive sitä)"
+     },
+     {
+      "w": "tavaria",
+      "p": "",
+      "base": "tavara",
+      "he": "stuff (partitive tavaria)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has been"
+     },
+     {
+      "w": "vuosittain",
+      "p": "",
+      "base": "vuosittain",
+      "he": "annually"
+     },
+     {
+      "w": "aiheutettu",
+      "p": "",
+      "base": "aiheuttaa",
+      "he": "caused (aiheutettu)"
+     },
+     {
+      "w": "intialaisissa",
+      "p": "",
+      "base": "intialainen",
+      "he": "Indian (inessive plural)"
+     },
+     {
+      "w": "aiheissa",
+      "p": ".",
+      "base": "aihe",
+      "he": "topics (inessive plural aiheissa)"
+     }
+    ]
+   },
+   {
+    "start": 521.58,
+    "end": 526.5,
+    "fi": "Aiheutetaan perinteistä tekijänäisellisen elinvoiman ilmastopainon tukemiseen.",
+    "he": "[unclear transcription] Traditional female vitality climate weight support is caused.",
+    "std": "[unclear transcription] Käytetään perinteisesti naisellisen elinvoiman ja hyvinvoinnin tukemiseen.",
+    "words": [
+     {
+      "w": "Aiheutetaan",
+      "p": "",
+      "base": "aiheuttaa",
+      "he": "is caused (passive aiheutetaan)"
+     },
+     {
+      "w": "perinteistä",
+      "p": "",
+      "base": "perinteinen",
+      "he": "traditionally (instructive perinteistä)"
+     },
+     {
+      "w": "tekijänäisellisen",
+      "p": "",
+      "base": "tekijänäisellinen",
+      "he": "female (unclear/garbled word)"
+     },
+     {
+      "w": "elinvoiman",
+      "p": "",
+      "base": "elinvoima",
+      "he": "vitality (genitive)"
+     },
+     {
+      "w": "ilmastopainon",
+      "p": "",
+      "base": "ilmastopaino",
+      "he": "climate weight (unclear/garbled word)"
+     },
+     {
+      "w": "tukemiseen",
+      "p": ".",
+      "base": "tuki",
+      "he": "to support (illative tukemiseen)"
+     }
+    ]
+   },
+   {
+    "start": 526.6,
+    "end": 531.7,
+    "fi": "Tämä on myös modernin tutkimuksen osoittamat SRI-81 tavarin teoreet.",
+    "he": "[unclear transcription] This is also modern research demonstrated SRI-81 tavari theory.",
+    "std": "[unclear transcription] Tämä on myös modernin tutkimuksen osoittama shatavarin teho.",
+    "words": [
+     {
+      "w": "Tämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "myös",
+      "p": "",
+      "base": "myös",
+      "he": "also"
+     },
+     {
+      "w": "modernin",
+      "p": "",
+      "base": "moderni",
+      "he": "modern (genitive)"
+     },
+     {
+      "w": "tutkimuksen",
+      "p": "",
+      "base": "tutkimus",
+      "he": "research (genitive)"
+     },
+     {
+      "w": "osoittamat",
+      "p": "",
+      "base": "osoittaa",
+      "he": "demonstrated (participle osoittamat)"
+     },
+     {
+      "w": "SRI-81",
+      "p": "",
+      "base": "SRI-81",
+      "he": "SRI-81"
+     },
+     {
+      "w": "tavarin",
+      "p": "",
+      "base": "tavari",
+      "he": "tavari (genitive tavarin)"
+     },
+     {
+      "w": "teoreet",
+      "p": ".",
+      "base": "teoreet",
+      "he": "theory (garbled teho/teoriat)"
+     }
+    ]
+   },
+   {
+    "start": 532.26,
+    "end": 535.0,
+    "fi": "Auttaa ylläpitämään hyvää oloa ennen kuukautisia.",
+    "he": "Helps maintain a good feeling before periods.",
+    "std": "Auttaa ylläpitämään hyvää oloa ennen kuukautisia.",
+    "words": [
+     {
+      "w": "Auttaa",
+      "p": "",
+      "base": "auttaa",
+      "he": "helps"
+     },
+     {
+      "w": "ylläpitämään",
+      "p": "",
+      "base": "ylläpitää",
+      "he": "to maintain"
+     },
+     {
+      "w": "hyvää",
+      "p": "",
+      "base": "hyvä",
+      "he": "good (partitive hyvää)"
+     },
+     {
+      "w": "oloa",
+      "p": "",
+      "base": "olo",
+      "he": "feeling (partitive oloa)"
+     },
+     {
+      "w": "ennen",
+      "p": "",
+      "base": "ennen",
+      "he": "before"
+     },
+     {
+      "w": "kuukautisia",
+      "p": ".",
+      "base": "kuukautiset",
+      "he": "periods (partitive plural kuukautisia)"
+     }
+    ]
+   },
+   {
+    "start": 535.0,
+    "end": 540.9,
+    "fi": "ja niiden jälkeen se tavari tukee naisen lisääntymisilmisten terveyttä sekä auttaa ylläpitämään tasapainoa vaihdevuosien aikana",
+    "he": "and after them that tavari supports women's reproductive system health as well as helps maintain balance during menopause",
+    "std": "ja niiden jälkeen se tavari tukee naisen lisääntymiselinten terveyttä sekä auttaa ylläpitämään tasapainoa vaihdevuosien aikana",
+    "words": [
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "niiden",
+      "p": "",
+      "base": "se",
+      "he": "their (genitive plural niiden)"
+     },
+     {
+      "w": "jälkeen",
+      "p": "",
+      "base": "jälkeen",
+      "he": "after"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "tavari",
+      "p": "",
+      "base": "tavari",
+      "he": "tavari"
+     },
+     {
+      "w": "tukee",
+      "p": "",
+      "base": "tukea",
+      "he": "supports"
+     },
+     {
+      "w": "naisen",
+      "p": "",
+      "base": "nainen",
+      "he": "women's (genitive naisen)"
+     },
+     {
+      "w": "lisääntymisilmisten",
+      "p": "",
+      "base": "lisääntymisilmisten",
+      "he": "reproductive (garbled lisääntymiselinten)"
+     },
+     {
+      "w": "terveyttä",
+      "p": "",
+      "base": "terveys",
+      "he": "health (partitive terveyttä)"
+     },
+     {
+      "w": "sekä",
+      "p": "",
+      "base": "sekä",
+      "he": "as well as"
+     },
+     {
+      "w": "auttaa",
+      "p": "",
+      "base": "auttaa",
+      "he": "helps"
+     },
+     {
+      "w": "ylläpitämään",
+      "p": "",
+      "base": "ylläpitää",
+      "he": "to maintain"
+     },
+     {
+      "w": "tasapainoa",
+      "p": "",
+      "base": "tasapaino",
+      "he": "balance (partitive tasapainoa)"
+     },
+     {
+      "w": "vaihdevuosien",
+      "p": "",
+      "base": "vaihdevuodet",
+      "he": "menopause (genitive plural vaihdevuosien)"
+     },
+     {
+      "w": "aikana",
+      "p": "",
+      "base": "aikana",
+      "he": "during"
+     }
+    ]
+   },
+   {
+    "start": 540.9,
+    "end": 546.2,
+    "fi": "ja niiden jälkeen se tavari auttaa lisäämään voimaa ja energisyyttä sekä tukee henkistä toimintaa ja nukahtamista",
+    "he": "and after them that tavari helps increase strength and energy as well as supports mental function and falling asleep",
+    "std": "ja niiden jälkeen se tavari auttaa lisäämään voimaa ja energisyyttä sekä tukee henkistä toimintaa ja nukahtamista",
+    "words": [
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "niiden",
+      "p": "",
+      "base": "se",
+      "he": "their (genitive plural niiden)"
+     },
+     {
+      "w": "jälkeen",
+      "p": "",
+      "base": "jälkeen",
+      "he": "after"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "tavari",
+      "p": "",
+      "base": "tavari",
+      "he": "tavari"
+     },
+     {
+      "w": "auttaa",
+      "p": "",
+      "base": "auttaa",
+      "he": "helps"
+     },
+     {
+      "w": "lisäämään",
+      "p": "",
+      "base": "lisätä",
+      "he": "to increase"
+     },
+     {
+      "w": "voimaa",
+      "p": "",
+      "base": "voima",
+      "he": "strength (partitive voimaa)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "energisyyttä",
+      "p": "",
+      "base": "energinen",
+      "he": "energy (partitive energisyyttä)"
+     },
+     {
+      "w": "sekä",
+      "p": "",
+      "base": "sekä",
+      "he": "as well as"
+     },
+     {
+      "w": "tukee",
+      "p": "",
+      "base": "tukea",
+      "he": "supports"
+     },
+     {
+      "w": "henkistä",
+      "p": "",
+      "base": "henkinen",
+      "he": "mental (partitive henkistä)"
+     },
+     {
+      "w": "toimintaa",
+      "p": "",
+      "base": "toiminta",
+      "he": "function (partitive toimintaa)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "nukahtamista",
+      "p": "",
+      "base": "nukahtaminen",
+      "he": "falling asleep (partitive nukahtamista)"
+     }
+    ]
+   },
+   {
+    "start": 546.2,
+    "end": 554.58,
+    "fi": "niin mua ajattelee et etenkin niinku menkkoihin jos tää jotenkin auttais niin et ne ei ois niin kivuliaat niin ois kiva",
+    "he": "so I think that especially like for periods if this somehow helped so that they wouldn't be so painful it would be nice",
+    "std": "niin mä ajattelen, et etenkin niinku menkkoihin, jos tää jotenkin auttais, niin et ne ei ois niin kivuliaat, niin ois kiva",
+    "words": [
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "mua",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial mua / mä)"
+     },
+     {
+      "w": "ajattelee",
+      "p": "",
+      "base": "ajatella",
+      "he": "think"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "että",
+      "he": "that (colloquial et)"
+     },
+     {
+      "w": "etenkin",
+      "p": "",
+      "base": "etenkin",
+      "he": "especially"
+     },
+     {
+      "w": "niinku",
+      "p": "",
+      "base": "niin kuin",
+      "he": "like (colloquial niinku)"
+     },
+     {
+      "w": "menkkoihin",
+      "p": "",
+      "base": "menkat",
+      "he": "to periods (illative menkkoihin)"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "jotenkin",
+      "p": "",
+      "base": "jotenkin",
+      "he": "somehow"
+     },
+     {
+      "w": "auttais",
+      "p": "",
+      "base": "auttaa",
+      "he": "helped (conditional auttais)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "että",
+      "he": "that (colloquial et)"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "se",
+      "he": "they (colloquial ne)"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "not (negative)"
+     },
+     {
+      "w": "ois",
+      "p": "",
+      "base": "olla",
+      "he": "would be (conditional ois)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "kivuliaat",
+      "p": "",
+      "base": "kivulias",
+      "he": "painful (plural kivuliaat)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "then"
+     },
+     {
+      "w": "ois",
+      "p": "",
+      "base": "olla",
+      "he": "would be (conditional ois)"
+     },
+     {
+      "w": "kiva",
+      "p": "",
+      "base": "kiva",
+      "he": "nice"
+     }
+    ]
+   },
+   {
+    "start": 554.58,
+    "end": 557.6,
+    "fi": "niin pitää tutustua tähän",
+    "he": "so I need to check this out",
+    "std": "niin pitää tutustua tähän",
+    "words": [
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "pitää",
+      "p": "",
+      "base": "pitää",
+      "he": "must / need to"
+     },
+     {
+      "w": "tutustua",
+      "p": "",
+      "base": "tutustua",
+      "he": "to get acquainted with"
+     },
+     {
+      "w": "tähän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (illative tähän)"
+     }
+    ]
+   },
+   {
+    "start": 559.96,
+    "end": 565.68,
+    "fi": "pitäs tutustua tähän eli nää on ihan sellasii vähän niinku vitamiinikapseleita",
+    "he": "should get to know this, meaning these are just like a bit like vitamin capsules",
+    "std": "pitäis tutustua tähän, eli nää on ihan sellasia vähän niinku vitamiinikapseleita",
+    "words": [
+     {
+      "w": "pitäs",
+      "p": "",
+      "base": "pitää",
+      "he": "should (colloquial pitäs)"
+     },
+     {
+      "w": "tutustua",
+      "p": "",
+      "base": "tutustua",
+      "he": "to get acquainted with"
+     },
+     {
+      "w": "tähän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (illative tähän)"
+     },
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": "meaning / that is"
+     },
+     {
+      "w": "nää",
+      "p": "",
+      "base": "tämä",
+      "he": "these (colloquial nää)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "are (colloquial on)"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "quite / just"
+     },
+     {
+      "w": "sellasii",
+      "p": "",
+      "base": "sellainen",
+      "he": "such (partitive plural sellasii)"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a bit"
+     },
+     {
+      "w": "niinku",
+      "p": "",
+      "base": "niin kuin",
+      "he": "like (colloquial niinku)"
+     },
+     {
+      "w": "vitamiinikapseleita",
+      "p": "",
+      "base": "vitamiinikapseli",
+      "he": "vitamin capsules (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 569.92,
+    "end": 580.66,
+    "fi": "nii sellaisia olin toivonut sitten lisää tuoksuja tää on ihan lasikulla tosi kaunis, eri tuolla sinne",
+    "he": "[unclear transcription] such I had hoped then more scents this is in a glass bottle really pretty, different there to there",
+    "std": "[unclear transcription] Niitä olin toivonut sitten lisää tuoksuja. Tää on ihan lasipullossa tosi kaunis, eri tuoksu tuolla sinne.",
+    "words": [
+     {
+      "w": "nii",
+      "p": "",
+      "base": "niin",
+      "he": "so (colloquial nii)"
+     },
+     {
+      "w": "sellaisia",
+      "p": "",
+      "base": "sellainen",
+      "he": "such (partitive plural sellaisia)"
+     },
+     {
+      "w": "olin",
+      "p": "",
+      "base": "olla",
+      "he": "had (olin)"
+     },
+     {
+      "w": "toivonut",
+      "p": "",
+      "base": "toivoa",
+      "he": "hoped (toivonut)"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "lisää",
+      "p": "",
+      "base": "lisää",
+      "he": "more"
+     },
+     {
+      "w": "tuoksuja",
+      "p": "",
+      "base": "tuoksu",
+      "he": "scents (partitive plural)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (colloquial on)"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "quite"
+     },
+     {
+      "w": "lasikulla",
+      "p": "",
+      "base": "lasikulla",
+      "he": "in a glass bottle (garbled lasipullossa)"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "kaunis",
+      "p": ",",
+      "base": "kaunis",
+      "he": "pretty"
+     },
+     {
+      "w": "eri",
+      "p": "",
+      "base": "eri",
+      "he": "different"
+     },
+     {
+      "w": "tuolla",
+      "p": "",
+      "base": "tuolla",
+      "he": "there"
+     },
+     {
+      "w": "sinne",
+      "p": "",
+      "base": "sinne",
+      "he": "there"
+     }
+    ]
+   },
+   {
+    "start": 580.66,
+    "end": 583.18,
+    "fi": "tää on niinku huonetuoksuspray",
+    "he": "this is like a room fragrance spray",
+    "std": "tää on niinku huonetuoksuspray",
+    "words": [
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (colloquial on)"
+     },
+     {
+      "w": "niinku",
+      "p": "",
+      "base": "niin kuin",
+      "he": "like (colloquial niinku)"
+     },
+     {
+      "w": "huonetuoksuspray",
+      "p": "",
+      "base": "huonetuoksuspray",
+      "he": "room fragrance spray"
+     }
+    ]
+   },
+   {
+    "start": 588.46,
+    "end": 592.02,
+    "fi": "Tää on sweet, sweet jasmine.",
+    "he": "This is sweet, sweet jasmine.",
+    "std": "Tää on sweet, sweet jasmine.",
+    "words": [
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (colloquial on)"
+     },
+     {
+      "w": "sweet",
+      "p": ",",
+      "base": "sweet",
+      "he": "sweet"
+     },
+     {
+      "w": "sweet",
+      "p": "",
+      "base": "sweet",
+      "he": "sweet"
+     },
+     {
+      "w": "jasmine",
+      "p": ".",
+      "base": "jasmine",
+      "he": "jasmine"
+     }
+    ]
+   },
+   {
+    "start": 594.12,
+    "end": 595.72,
+    "fi": "Oh, tää tuoksu on hyvältä.",
+    "he": "Oh, this scent is good.",
+    "std": "Oh, tää tuoksu on hyvä.",
+    "words": [
+     {
+      "w": "Oh",
+      "p": ",",
+      "base": "oh",
+      "he": "oh"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "tuoksu",
+      "p": "",
+      "base": "tuoksu",
+      "he": "scent"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (colloquial on)"
+     },
+     {
+      "w": "hyvältä",
+      "p": ".",
+      "base": "hyvä",
+      "he": "good (ablative hyvältä)"
+     }
+    ]
+   },
+   {
+    "start": 595.86,
+    "end": 600.18,
+    "fi": "Mun veli sai myös tällaisen eri tuoksussa, ja sekin oli tosi hyvä tuoksu.",
+    "he": "My brother also got one like this in a different scent, and that was also a really good scent.",
+    "std": "Mun veli sai myös tällaisen eri tuoksussa, ja sekin oli tosi hyvä tuoksu.",
+    "words": [
+     {
+      "w": "Mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial mun)"
+     },
+     {
+      "w": "veli",
+      "p": "",
+      "base": "veli",
+      "he": "brother"
+     },
+     {
+      "w": "sai",
+      "p": "",
+      "base": "saada",
+      "he": "got (sai)"
+     },
+     {
+      "w": "myös",
+      "p": "",
+      "base": "myös",
+      "he": "also"
+     },
+     {
+      "w": "tällaisen",
+      "p": "",
+      "base": "tällainen",
+      "he": "like this (genitive/partitive tällaisen)"
+     },
+     {
+      "w": "eri",
+      "p": "",
+      "base": "eri",
+      "he": "different"
+     },
+     {
+      "w": "tuoksussa",
+      "p": ",",
+      "base": "tuoksu",
+      "he": "in scent (inessive tuoksussa)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sekin",
+      "p": "",
+      "base": "se",
+      "he": "that too (sekin)"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was (oli)"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "hyvä",
+      "p": "",
+      "base": "hyvä",
+      "he": "good"
+     },
+     {
+      "w": "tuoksu",
+      "p": ".",
+      "base": "tuoksu",
+      "he": "scent"
+     }
+    ]
+   },
+   {
+    "start": 601.86,
+    "end": 605.98,
+    "fi": "Tää on tosi voimakas tuoksu, ettei tarvii kuin tollasen yhden sprein.",
+    "he": "This is a really strong scent, so that you only need like one spray.",
+    "std": "Tää on tosi voimakas tuoksu, ettei tarvii kuin tollasen yhden sprein.",
+    "words": [
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial tää)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is (colloquial on)"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "voimakas",
+      "p": "",
+      "base": "voimakas",
+      "he": "strong"
+     },
+     {
+      "w": "tuoksu",
+      "p": ",",
+      "base": "tuoksu",
+      "he": "scent"
+     },
+     {
+      "w": "ettei",
+      "p": "",
+      "base": "että ei",
+      "he": "so that doesn't (colloquial ettei)"
+     },
+     {
+      "w": "tarvii",
+      "p": "",
+      "base": "tarvita",
+      "he": "need (colloquial tarvii)"
+     },
+     {
+      "w": "kuin",
+      "p": "",
+      "base": "kuin",
+      "he": "than / only"
+     },
+     {
+      "w": "tollasen",
+      "p": "",
+      "base": "tuollainen",
+      "he": "such a (colloquial tollasen)"
+     },
+     {
+      "w": "yhden",
+      "p": "",
+      "base": "yksi",
+      "he": "one (genitive yhden)"
+     },
+     {
+      "w": "sprein",
+      "p": ".",
+      "base": "speri",
+      "he": "spray (genitive sprein)"
+     }
+    ]
+   },
+   {
+    "start": 607.16,
+    "end": 609.46,
+    "fi": "Niin tuoksu kyllä koko huoneen ihan täältä.",
+    "he": "So it scents the whole room completely from here.",
+    "std": "Niin tuoksuu kyllä koko huoneen ihan täältä.",
+    "words": [
+     {
+      "w": "Niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "tuoksu",
+      "p": "",
+      "base": "tuoksua",
+      "he": "scents"
+     },
+     {
+      "w": "kyllä",
+      "p": "",
+      "base": "kyllä",
+      "he": "indeed"
+     },
+     {
+      "w": "koko",
+      "p": "",
+      "base": "koko",
+      "he": "whole"
+     },
+     {
+      "w": "huoneen",
+      "p": "",
+      "base": "huone",
+      "he": "room (genitive huoneen)"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "completely"
+     },
+     {
+      "w": "täältä",
+      "p": ".",
+      "base": "täältä",
+      "he": "from here"
+     }
+    ]
+   },
+   {
+    "start": 611.86,
+    "end": 631.12,
+    "fi": "Niin tääkin on, musta tuntuu, että tää meni mun suuhun, muistan, mun suussakin tän, mutta sinne uuteen kotiin sitten tuokin, sitten mä sain mun avua mun veljeltä",
+    "he": "So this too is, I feel, that this went into my mouth, I remember, this in my mouth too, but there to the new home then that too, then I got my help from my brother",
+    "std": "Niin tämäkin on, minusta tuntuu, että tämä meni minun suuhun, muistan, minun suussakin tämän, mutta sinne uuteen kotiin sitten tuokin, sitten sain minä apua minun veljeltäni",
+    "words": [
+     {
+      "w": "Niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "tääkin",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": ",",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "musta",
+      "p": "",
+      "base": "minä",
+      "he": "me (colloquial inessive)"
+     },
+     {
+      "w": "tuntuu",
+      "p": ",",
+      "base": "tuntua",
+      "he": "feels"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "meni",
+      "p": "",
+      "base": "mennä",
+      "he": "went"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial)"
+     },
+     {
+      "w": "suuhun",
+      "p": ",",
+      "base": "suu",
+      "he": "into mouth (illative)"
+     },
+     {
+      "w": "muistan",
+      "p": ",",
+      "base": "muistaa",
+      "he": "I remember"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial)"
+     },
+     {
+      "w": "suussakin",
+      "p": "",
+      "base": "suu",
+      "he": "in my mouth too (inessive)"
+     },
+     {
+      "w": "tän",
+      "p": ",",
+      "base": "tämä",
+      "he": "this (colloquial genitive)"
+     },
+     {
+      "w": "mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "sinne",
+      "p": "",
+      "base": "sinne",
+      "he": "there"
+     },
+     {
+      "w": "uuteen",
+      "p": "",
+      "base": "uusi",
+      "he": "new (adessive)"
+     },
+     {
+      "w": "kotiin",
+      "p": "",
+      "base": "koti",
+      "he": "home (illative)"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "tuokin",
+      "p": ",",
+      "base": "tuo",
+      "he": "that too"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "sain",
+      "p": "",
+      "base": "saada",
+      "he": "got"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial)"
+     },
+     {
+      "w": "avua",
+      "p": "",
+      "base": "apu",
+      "he": "help (partitive)"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial)"
+     },
+     {
+      "w": "veljeltä",
+      "p": "",
+      "base": "veli",
+      "he": "from brother (ablative)"
+     }
+    ]
+   },
+   {
+    "start": 632.84,
+    "end": 633.44,
+    "fi": "tällaiseen",
+    "he": "to this kind of",
+    "std": "tällaiseen",
+    "words": [
+     {
+      "w": "tällaiseen",
+      "p": "",
+      "base": "tällainen",
+      "he": "to this kind of (illative)"
+     }
+    ]
+   },
+   {
+    "start": 636.66,
+    "end": 644.5,
+    "fi": "perratinsuojaan koska tietäjä tietää niin mulla oli siis mopoauto ja mulla oli siinä mun mautossa tällainen",
+    "he": "steering wheel cover because the knower knows so I had a moped car and I had there in my moped car this kind of",
+    "std": "ratinsuojaan koska tietäjä tietää niin minulla oli siis mopoauto ja minulla oli siinä minun mautossani tällainen",
+    "words": [
+     {
+      "w": "perratinsuojaan",
+      "p": "",
+      "base": "ratinsuoja",
+      "he": "steering wheel cover (illative)"
+     },
+     {
+      "w": "koska",
+      "p": "",
+      "base": "koska",
+      "he": "because"
+     },
+     {
+      "w": "tietäjä",
+      "p": "",
+      "base": "tietäjä",
+      "he": "knower"
+     },
+     {
+      "w": "tietää",
+      "p": "",
+      "base": "tietää",
+      "he": "knows"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "mulla",
+      "p": "",
+      "base": "minä",
+      "he": "I had (adessive)"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "so"
+     },
+     {
+      "w": "mopoauto",
+      "p": "",
+      "base": "mopoauto",
+      "he": "moped car"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "mulla",
+      "p": "",
+      "base": "minä",
+      "he": "I had (adessive)"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "siinä",
+      "p": "",
+      "base": "siinä",
+      "he": "there"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial)"
+     },
+     {
+      "w": "mautossa",
+      "p": "",
+      "base": "mauto",
+      "he": "in moped car (inessive, colloquial)"
+     },
+     {
+      "w": "tällainen",
+      "p": "",
+      "base": "tällainen",
+      "he": "this kind of"
+     }
+    ]
+   },
+   {
+    "start": 645.74,
+    "end": 652.6,
+    "fi": "ja mä en tiedä mun mielestä mä olin puhunut tästä että ah oispa ihanaa talvella että ois tällainen ratinsuojaus autossa",
+    "he": "and I don't know in my opinion I had talked about this that oh it would be lovely in the winter that there would be this kind of steering wheel cover in the car",
+    "std": "ja minä en tiedä minun mielestäni minä olin puhunut tästä että ah oisi ihanaa talvella että olisi tällainen ratinsuoja autossa",
+    "words": [
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "don't"
+     },
+     {
+      "w": "tiedä",
+      "p": "",
+      "base": "tietää",
+      "he": "know"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial)"
+     },
+     {
+      "w": "mielestä",
+      "p": "",
+      "base": "mieli",
+      "he": "in my opinion (elative + possessive)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "olin",
+      "p": "",
+      "base": "olla",
+      "he": "had"
+     },
+     {
+      "w": "puhunut",
+      "p": "",
+      "base": "puhua",
+      "he": "talked"
+     },
+     {
+      "w": "tästä",
+      "p": "",
+      "base": "tämä",
+      "he": "about this (elative)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "ah",
+      "p": "",
+      "base": "ah",
+      "he": "ah"
+     },
+     {
+      "w": "oispa",
+      "p": "",
+      "base": "olla",
+      "he": "would be (colloquial)"
+     },
+     {
+      "w": "ihanaa",
+      "p": "",
+      "base": "ihana",
+      "he": "lovely (partitive)"
+     },
+     {
+      "w": "talvella",
+      "p": "",
+      "base": "talvi",
+      "he": "in winter (adessive)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "ois",
+      "p": "",
+      "base": "olla",
+      "he": "would be (colloquial)"
+     },
+     {
+      "w": "tällainen",
+      "p": "",
+      "base": "tällainen",
+      "he": "this kind of"
+     },
+     {
+      "w": "ratinsuojaus",
+      "p": "",
+      "base": "ratinsuojaus",
+      "he": "steering wheel cover"
+     },
+     {
+      "w": "autossa",
+      "p": "",
+      "base": "auto",
+      "he": "in car (inessive)"
+     }
+    ]
+   },
+   {
+    "start": 652.6,
+    "end": 658.7,
+    "fi": "kun mulla on niin kylmät kädet aina niin mä en kestä että hän muisti mitä mä olin sanonut",
+    "he": "since I always have such cold hands so I can't stand that he remembered what I had said",
+    "std": "kun minulla on niin kylmät kädet aina niin minä en kestä että hän muisti mitä minä olin sanonut",
+    "words": [
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "since"
+     },
+     {
+      "w": "mulla",
+      "p": "",
+      "base": "minä",
+      "he": "I have (adessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "have"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "kylmät",
+      "p": "",
+      "base": "kylmä",
+      "he": "cold"
+     },
+     {
+      "w": "kädet",
+      "p": "",
+      "base": "käsi",
+      "he": "hands"
+     },
+     {
+      "w": "aina",
+      "p": "",
+      "base": "aina",
+      "he": "always"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "don't"
+     },
+     {
+      "w": "kestä",
+      "p": "",
+      "base": "kestää",
+      "he": "stand"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "hän",
+      "p": "",
+      "base": "hän",
+      "he": "he"
+     },
+     {
+      "w": "muisti",
+      "p": "",
+      "base": "muistaa",
+      "he": "remembered"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "olin",
+      "p": "",
+      "base": "olla",
+      "he": "had"
+     },
+     {
+      "w": "sanonut",
+      "p": "",
+      "base": "sanoa",
+      "he": "said"
+     }
+    ]
+   },
+   {
+    "start": 660.64,
+    "end": 674.4,
+    "fi": "Niin sain tällaisen. Tää menee sitten tuohon mun poloiseen. Poloiseen, poloiseen. Mä olen siis volkkari, polo, niin mä sanon sitä poloiseksi, koska se onhan sellainen poloinen, kun meillä oli alkuun vähän vaikeeta yhdessä.",
+    "he": "So I got this. This goes then to my Polo. To the Polo, to the Polo. I am then a VW, Polo, so I call it a little pitiful, because it is kind of pitiful, when we had a bit of a difficult start together.",
+    "std": "Niin sain tällaisen. Tämä menee sitten tuohon minun poloiseeni. Poloiseen, poloiseen. Minä olen siis Volkswagen, Polo, niin minä sanon sitä poloiseksi, koska se onhan sellainen poloinen, kun meillä oli alkuun vähän vaikeata yhdessä.",
+    "words": [
+     {
+      "w": "Niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "sain",
+      "p": "",
+      "base": "saada",
+      "he": "got"
+     },
+     {
+      "w": "tällaisen",
+      "p": ".",
+      "base": "tällainen",
+      "he": "this kind of (partitive)"
+     },
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "menee",
+      "p": "",
+      "base": "mennä",
+      "he": "goes"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "tuohon",
+      "p": "",
+      "base": "tuo",
+      "he": "to that (illative)"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial)"
+     },
+     {
+      "w": "poloiseen",
+      "p": ".",
+      "base": "poloinen",
+      "he": "to my little Polo (illative)"
+     },
+     {
+      "w": "Poloiseen",
+      "p": ",",
+      "base": "poloinen",
+      "he": "to Polo (illative)"
+     },
+     {
+      "w": "poloiseen",
+      "p": ".",
+      "base": "poloinen",
+      "he": "to Polo (illative)"
+     },
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "olen",
+      "p": "",
+      "base": "olla",
+      "he": "am"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "so"
+     },
+     {
+      "w": "volkkari",
+      "p": ",",
+      "base": "volkkari",
+      "he": "VW"
+     },
+     {
+      "w": "polo",
+      "p": ",",
+      "base": "polo",
+      "he": "Polo"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "sanon",
+      "p": "",
+      "base": "sanoa",
+      "he": "call"
+     },
+     {
+      "w": "sitä",
+      "p": "",
+      "base": "se",
+      "he": "it (partitive)"
+     },
+     {
+      "w": "poloiseksi",
+      "p": ",",
+      "base": "poloinen",
+      "he": "pitiful (translative)"
+     },
+     {
+      "w": "koska",
+      "p": "",
+      "base": "koska",
+      "he": "because"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "onhan",
+      "p": "",
+      "base": "olla",
+      "he": "is indeed"
+     },
+     {
+      "w": "sellainen",
+      "p": "",
+      "base": "sellainen",
+      "he": "kind of"
+     },
+     {
+      "w": "poloinen",
+      "p": ",",
+      "base": "poloinen",
+      "he": "pitiful"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "meillä",
+      "p": "",
+      "base": "minä",
+      "he": "we had (adessive)"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "had"
+     },
+     {
+      "w": "alkuun",
+      "p": "",
+      "base": "alku",
+      "he": "at the beginning (inessive)"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a bit"
+     },
+     {
+      "w": "vaikeeta",
+      "p": "",
+      "base": "vaikea",
+      "he": "difficult (partitive)"
+     },
+     {
+      "w": "yhdessä",
+      "p": ".",
+      "base": "yhdessä",
+      "he": "together"
+     }
+    ]
+   },
+   {
+    "start": 676.48,
+    "end": 683.9,
+    "fi": "Tällainen. Mä en tiedä mitä tää on, tää materiaali, mutta on tosi tällaista siljää ja pehmeää.",
+    "he": "This kind of. I don't know what this is, this material, but it's really kind of smooth and soft.",
+    "std": "Tällainen. Minä en tiedä mitä tämä on, tämä materiaali, mutta on tosi tällaista sileää ja pehmeää.",
+    "words": [
+     {
+      "w": "Tällainen",
+      "p": ".",
+      "base": "tällainen",
+      "he": "this kind of"
+     },
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "don't"
+     },
+     {
+      "w": "tiedä",
+      "p": "",
+      "base": "tietää",
+      "he": "know"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": ",",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "materiaali",
+      "p": ",",
+      "base": "materiaali",
+      "he": "material"
+     },
+     {
+      "w": "mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "tällaista",
+      "p": "",
+      "base": "tällainen",
+      "he": "this kind of (partitive)"
+     },
+     {
+      "w": "siljää",
+      "p": "",
+      "base": "sileä",
+      "he": "smooth (partitive, colloquial)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "pehmeää",
+      "p": ".",
+      "base": "pehmeä",
+      "he": "soft (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 687.0,
+    "end": 691.98,
+    "fi": "sellainen kiva kun mä laitan tänne lattiolle mun taakse sitten",
+    "he": "kind of nice when I put it here on the floor behind me then",
+    "std": "sellainen kiva kun minä laitan tänne lattialle minun taakseni sitten",
+    "words": [
+     {
+      "w": "sellainen",
+      "p": "",
+      "base": "sellainen",
+      "he": "kind of"
+     },
+     {
+      "w": "kiva",
+      "p": "",
+      "base": "kiva",
+      "he": "nice"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "laitan",
+      "p": "",
+      "base": "ladata",
+      "he": "put"
+     },
+     {
+      "w": "tänne",
+      "p": "",
+      "base": "tänne",
+      "he": "here"
+     },
+     {
+      "w": "lattiolle",
+      "p": "",
+      "base": "lattia",
+      "he": "on the floor (allative, colloquial)"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial)"
+     },
+     {
+      "w": "taakse",
+      "p": "",
+      "base": "taakse",
+      "he": "behind me"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     }
+    ]
+   },
+   {
+    "start": 695.1,
+    "end": 705.08,
+    "fi": "tällainen skandinaaviskin lempi huonediffusori huonetuoksu jos mä voin jotain huonetuoksua",
+    "he": "a Scandinavian favorite room diffuser room scent if I can some room scent",
+    "std": "tällainen skandinaavinenkin lempihuonediffusori huonetuoksu jos minä voin jotain huonetuoksua",
+    "words": [
+     {
+      "w": "tällainen",
+      "p": "",
+      "base": "tällainen",
+      "he": "this kind of"
+     },
+     {
+      "w": "skandinaaviskin",
+      "p": "",
+      "base": "skandinaavinen",
+      "he": "Scandinavian too"
+     },
+     {
+      "w": "lempi",
+      "p": "",
+      "base": "lempi",
+      "he": "favorite"
+     },
+     {
+      "w": "huonediffusori",
+      "p": "",
+      "base": "huonediffusori",
+      "he": "room diffuser"
+     },
+     {
+      "w": "huonetuoksu",
+      "p": "",
+      "base": "huonetuoksu",
+      "he": "room scent"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "voin",
+      "p": "",
+      "base": "voida",
+      "he": "can"
+     },
+     {
+      "w": "jotain",
+      "p": "",
+      "base": "joku",
+      "he": "some (partitive)"
+     },
+     {
+      "w": "huonetuoksua",
+      "p": "",
+      "base": "huonetuoksu",
+      "he": "room scent (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 705.08,
+    "end": 712.78,
+    "fi": "suositella en suunnitella vaan suositella niin se on",
+    "he": "recommend not design but recommend so it is",
+    "std": "suositella en suunnitella vaan suositella niin se on",
+    "words": [
+     {
+      "w": "suositella",
+      "p": "",
+      "base": "suositella",
+      "he": "recommend"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "don't"
+     },
+     {
+      "w": "suunnitella",
+      "p": "",
+      "base": "suunnitella",
+      "he": "design"
+     },
+     {
+      "w": "vaan",
+      "p": "",
+      "base": "vaan",
+      "he": "but"
+     },
+     {
+      "w": "suositella",
+      "p": "",
+      "base": "suositella",
+      "he": "recommend"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     }
+    ]
+   },
+   {
+    "start": 713.86,
+    "end": 714.46,
+    "fi": "kodinaamiskin",
+    "he": "[unclear transcription] Koto",
+    "std": "Koto",
+    "words": [
+     {
+      "w": "kodinaamiskin",
+      "p": "",
+      "base": "kodinaamiskin",
+      "he": "[unclear transcription]"
+     }
+    ]
+   },
+   {
+    "start": 716.72,
+    "end": 719.92,
+    "fi": "toinen tuoksu anteeksi tältä kun väin niin",
+    "he": "second scent sorry from this when I mean so",
+    "std": "toinen tuoksu anteeksi tältä kun mietin niin",
+    "words": [
+     {
+      "w": "toinen",
+      "p": "",
+      "base": "toinen",
+      "he": "second"
+     },
+     {
+      "w": "tuoksu",
+      "p": "",
+      "base": "tuoksu",
+      "he": "scent"
+     },
+     {
+      "w": "anteeksi",
+      "p": "",
+      "base": "anteeksi",
+      "he": "sorry"
+     },
+     {
+      "w": "tältä",
+      "p": "",
+      "base": "tämä",
+      "he": "from this (ablative)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "väin",
+      "p": "",
+      "base": "viedä",
+      "he": "mean (colloquial)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     }
+    ]
+   },
+   {
+    "start": 722.24,
+    "end": 731.98,
+    "fi": "tämä ne on aika ajan muuttanut tätä pakkaustyyliä koska se edellinen minkä mä ostin stockalta niin se kesti kaks vuotta",
+    "he": "this they have changed this packaging style quite a while ago because the previous one that I bought from Stockmann so it lasted two years",
+    "std": "tämä ne on aika ajoin muuttanut tätä pakkaustyyliä koska se edellinen minkä minä ostin Stockalta niin se kesti kaksi vuotta",
+    "words": [
+     {
+      "w": "tämä",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "ne",
+      "he": "they"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "have"
+     },
+     {
+      "w": "aika",
+      "p": "",
+      "base": "aika",
+      "he": "quite"
+     },
+     {
+      "w": "ajan",
+      "p": "",
+      "base": "aika",
+      "he": "a while (instructive)"
+     },
+     {
+      "w": "muuttanut",
+      "p": "",
+      "base": "muuttaa",
+      "he": "changed"
+     },
+     {
+      "w": "tätä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (partitive)"
+     },
+     {
+      "w": "pakkaustyyliä",
+      "p": "",
+      "base": "pakkaustyyli",
+      "he": "packaging style (partitive)"
+     },
+     {
+      "w": "koska",
+      "p": "",
+      "base": "koska",
+      "he": "because"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "edellinen",
+      "p": "",
+      "base": "edellinen",
+      "he": "previous"
+     },
+     {
+      "w": "minkä",
+      "p": "",
+      "base": "mikä",
+      "he": "which"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "ostin",
+      "p": "",
+      "base": "ostaa",
+      "he": "bought"
+     },
+     {
+      "w": "stockalta",
+      "p": "",
+      "base": "Stocka",
+      "he": "from Stockmann (ablative, colloquial)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "kesti",
+      "p": "",
+      "base": "kestää",
+      "he": "lasted"
+     },
+     {
+      "w": "kaks",
+      "p": "",
+      "base": "kaksi",
+      "he": "two"
+     },
+     {
+      "w": "vuotta",
+      "p": "",
+      "base": "vuosi",
+      "he": "years"
+     }
+    ]
+   },
+   {
+    "start": 733.14,
+    "end": 739.38,
+    "fi": "kaksi vuotta se oli vaan siis ne tikut mä välillä kääntelin niitä tikkuja toisinpäin että se tuoksu tulee jotenkin paremmin",
+    "he": "two years it was just basically those sticks I sometimes turned those sticks the other way around so that the scent comes somehow better",
+    "std": "kaksi vuotta se oli vaan siis ne tikut minä välillä kääntelin niitä tikkuja toisinpäin että se tuoksu tulee jotenkin paremmin",
+    "words": [
+     {
+      "w": "kaksi",
+      "p": "",
+      "base": "kaksi",
+      "he": "two"
+     },
+     {
+      "w": "vuotta",
+      "p": "",
+      "base": "vuosi",
+      "he": "years"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "vaan",
+      "p": "",
+      "base": "vaan",
+      "he": "just"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "basically"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "se",
+      "he": "those"
+     },
+     {
+      "w": "tikut",
+      "p": "",
+      "base": "tikku",
+      "he": "sticks"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "välillä",
+      "p": "",
+      "base": "välillä",
+      "he": "sometimes"
+     },
+     {
+      "w": "kääntelin",
+      "p": "",
+      "base": "kääntää",
+      "he": "turned"
+     },
+     {
+      "w": "niitä",
+      "p": "",
+      "base": "se",
+      "he": "those (partitive plural)"
+     },
+     {
+      "w": "tikkuja",
+      "p": "",
+      "base": "tikku",
+      "he": "sticks (partitive plural)"
+     },
+     {
+      "w": "toisinpäin",
+      "p": "",
+      "base": "toisinpäin",
+      "he": "the other way around"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "the"
+     },
+     {
+      "w": "tuoksu",
+      "p": "",
+      "base": "tuoksu",
+      "he": "scent"
+     },
+     {
+      "w": "tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "comes"
+     },
+     {
+      "w": "jotenkin",
+      "p": "",
+      "base": "jotenkin",
+      "he": "somehow"
+     },
+     {
+      "w": "paremmin",
+      "p": "",
+      "base": "hyvin",
+      "he": "better"
+     }
+    ]
+   },
+   {
+    "start": 739.38,
+    "end": 748.88,
+    "fi": "mut siis kaksi vuotta kesti eli jos haluat jonkun pitkäkestoisen huoneen tuokson, niin näillä on tosi kivaa ja toinen on koto",
+    "he": "but I mean two years it lasted so if you want some long-lasting room scent, then these are really nice and the other one is Koto",
+    "std": "mutta siis kaksi vuotta kesti eli jos haluat jonkun pitkäkestoisen huonetuoksun, niin näillä on tosi kivaa ja toinen on Koto",
+    "words": [
+     {
+      "w": "mut",
+      "p": "",
+      "base": "mutta",
+      "he": "but (colloquial)"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "I mean"
+     },
+     {
+      "w": "kaksi",
+      "p": "",
+      "base": "kaksi",
+      "he": "two"
+     },
+     {
+      "w": "vuotta",
+      "p": "",
+      "base": "vuosi",
+      "he": "years"
+     },
+     {
+      "w": "kesti",
+      "p": "",
+      "base": "kestää",
+      "he": "lasted"
+     },
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": "meaning"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "haluat",
+      "p": "",
+      "base": "haluta",
+      "he": "you want"
+     },
+     {
+      "w": "jonkun",
+      "p": "",
+      "base": "joku",
+      "he": "some (genitive)"
+     },
+     {
+      "w": "pitkäkestoisen",
+      "p": "",
+      "base": "pitkäkestoinen",
+      "he": "long-lasting (genitive)"
+     },
+     {
+      "w": "huoneen",
+      "p": "",
+      "base": "huone",
+      "he": "room"
+     },
+     {
+      "w": "tuokson",
+      "p": ",",
+      "base": "tuoksu",
+      "he": "scent (genitive)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "näillä",
+      "p": "",
+      "base": "tämä",
+      "he": "with these (adessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "kivaa",
+      "p": "",
+      "base": "kiva",
+      "he": "nice"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "toinen",
+      "p": "",
+      "base": "toinen",
+      "he": "other"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "koto",
+      "p": "",
+      "base": "koto",
+      "he": "Koto"
+     }
+    ]
+   },
+   {
+    "start": 749.9,
+    "end": 754.6,
+    "fi": "mistä mä haluaisin ostaa meille sen toisen, koska nämä loppu molemmat samaan aikaan",
+    "he": "where I would like to buy the other one for us, because these both ran out at the same time",
+    "std": "mistä minä haluaisin ostaa meille sen toisen, koska nämä loppuivat molemmat samaan aikaan",
+    "words": [
+     {
+      "w": "mistä",
+      "p": "",
+      "base": "mikä",
+      "he": "where (elative)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "haluaisin",
+      "p": "",
+      "base": "haluta",
+      "he": "would like"
+     },
+     {
+      "w": "ostaa",
+      "p": "",
+      "base": "ostaa",
+      "he": "to buy"
+     },
+     {
+      "w": "meille",
+      "p": "",
+      "base": "minä",
+      "he": "for us (allative)"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "that"
+     },
+     {
+      "w": "toisen",
+      "p": ",",
+      "base": "toinen",
+      "he": "other"
+     },
+     {
+      "w": "koska",
+      "p": "",
+      "base": "koska",
+      "he": "because"
+     },
+     {
+      "w": "nämä",
+      "p": "",
+      "base": "tämä",
+      "he": "these"
+     },
+     {
+      "w": "loppu",
+      "p": "",
+      "base": "loppua",
+      "he": "ran out (colloquial)"
+     },
+     {
+      "w": "molemmat",
+      "p": "",
+      "base": "molemmat",
+      "he": "both"
+     },
+     {
+      "w": "samaan",
+      "p": "",
+      "base": "sama",
+      "he": "same (illative)"
+     },
+     {
+      "w": "aikaan",
+      "p": "",
+      "base": "aika",
+      "he": "at time (illative)"
+     }
+    ]
+   },
+   {
+    "start": 755.76,
+    "end": 762.06,
+    "fi": "just sopivasti silloin me muutettiin niin ne kesti siis kaksi vuotta, varmaan päälläkin kaksi vuotta",
+    "he": "just perfectly when we moved so they lasted basically two years, probably even over two years",
+    "std": "just sopivasti silloin me muutettiin niin ne kestivät siis kaksi vuotta, varmaan päälläkin kaksi vuotta",
+    "words": [
+     {
+      "w": "just",
+      "p": "",
+      "base": "just",
+      "he": "just"
+     },
+     {
+      "w": "sopivasti",
+      "p": "",
+      "base": "sopivasti",
+      "he": "perfectly"
+     },
+     {
+      "w": "silloin",
+      "p": "",
+      "base": "silloin",
+      "he": "then"
+     },
+     {
+      "w": "me",
+      "p": "",
+      "base": "minä",
+      "he": "we (colloquial)"
+     },
+     {
+      "w": "muutettiin",
+      "p": "",
+      "base": "muuttaa",
+      "he": "moved"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "ne",
+      "he": "they"
+     },
+     {
+      "w": "kesti",
+      "p": "",
+      "base": "kestää",
+      "he": "lasted"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "basically"
+     },
+     {
+      "w": "kaksi",
+      "p": "",
+      "base": "kaksi",
+      "he": "two"
+     },
+     {
+      "w": "vuotta",
+      "p": ",",
+      "base": "vuosi",
+      "he": "years"
+     },
+     {
+      "w": "varmaan",
+      "p": "",
+      "base": "varmaan",
+      "he": "probably"
+     },
+     {
+      "w": "päälläkin",
+      "p": "",
+      "base": "päällä",
+      "he": "over (+ clitic)"
+     },
+     {
+      "w": "kaksi",
+      "p": "",
+      "base": "kaksi",
+      "he": "two"
+     },
+     {
+      "w": "vuotta",
+      "p": "",
+      "base": "vuosi",
+      "he": "years"
+     }
+    ]
+   },
+   {
+    "start": 763.6,
+    "end": 765.88,
+    "fi": "niin tämähän on super hyvä tuoksu",
+    "he": "so this is a super good scent",
+    "std": "niin tämähän on superhyvä tuoksu",
+    "words": [
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "tämähän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (+ clitic)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "super",
+      "p": "",
+      "base": "super",
+      "he": "super"
+     },
+     {
+      "w": "hyvä",
+      "p": "",
+      "base": "hyvä",
+      "he": "good"
+     },
+     {
+      "w": "tuoksu",
+      "p": "",
+      "base": "tuoksu",
+      "he": "scent"
+     }
+    ]
+   },
+   {
+    "start": 767.0,
+    "end": 772.4,
+    "fi": "Mä en nyt ala tunkea tätä ehkä takas tuohon laatikkoon. Mä laitan tää vaan tänne maahan.",
+    "he": "I won't start stuffing this back into that box maybe. I'll just put this here on the ground.",
+    "std": "Minä en nyt ala tunkea tätä ehkä takaisin tuohon laatikkoon. Minä laitan tämän vaan tänne maahan.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "won't"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "ala",
+      "p": "",
+      "base": "alkaa",
+      "he": "start"
+     },
+     {
+      "w": "tunkea",
+      "p": "",
+      "base": "tunkea",
+      "he": "stuff"
+     },
+     {
+      "w": "tätä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (partitive)"
+     },
+     {
+      "w": "ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "maybe"
+     },
+     {
+      "w": "takas",
+      "p": "",
+      "base": "takaisin",
+      "he": "back (colloquial)"
+     },
+     {
+      "w": "tuohon",
+      "p": "",
+      "base": "tuo",
+      "he": "to that (illative)"
+     },
+     {
+      "w": "laatikkoon",
+      "p": ".",
+      "base": "laatikko",
+      "he": "into box (illative)"
+     },
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "laitan",
+      "p": "",
+      "base": "ladata",
+      "he": "put"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "vaan",
+      "p": "",
+      "base": "vaan",
+      "he": "just"
+     },
+     {
+      "w": "tänne",
+      "p": "",
+      "base": "tänne",
+      "he": "here"
+     },
+     {
+      "w": "maahan",
+      "p": ".",
+      "base": "maa",
+      "he": "on the ground (illative)"
+     }
+    ]
+   },
+   {
+    "start": 773.22,
+    "end": 782.74,
+    "fi": "Sitten mä sain meikki juttuja. Eli tätä Elfin Liquid Bronzeria, mikä mulla on ihan loppu.",
+    "he": "Then I got makeup stuff. Meaning this Elf's Liquid Bronzer, which I am completely out of.",
+    "std": "Sitten minä sain meikkijuttuja. Eli tätä Elfin Liquid Bronzeria, mikä minulla on ihan loppu.",
+    "words": [
+     {
+      "w": "Sitten",
+      "p": "",
+      "base": "Sitten",
+      "he": ""
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "mä",
+      "he": ""
+     },
+     {
+      "w": "sain",
+      "p": "",
+      "base": "sain",
+      "he": ""
+     },
+     {
+      "w": "meikki",
+      "p": "",
+      "base": "meikki",
+      "he": ""
+     },
+     {
+      "w": "juttuja",
+      "p": ".",
+      "base": "juttuja",
+      "he": ""
+     },
+     {
+      "w": "Eli",
+      "p": "",
+      "base": "Eli",
+      "he": ""
+     },
+     {
+      "w": "tätä",
+      "p": "",
+      "base": "tätä",
+      "he": ""
+     },
+     {
+      "w": "Elfin",
+      "p": "",
+      "base": "Elfin",
+      "he": ""
+     },
+     {
+      "w": "Liquid",
+      "p": "",
+      "base": "Liquid",
+      "he": ""
+     },
+     {
+      "w": "Bronzeria",
+      "p": ",",
+      "base": "Bronzeria",
+      "he": ""
+     },
+     {
+      "w": "mikä",
+      "p": "",
+      "base": "mikä",
+      "he": ""
+     },
+     {
+      "w": "mulla",
+      "p": "",
+      "base": "mulla",
+      "he": ""
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "on",
+      "he": ""
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": ""
+     },
+     {
+      "w": "loppu",
+      "p": ".",
+      "base": "loppu",
+      "he": ""
+     }
+    ]
+   },
+   {
+    "start": 783.46,
+    "end": 792.42,
+    "fi": "Sitten mulla ei oo koskaan ollu tällaista irto booteria, niin mä oon tosiaan menossa naimisiin ens kesänä ja mä haluisin tehdä mun meikin ite.",
+    "he": "Then I've never had this kind of loose powder, so I am indeed getting married next summer and I would like to do my makeup myself.",
+    "std": "Sitten minulla ei ole koskaan ollut tällaista irto puuteria, niin minä olen tosiaan menossa naimisiin ensi kesänä ja minä haluaisin tehdä minun meikkini itse.",
+    "words": [
+     {
+      "w": "Sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "mulla",
+      "p": "",
+      "base": "minä",
+      "he": "I have (adessive)"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "haven't"
+     },
+     {
+      "w": "oo",
+      "p": "",
+      "base": "olla",
+      "he": "been (colloquial)"
+     },
+     {
+      "w": "koskaan",
+      "p": "",
+      "base": "koskaan",
+      "he": "ever"
+     },
+     {
+      "w": "ollu",
+      "p": "",
+      "base": "olla",
+      "he": "had"
+     },
+     {
+      "w": "tällaista",
+      "p": "",
+      "base": "tällainen",
+      "he": "this kind of (partitive)"
+     },
+     {
+      "w": "irto",
+      "p": "",
+      "base": "irto",
+      "he": "loose"
+     },
+     {
+      "w": "booteria",
+      "p": ",",
+      "base": "booteri",
+      "he": "powder (colloquial)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I am (colloquial)"
+     },
+     {
+      "w": "oon",
+      "p": "",
+      "base": "olla",
+      "he": "am"
+     },
+     {
+      "w": "tosiaan",
+      "p": "",
+      "base": "tosiaan",
+      "he": "indeed"
+     },
+     {
+      "w": "menossa",
+      "p": "",
+      "base": "mennä",
+      "he": "going"
+     },
+     {
+      "w": "naimisiin",
+      "p": "",
+      "base": "naimisiin",
+      "he": "married"
+     },
+     {
+      "w": "ens",
+      "p": "",
+      "base": "ensi",
+      "he": "next"
+     },
+     {
+      "w": "kesänä",
+      "p": "",
+      "base": "kesä",
+      "he": "in summer (essive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "haluisin",
+      "p": "",
+      "base": "haluta",
+      "he": "would like"
+     },
+     {
+      "w": "tehdä",
+      "p": "",
+      "base": "tehdä",
+      "he": "to do"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial)"
+     },
+     {
+      "w": "meikin",
+      "p": "",
+      "base": "meikki",
+      "he": "makeup (genitive)"
+     },
+     {
+      "w": "ite",
+      "p": ".",
+      "base": "itse",
+      "he": "myself"
+     }
+    ]
+   },
+   {
+    "start": 792.42,
+    "end": 802.52,
+    "fi": "Niin jos sulla on mitään vinkkejä, jos sä oot meikannut sun omiin häihin, niin kuulesin mielelläni vinkkejä, koska mun pitäisi alkaa testailemaan, että mikä kestää ja mikä ei.",
+    "he": "So if you have any tips, if you have done your makeup for your own wedding, I would gladly hear tips, because I should start testing what lasts and what doesn't.",
+    "std": "Niin jos sinulla on mitään vinkkejä, jos sinä olet meikannut sinun omiin häihisi, niin kuulisin mielelläni vinkkejä, koska minun pitäisi alkaa testailemaan, että mikä kestää ja mikä ei.",
+    "words": [
+     {
+      "w": "Niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "sulla",
+      "p": "",
+      "base": "sinä",
+      "he": "you have (adessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "have"
+     },
+     {
+      "w": "mitään",
+      "p": "",
+      "base": "mikään",
+      "he": "any (partitive)"
+     },
+     {
+      "w": "vinkkejä",
+      "p": ",",
+      "base": "vinkki",
+      "he": "tips (partitive plural)"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you"
+     },
+     {
+      "w": "oot",
+      "p": "",
+      "base": "olla",
+      "he": "have"
+     },
+     {
+      "w": "meikannut",
+      "p": "",
+      "base": "meikata",
+      "he": "done makeup"
+     },
+     {
+      "w": "sun",
+      "p": "",
+      "base": "sinä",
+      "he": "your (colloquial)"
+     },
+     {
+      "w": "omiin",
+      "p": "",
+      "base": "oma",
+      "he": "own (illative plural)"
+     },
+     {
+      "w": "häihin",
+      "p": ",",
+      "base": "häät",
+      "he": "to wedding (illative plural)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "kuulesin",
+      "p": "",
+      "base": "kuulla",
+      "he": "would hear (colloquial)"
+     },
+     {
+      "w": "mielelläni",
+      "p": "",
+      "base": "mieli",
+      "he": "gladly (inessive + possessive)"
+     },
+     {
+      "w": "vinkkejä",
+      "p": ",",
+      "base": "vinkki",
+      "he": "tips (partitive plural)"
+     },
+     {
+      "w": "koska",
+      "p": "",
+      "base": "koska",
+      "he": "because"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "I (genitive)"
+     },
+     {
+      "w": "pitäisi",
+      "p": "",
+      "base": "pitää",
+      "he": "should"
+     },
+     {
+      "w": "alkaa",
+      "p": "",
+      "base": "alkaa",
+      "he": "to start"
+     },
+     {
+      "w": "testailemaan",
+      "p": ",",
+      "base": "testailla",
+      "he": "testing"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "what"
+     },
+     {
+      "w": "kestää",
+      "p": "",
+      "base": "kestää",
+      "he": "lasts"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "what"
+     },
+     {
+      "w": "ei",
+      "p": ".",
+      "base": "ei",
+      "he": "doesn't"
+     }
+    ]
+   },
+   {
+    "start": 803.76,
+    "end": 805.52,
+    "fi": "Ja sitten tätä setting spraytä.",
+    "he": "And then this setting spray.",
+    "std": "Ja sitten tätä setting spraytä.",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "Ja",
+      "he": ""
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": ""
+     },
+     {
+      "w": "tätä",
+      "p": "",
+      "base": "tätä",
+      "he": ""
+     },
+     {
+      "w": "setting",
+      "p": "",
+      "base": "setting",
+      "he": ""
+     },
+     {
+      "w": "spraytä",
+      "p": ".",
+      "base": "spraytä",
+      "he": ""
+     }
+    ]
+   },
+   {
+    "start": 807.44,
+    "end": 815.26,
+    "fi": "Meidän perheen trigger warning lemmikin menetys, jos haluut skippaa vähän eteenpäin.",
+    "he": "Our family's trigger warning pet's loss, if you want to skip ahead a bit.",
+    "std": "Meidän perheen trigger warning lemmikin menetys, jos haluat skipata vähän eteenpäin.",
+    "words": [
+     {
+      "w": "Meidän",
+      "p": "",
+      "base": "minä",
+      "he": "our (colloquial)"
+     },
+     {
+      "w": "perheen",
+      "p": "",
+      "base": "perhe",
+      "he": "family (genitive)"
+     },
+     {
+      "w": "trigger",
+      "p": "",
+      "base": "trigger warning",
+      "he": "trigger warning"
+     },
+     {
+      "w": "warning",
+      "p": "",
+      "base": "trigger warning",
+      "he": "warning"
+     },
+     {
+      "w": "lemmikin",
+      "p": "",
+      "base": "lemmikki",
+      "he": "pet's (genitive)"
+     },
+     {
+      "w": "menetys",
+      "p": ",",
+      "base": "menetys",
+      "he": "loss"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "haluut",
+      "p": "",
+      "base": "haluta",
+      "he": "you want"
+     },
+     {
+      "w": "skippaa",
+      "p": "",
+      "base": "skipata",
+      "he": "skip"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a bit"
+     },
+     {
+      "w": "eteenpäin",
+      "p": ".",
+      "base": "eteenpäin",
+      "he": "ahead"
+     }
+    ]
+   },
+   {
+    "start": 815.26,
+    "end": 823.46,
+    "fi": "Mutta ihan lyhyesti siis meikkiin liittyen, niin mä oon yleensä ottanut aina joka joului semmosen joulukuvan Namin kanssa.",
+    "he": "But quite briefly then related to makeup, I have usually always taken every Christmas some kind of Christmas picture with Nami.",
+    "std": "Mutta ihan lyhyesti siis meikkiin liittyen, niin minä olen yleensä ottanut aina joka joulu semmoisen joulukuvan Namin kanssa.",
+    "words": [
+     {
+      "w": "Mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "quite"
+     },
+     {
+      "w": "lyhyesti",
+      "p": "",
+      "base": "lyhyesti",
+      "he": "briefly"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "so"
+     },
+     {
+      "w": "meikkiin",
+      "p": "",
+      "base": "meikki",
+      "he": "makeup (illative)"
+     },
+     {
+      "w": "liittyen",
+      "p": ",",
+      "base": "liittyä",
+      "he": "related"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "oon",
+      "p": "",
+      "base": "olla",
+      "he": "have"
+     },
+     {
+      "w": "yleensä",
+      "p": "",
+      "base": "yleensä",
+      "he": "usually"
+     },
+     {
+      "w": "ottanut",
+      "p": "",
+      "base": "ottaa",
+      "he": "taken"
+     },
+     {
+      "w": "aina",
+      "p": "",
+      "base": "aina",
+      "he": "always"
+     },
+     {
+      "w": "joka",
+      "p": "",
+      "base": "joka",
+      "he": "every"
+     },
+     {
+      "w": "joului",
+      "p": "",
+      "base": "joulu",
+      "he": "Christmas (colloquial essive)"
+     },
+     {
+      "w": "semmosen",
+      "p": "",
+      "base": "semmoinen",
+      "he": "some kind of (colloquial partitive)"
+     },
+     {
+      "w": "joulukuvan",
+      "p": "",
+      "base": "joulukuva",
+      "he": "Christmas picture (partitive)"
+     },
+     {
+      "w": "Namin",
+      "p": "",
+      "base": "Nami",
+      "he": "Nami's (genitive)"
+     },
+     {
+      "w": "kanssa",
+      "p": ".",
+      "base": "kanssa",
+      "he": "with"
+     }
+    ]
+   },
+   {
+    "start": 824.1,
+    "end": 835.18,
+    "fi": "Niin sitten nyt tänä vuonna, kun häntä ei enää ollut, kun hän menehtyi siis maaliskuussa, niin sitten jotenkin mulla hittasi se, kun mä menin ottaa sitä joulukuvaa, että häntä ei enää ole.",
+    "he": "So then now this year, when she wasn't here anymore, since she passed away in March, then somehow it hit me, when I went to take that Christmas picture, that she is no longer here.",
+    "std": "Niin sitten nyt tänä vuonna, kun häntä ei enää ollut, kun hän menehtyi siis maaliskuussa, niin sitten jotenkin minulla hittasi se, kun minä menin ottamaan sitä joulukuvaa, että häntä ei enää ole.",
+    "words": [
+     {
+      "w": "Niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "tänä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (essive)"
+     },
+     {
+      "w": "vuonna",
+      "p": ",",
+      "base": "vuosi",
+      "he": "year (essive)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "häntä",
+      "p": "",
+      "base": "hän",
+      "he": "her (partitive)"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "wasn't"
+     },
+     {
+      "w": "enää",
+      "p": "",
+      "base": "enää",
+      "he": "anymore"
+     },
+     {
+      "w": "ollut",
+      "p": ",",
+      "base": "olla",
+      "he": "been"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "hän",
+      "p": "",
+      "base": "hän",
+      "he": "she"
+     },
+     {
+      "w": "menehtyi",
+      "p": "",
+      "base": "menehtyä",
+      "he": "passed away"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "so"
+     },
+     {
+      "w": "maaliskuussa",
+      "p": ",",
+      "base": "maaliskuu",
+      "he": "in March (inessive)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "jotenkin",
+      "p": "",
+      "base": "jotenkin",
+      "he": "somehow"
+     },
+     {
+      "w": "mulla",
+      "p": "",
+      "base": "minä",
+      "he": "I had (adessive)"
+     },
+     {
+      "w": "hittasi",
+      "p": "",
+      "base": "hitata",
+      "he": "hit"
+     },
+     {
+      "w": "se",
+      "p": ",",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "menin",
+      "p": "",
+      "base": "mennä",
+      "he": "went"
+     },
+     {
+      "w": "ottaa",
+      "p": "",
+      "base": "ottaa",
+      "he": "to take (colloquial)"
+     },
+     {
+      "w": "sitä",
+      "p": "",
+      "base": "se",
+      "he": "that (partitive)"
+     },
+     {
+      "w": "joulukuvaa",
+      "p": ",",
+      "base": "joulukuva",
+      "he": "Christmas picture (partitive)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "häntä",
+      "p": "",
+      "base": "hän",
+      "he": "her (partitive)"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "is not"
+     },
+     {
+      "w": "enää",
+      "p": "",
+      "base": "enää",
+      "he": "anymore"
+     },
+     {
+      "w": "ole",
+      "p": ".",
+      "base": "olla",
+      "he": "is"
+     }
+    ]
+   },
+   {
+    "start": 835.18,
+    "end": 843.9,
+    "fi": "että mä olin yksin siinä kuvassa niin sit mua tietenkin alkoi itkettää niin ei edes jäänyt pahasti mitään semmosia",
+    "he": "that I was alone in that picture so then I naturally started to cry so there didn't even stay badly anything like that",
+    "std": "että minä olin yksin siinä kuvassa niin sitten minua tietenkin alkoi itkettää niin ei edes jäänyt pahasti mitään semmoisia",
+    "words": [
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "olin",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "yksin",
+      "p": "",
+      "base": "yksin",
+      "he": "alone"
+     },
+     {
+      "w": "siinä",
+      "p": "",
+      "base": "se",
+      "he": "that (inessive)"
+     },
+     {
+      "w": "kuvassa",
+      "p": "",
+      "base": "kuva",
+      "he": "picture (inessive)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then (colloquial)"
+     },
+     {
+      "w": "mua",
+      "p": "",
+      "base": "minä",
+      "he": "me (colloquial partitive)"
+     },
+     {
+      "w": "tietenkin",
+      "p": "",
+      "base": "tietenkin",
+      "he": "naturally"
+     },
+     {
+      "w": "alkoi",
+      "p": "",
+      "base": "alkaa",
+      "he": "started"
+     },
+     {
+      "w": "itkettää",
+      "p": "",
+      "base": "itkettää",
+      "he": "to cry"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "didn't"
+     },
+     {
+      "w": "edes",
+      "p": "",
+      "base": "edes",
+      "he": "even"
+     },
+     {
+      "w": "jäänyt",
+      "p": "",
+      "base": "jäädä",
+      "he": "stay"
+     },
+     {
+      "w": "pahasti",
+      "p": "",
+      "base": "pahasti",
+      "he": "badly"
+     },
+     {
+      "w": "mitään",
+      "p": "",
+      "base": "mikään",
+      "he": "anything (partitive)"
+     },
+     {
+      "w": "semmosia",
+      "p": "",
+      "base": "semmoinen",
+      "he": "like that (colloquial partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 843.9,
+    "end": 855.58,
+    "fi": "niin se oli testi, että miten tää setting spray pitää siinä mielessä mut mä oon tykännyt tästä tää jättää aika tällasen",
+    "he": "so it was a test, of how this setting spray holds in that sense but I've liked this this leaves quite this kind of",
+    "std": "niin se oli testi, että miten tämä setting spray pitää siinä mielessä mutta minä olen tykännyt tästä tämä jättää aika tällaisen",
+    "words": [
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": ""
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": ""
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "oli",
+      "he": ""
+     },
+     {
+      "w": "testi",
+      "p": ",",
+      "base": "testi",
+      "he": ""
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": ""
+     },
+     {
+      "w": "miten",
+      "p": "",
+      "base": "miten",
+      "he": ""
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tää",
+      "he": ""
+     },
+     {
+      "w": "setting",
+      "p": "",
+      "base": "setting",
+      "he": ""
+     },
+     {
+      "w": "spray",
+      "p": "",
+      "base": "spray",
+      "he": ""
+     },
+     {
+      "w": "pitää",
+      "p": "",
+      "base": "pitää",
+      "he": ""
+     },
+     {
+      "w": "siinä",
+      "p": "",
+      "base": "siinä",
+      "he": ""
+     },
+     {
+      "w": "mielessä",
+      "p": "",
+      "base": "mielessä",
+      "he": ""
+     },
+     {
+      "w": "mut",
+      "p": "",
+      "base": "mut",
+      "he": ""
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "mä",
+      "he": ""
+     },
+     {
+      "w": "oon",
+      "p": "",
+      "base": "oon",
+      "he": ""
+     },
+     {
+      "w": "tykännyt",
+      "p": "",
+      "base": "tykännyt",
+      "he": ""
+     },
+     {
+      "w": "tästä",
+      "p": "",
+      "base": "tästä",
+      "he": ""
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tää",
+      "he": ""
+     },
+     {
+      "w": "jättää",
+      "p": "",
+      "base": "jättää",
+      "he": ""
+     },
+     {
+      "w": "aika",
+      "p": "",
+      "base": "aika",
+      "he": ""
+     },
+     {
+      "w": "tällasen",
+      "p": "",
+      "base": "tällasen",
+      "he": ""
+     }
+    ]
+   },
+   {
+    "start": 857.0,
+    "end": 857.76,
+    "fi": "mattasen",
+    "he": "matte",
+    "std": "mattaisen",
+    "words": [
+     {
+      "w": "mattasen",
+      "p": "",
+      "base": "mattainen",
+      "he": "matte (genitive)"
+     }
+    ]
+   },
+   {
+    "start": 859.12,
+    "end": 859.88,
+    "fi": "pohjan",
+    "he": "base",
+    "std": "pohjan",
+    "words": [
+     {
+      "w": "pohjan",
+      "p": "",
+      "base": "pohja",
+      "he": "base (genitive)"
+     }
+    ]
+   },
+   {
+    "start": 862.04,
+    "end": 875.08,
+    "fi": "Ja jos et tiennyt, niin mä kuvaan tän myös tän jälkeen englanniksi, että jos sä haluut katsoa tän videon uudestaan englannin kielellä, niin mä voin linkata sen tonne kommenttiin kanssa.",
+    "he": "And if you didn't know, then I'm filming this also after this in English, that if you want to watch this video again in the English language, then I can link it there in the comment as well.",
+    "std": "Ja jos et tiennyt, niin minä kuvaan tämän myös tämän jälkeen englanniksi, että jos sä haluat katsoa tämän videon uudestaan englannin kielellä, niin minä voin linkata sen tonne kommenttiin kanssa.",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "ei",
+      "he": "not (negative verb, 2nd sg.)"
+     },
+     {
+      "w": "tiennyt",
+      "p": ",",
+      "base": "tietää",
+      "he": "knew (past participle)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "kuvaan",
+      "p": "",
+      "base": "kuvata",
+      "he": "filming"
+     },
+     {
+      "w": "tän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "myös",
+      "p": "",
+      "base": "myös",
+      "he": "also"
+     },
+     {
+      "w": "tän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "jälkeen",
+      "p": "",
+      "base": "jälkeen",
+      "he": "after"
+     },
+     {
+      "w": "englanniksi",
+      "p": ",",
+      "base": "englanniksi",
+      "he": "in English"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial)"
+     },
+     {
+      "w": "haluut",
+      "p": "",
+      "base": "haluta",
+      "he": "want (colloquial)"
+     },
+     {
+      "w": "katsoa",
+      "p": "",
+      "base": "katsoa",
+      "he": "to watch"
+     },
+     {
+      "w": "tän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "videon",
+      "p": "",
+      "base": "video",
+      "he": "video (partitive)"
+     },
+     {
+      "w": "uudestaan",
+      "p": "",
+      "base": "uudestaan",
+      "he": "again"
+     },
+     {
+      "w": "englannin",
+      "p": "",
+      "base": "englanti",
+      "he": "English (genitive)"
+     },
+     {
+      "w": "kielellä",
+      "p": ",",
+      "base": "kieli",
+      "he": "language (adessive)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "then"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "voin",
+      "p": "",
+      "base": "voida",
+      "he": "can"
+     },
+     {
+      "w": "linkata",
+      "p": "",
+      "base": "linkata",
+      "he": "to link"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "tonne",
+      "p": "",
+      "base": "tuonne",
+      "he": "there (to that place)"
+     },
+     {
+      "w": "kommenttiin",
+      "p": "",
+      "base": "kommentti",
+      "he": "comment (illative)"
+     },
+     {
+      "w": "kanssa",
+      "p": ".",
+      "base": "kanssa",
+      "he": "with / as well"
+     }
+    ]
+   },
+   {
+    "start": 876.64,
+    "end": 881.52,
+    "fi": "Sitten meidän uuteen kotiin, kun siellä tulee alas sit sauna.",
+    "he": "Then to our new home, when there will be a sauna down there.",
+    "std": "Sitten meidän uuteen kotiin, kun siellä tulee alas sitten sauna.",
+    "words": [
+     {
+      "w": "Sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "meidän",
+      "p": "",
+      "base": "minä",
+      "he": "our (genitive)"
+     },
+     {
+      "w": "uuteen",
+      "p": "",
+      "base": "uusi",
+      "he": "new (illative)"
+     },
+     {
+      "w": "kotiin",
+      "p": ",",
+      "base": "koti",
+      "he": "home (illative)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "siellä",
+      "p": "",
+      "base": "siellä",
+      "he": "there"
+     },
+     {
+      "w": "tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "comes"
+     },
+     {
+      "w": "alas",
+      "p": "",
+      "base": "alas",
+      "he": "down"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then (colloquial)"
+     },
+     {
+      "w": "sauna",
+      "p": ".",
+      "base": "sauna",
+      "he": "sauna"
+     }
+    ]
+   },
+   {
+    "start": 884.04,
+    "end": 888.12,
+    "fi": "Niin tällainen sauna essentials basket.",
+    "he": "So this kind of sauna essentials basket.",
+    "std": "Niin tällainen sauna essentials basket.",
+    "words": [
+     {
+      "w": "Niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "tällainen",
+      "p": "",
+      "base": "tällainen",
+      "he": "this kind of"
+     },
+     {
+      "w": "sauna",
+      "p": "",
+      "base": "sauna",
+      "he": "sauna"
+     },
+     {
+      "w": "essentials",
+      "p": "",
+      "base": "essentials",
+      "he": "essentials"
+     },
+     {
+      "w": "basket",
+      "p": ".",
+      "base": "basket",
+      "he": "basket"
+     }
+    ]
+   },
+   {
+    "start": 888.12,
+    "end": 895.12,
+    "fi": "eli toi löylykiulu sitten tällänen saunatyyny",
+    "he": "meaning that sauna bucket then this kind of sauna pillow",
+    "std": "eli tuo löylykiulu sitten tällainen saunatyyny",
+    "words": [
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": "meaning"
+     },
+     {
+      "w": "toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial)"
+     },
+     {
+      "w": "löylykiulu",
+      "p": "",
+      "base": "löylykiulu",
+      "he": "sauna bucket"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "tällänen",
+      "p": "",
+      "base": "tällainen",
+      "he": "this kind of (colloquial)"
+     },
+     {
+      "w": "saunatyyny",
+      "p": "",
+      "base": "saunatyyny",
+      "he": "sauna pillow"
+     }
+    ]
+   },
+   {
+    "start": 896.12,
+    "end": 906.84,
+    "fi": "mä rakastan tämmösiä tyynyjä sitten no keittiöön tälläset niinkun keittiöön ratit",
+    "he": "I love pillows like these, then well for the kitchen these kind of like kitchen rags",
+    "std": "minä rakastan tämmöisiä tyynyjä, sitten no keittiöön tällaiset niin kuin keittiön rätit",
+    "words": [
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "rakastan",
+      "p": "",
+      "base": "rakastaa",
+      "he": "love"
+     },
+     {
+      "w": "tämmösiä",
+      "p": "",
+      "base": "tämmöinen",
+      "he": "this kind of (partitive plural, colloquial)"
+     },
+     {
+      "w": "tyynyjä",
+      "p": "",
+      "base": "tyyny",
+      "he": "pillow (partitive plural)"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "no",
+      "p": "",
+      "base": "no",
+      "he": "well"
+     },
+     {
+      "w": "keittiöön",
+      "p": "",
+      "base": "keittiö",
+      "he": "kitchen (illative)"
+     },
+     {
+      "w": "tälläset",
+      "p": "",
+      "base": "tällainen",
+      "he": "these kind of (colloquial)"
+     },
+     {
+      "w": "niinkun",
+      "p": "",
+      "base": "niin kuin",
+      "he": "like"
+     },
+     {
+      "w": "keittiöön",
+      "p": "",
+      "base": "keittiö",
+      "he": "kitchen (genitive)"
+     },
+     {
+      "w": "ratit",
+      "p": "",
+      "base": "rätti",
+      "he": "rags (colloquial plural)"
+     }
+    ]
+   },
+   {
+    "start": 908.12,
+    "end": 914.98,
+    "fi": "tollaset neutraalit mihin mä laitan tän silleen? vaikka tähän",
+    "he": "those neutral ones where I put this like? maybe here",
+    "std": "tollaset neutraalit mihin minä laitan tämän silleen? vaikka tähän",
+    "words": [
+     {
+      "w": "tollaset",
+      "p": "",
+      "base": "tuollainen",
+      "he": "those kind of (colloquial)"
+     },
+     {
+      "w": "neutraalit",
+      "p": "",
+      "base": "neutraali",
+      "he": "neutral (plural)"
+     },
+     {
+      "w": "mihin",
+      "p": "",
+      "base": "mikä",
+      "he": "where (illative)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "laitan",
+      "p": "",
+      "base": "laittaa",
+      "he": "put"
+     },
+     {
+      "w": "tän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "silleen",
+      "p": "?",
+      "base": "silleen",
+      "he": "like that (colloquial)"
+     },
+     {
+      "w": "vaikka",
+      "p": "",
+      "base": "vaikka",
+      "he": "for example"
+     },
+     {
+      "w": "tähän",
+      "p": "",
+      "base": "tämä",
+      "he": "here (illative)"
+     }
+    ]
+   },
+   {
+    "start": 915.74,
+    "end": 943.46,
+    "fi": "Sitten täällä on tää löylykauhaa, kauhaa, kupe, kupe, tällainen, sitten täällä on löylytuoksu, mikäs tuoksu tää on, sauna scent, korven kuiskeli, onks tää joku wilderness,",
+    "he": "Then here is this sauna ladle, ladle, cup, cup, this kind of, then here is a sauna scent, what scent is this, sauna scent, korven kuiskeli, is this some wilderness,",
+    "std": "Sitten täällä on tämä löylykauha, kauha, kuppi, kuppi, tällainen, sitten täällä on löylytuoksu, mikäs tuoksu tämä on, sauna scent, korven kuiskelu, onko tämä joku wilderness,",
+    "words": [
+     {
+      "w": "Sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "löylykauhaa",
+      "p": ",",
+      "base": "löylykauha",
+      "he": "sauna ladle (partitive)"
+     },
+     {
+      "w": "kauhaa",
+      "p": ",",
+      "base": "kauha",
+      "he": "ladle"
+     },
+     {
+      "w": "kupe",
+      "p": ",",
+      "base": "kuppi",
+      "he": "cup (misspelled/colloquial)"
+     },
+     {
+      "w": "kupe",
+      "p": ",",
+      "base": "kuppi",
+      "he": "cup (misspelled/colloquial)"
+     },
+     {
+      "w": "tällainen",
+      "p": ",",
+      "base": "tällainen",
+      "he": "this kind of"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "löylytuoksu",
+      "p": ",",
+      "base": "löylytuoksu",
+      "he": "sauna scent"
+     },
+     {
+      "w": "mikäs",
+      "p": "",
+      "base": "mikä",
+      "he": "what (+ -s suffix)"
+     },
+     {
+      "w": "tuoksu",
+      "p": "",
+      "base": "tuoksu",
+      "he": "scent"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "on",
+      "p": ",",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "sauna",
+      "p": "",
+      "base": "sauna",
+      "he": "sauna"
+     },
+     {
+      "w": "scent",
+      "p": ",",
+      "base": "scent",
+      "he": "scent"
+     },
+     {
+      "w": "korven",
+      "p": "",
+      "base": "korpi",
+      "he": "wilderness (genitive)"
+     },
+     {
+      "w": "kuiskeli",
+      "p": ",",
+      "base": "kuiskia",
+      "he": "whispering (colloquial derivation)"
+     },
+     {
+      "w": "onks",
+      "p": "",
+      "base": "olla",
+      "he": "is (+ -ko question suffix)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "joku",
+      "p": "",
+      "base": "joku",
+      "he": "some"
+     },
+     {
+      "w": "wilderness",
+      "p": ",",
+      "base": "wilderness",
+      "he": "wilderness"
+     }
+    ]
+   },
+   {
+    "start": 944.98,
+    "end": 947.62,
+    "fi": "Transforest lukee tossa, eli varmaan joku semmonen metsätuoksu.",
+    "he": "Transforest it reads there, so probably some kind of forest scent.",
+    "std": "Transforest lukee tossa, eli varmaan joku semmonen metsätuoksu.",
+    "words": [
+     {
+      "w": "Transforest",
+      "p": "",
+      "base": "Transforest",
+      "he": "Transforest"
+     },
+     {
+      "w": "lukee",
+      "p": "",
+      "base": "lukea",
+      "he": "reads"
+     },
+     {
+      "w": "tossa",
+      "p": ",",
+      "base": "tuossa",
+      "he": "there (colloquial)"
+     },
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": "meaning"
+     },
+     {
+      "w": "varmaan",
+      "p": "",
+      "base": "varmaan",
+      "he": "probably"
+     },
+     {
+      "w": "joku",
+      "p": "",
+      "base": "joku",
+      "he": "some"
+     },
+     {
+      "w": "semmonen",
+      "p": "",
+      "base": "semmoinen",
+      "he": "that kind of (colloquial)"
+     },
+     {
+      "w": "metsätuoksu",
+      "p": ".",
+      "base": "metsätuoksu",
+      "he": "forest scent"
+     }
+    ]
+   },
+   {
+    "start": 948.08,
+    "end": 953.72,
+    "fi": "Sitten täällä oli tää, mikä tää on, lämpömittari, saunamittari.",
+    "he": "Then here was this, what is this, thermometer, sauna meter.",
+    "std": "Sitten täällä oli tämä, mikä tämä on, lämpömittari, saunamittari.",
+    "words": [
+     {
+      "w": "Sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "tää",
+      "p": ",",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "mikä",
+      "p": "",
+      "base": "mikä",
+      "he": "what"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "on",
+      "p": ",",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "lämpömittari",
+      "p": ",",
+      "base": "lämpömittari",
+      "he": "thermometer"
+     },
+     {
+      "w": "saunamittari",
+      "p": ".",
+      "base": "saunamittari",
+      "he": "sauna thermometer"
+     }
+    ]
+   },
+   {
+    "start": 954.9,
+    "end": 958.84,
+    "fi": "Ja matching-pefletit tohon tyynyyn.",
+    "he": "And matching seat covers for that pillow.",
+    "std": "Ja matching-pefletit tohon tyynyyn.",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "matching-pefletit",
+      "p": "",
+      "base": "matching-pefletti",
+      "he": "matching seat covers (colloquial plural)"
+     },
+     {
+      "w": "tohon",
+      "p": "",
+      "base": "tuohon",
+      "he": "to that (colloquial)"
+     },
+     {
+      "w": "tyynyyn",
+      "p": ".",
+      "base": "tyyny",
+      "he": "pillow (illative)"
+     }
+    ]
+   },
+   {
+    "start": 960.22,
+    "end": 961.68,
+    "fi": "Lähden ne korin pois.",
+    "he": "[unclear transcription] those basket away.",
+    "std": "Lähden ne korin pois.",
+    "words": [
+     {
+      "w": "Lähden",
+      "p": "",
+      "base": "lähteä",
+      "he": "leaving (misheard/garbled)"
+     },
+     {
+      "w": "ne",
+      "p": "",
+      "base": "se",
+      "he": "those (plural)"
+     },
+     {
+      "w": "korin",
+      "p": "",
+      "base": "kori",
+      "he": "basket (genitive/partitive)"
+     },
+     {
+      "w": "pois",
+      "p": ".",
+      "base": "pois",
+      "he": "away"
+     }
+    ]
+   },
+   {
+    "start": 963.66,
+    "end": 964.76,
+    "fi": "Korin kussista.",
+    "he": "[unclear transcription] of the basket.",
+    "std": "Korin kussista.",
+    "words": [
+     {
+      "w": "Korin",
+      "p": "",
+      "base": "kori",
+      "he": "basket (genitive)"
+     },
+     {
+      "w": "kussista",
+      "p": ".",
+      "base": "kussi",
+      "he": "piss (slang, inessive, garbled)"
+     }
+    ]
+   },
+   {
+    "start": 966.48,
+    "end": 967.68,
+    "fi": "Kipon, kuloisen.",
+    "he": "[unclear transcription] of the bowl, of the aged.",
+    "std": "Kipon, kuloisen.",
+    "words": [
+     {
+      "w": "Kipon",
+      "p": ",",
+      "base": "kippo",
+      "he": "bowl (genitive)"
+     },
+     {
+      "w": "kuloisen",
+      "p": ".",
+      "base": "kuloinen",
+      "he": "aged / shabby (genitive)"
+     }
+    ]
+   },
+   {
+    "start": 969.34,
+    "end": 970.56,
+    "fi": "Tonne selän taakse.",
+    "he": "There behind the back.",
+    "std": "Tonne selän taakse.",
+    "words": [
+     {
+      "w": "Tonne",
+      "p": "",
+      "base": "tonne",
+      "he": "there (to that place, colloquial)"
+     },
+     {
+      "w": "selän",
+      "p": "",
+      "base": "selkä",
+      "he": "back (genitive)"
+     },
+     {
+      "w": "taakse",
+      "p": ".",
+      "base": "taakse",
+      "he": "behind"
+     }
+    ]
+   },
+   {
+    "start": 970.56,
+    "end": 976.72,
+    "fi": "Mutta niin, siellä meidän uudessa kodissa on sitten sauna, niin toi pääsee sinne.",
+    "he": "But well, there in our new home there is then a sauna, so that gets to go there.",
+    "std": "Mutta niin, siellä meidän uudessa kodissa on sitten sauna, niin tuo pääsee sinne.",
+    "words": [
+     {
+      "w": "Mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "niin",
+      "p": ",",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "siellä",
+      "p": "",
+      "base": "siellä",
+      "he": "there"
+     },
+     {
+      "w": "meidän",
+      "p": "",
+      "base": "minä",
+      "he": "our (genitive)"
+     },
+     {
+      "w": "uudessa",
+      "p": "",
+      "base": "uusi",
+      "he": "new (inessive)"
+     },
+     {
+      "w": "kodissa",
+      "p": "",
+      "base": "koti",
+      "he": "home (inessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "sauna",
+      "p": ",",
+      "base": "sauna",
+      "he": "sauna"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial)"
+     },
+     {
+      "w": "pääsee",
+      "p": "",
+      "base": "päästä",
+      "he": "gets to"
+     },
+     {
+      "w": "sinne",
+      "p": ".",
+      "base": "sinne",
+      "he": "there"
+     }
+    ]
+   },
+   {
+    "start": 978.6,
+    "end": 983.02,
+    "fi": "Sitten sain Ritualssin tällaisen lahjasetin.",
+    "he": "Then I got this gift set from Rituals.",
+    "std": "Sitten sain Ritualsin tällaisen lahjasetin.",
+    "words": [
+     {
+      "w": "Sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "sain",
+      "p": "",
+      "base": "saada",
+      "he": "got"
+     },
+     {
+      "w": "Ritualssin",
+      "p": "",
+      "base": "Rituals",
+      "he": "Rituals (genitive, colloquial spelling)"
+     },
+     {
+      "w": "tällaisen",
+      "p": "",
+      "base": "tällainen",
+      "he": "this kind of (genitive)"
+     },
+     {
+      "w": "lahjasetin",
+      "p": ".",
+      "base": "lahjasetti",
+      "he": "gift set (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 986.96,
+    "end": 991.0,
+    "fi": "Ja tässä on ihan tätä, onks tää nyt samettia vai mitä tää on?",
+    "he": "And here is quite this, is this now velvet or what is this?",
+    "std": "Ja tässä on ihan tätä, onko tämä nyt samettia vai mitä tämä on?",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "tässä",
+      "p": "",
+      "base": "tässä",
+      "he": "here"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "ihan",
+      "p": "",
+      "base": "ihan",
+      "he": "quite"
+     },
+     {
+      "w": "tätä",
+      "p": ",",
+      "base": "tämä",
+      "he": "this (partitive)"
+     },
+     {
+      "w": "onks",
+      "p": "",
+      "base": "olla",
+      "he": "is (+ -ko question suffix)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "samettia",
+      "p": "",
+      "base": "sametti",
+      "he": "velvet (partitive)"
+     },
+     {
+      "w": "vai",
+      "p": "",
+      "base": "vai",
+      "he": "or"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this"
+     },
+     {
+      "w": "on",
+      "p": "?",
+      "base": "olla",
+      "he": "is"
+     }
+    ]
+   },
+   {
+    "start": 991.96,
+    "end": 993.08,
+    "fi": "Tää kansi.",
+    "he": "This lid.",
+    "std": "Tämä kansi.",
+    "words": [
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "kansi",
+      "p": ".",
+      "base": "kansi",
+      "he": "lid"
+     }
+    ]
+   },
+   {
+    "start": 997.54,
+    "end": 999.82,
+    "fi": "Niin, mä nopeesti näytin mitä täällä oli.",
+    "he": "So, I quickly showed what was here.",
+    "std": "Niin, minä nopeasti näytin, mitä täällä oli.",
+    "words": [
+     {
+      "w": "Niin",
+      "p": ",",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "nopeesti",
+      "p": "",
+      "base": "nopeasti",
+      "he": "quickly"
+     },
+     {
+      "w": "näytin",
+      "p": "",
+      "base": "näyttää",
+      "he": "showed"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "what (partitive)"
+     },
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "oli",
+      "p": ".",
+      "base": "olla",
+      "he": "was"
+     }
+    ]
+   },
+   {
+    "start": 1001.12,
+    "end": 1008.52,
+    "fi": "Tää on Ritual of Yosakura Eri, eli Cherish the Night.",
+    "he": "This is the Ritual of Yosakura Eri, meaning Cherish the Night.",
+    "std": "Tämä on The Ritual of Yosakura Eri, eli Cherish the Night.",
+    "words": [
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "Ritual",
+      "p": "",
+      "base": "Ritual",
+      "he": "Ritual"
+     },
+     {
+      "w": "of",
+      "p": "",
+      "base": "of",
+      "he": "of"
+     },
+     {
+      "w": "Yosakura",
+      "p": "",
+      "base": "Yosakura",
+      "he": "Yosakura"
+     },
+     {
+      "w": "Eri",
+      "p": ",",
+      "base": "Eri",
+      "he": "Eri"
+     },
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": "meaning"
+     },
+     {
+      "w": "Cherish",
+      "p": "",
+      "base": "Cherish",
+      "he": "Cherish"
+     },
+     {
+      "w": "the",
+      "p": "",
+      "base": "the",
+      "he": "the"
+     },
+     {
+      "w": "Night",
+      "p": ".",
+      "base": "Night",
+      "he": "Night"
+     }
+    ]
+   },
+   {
+    "start": 1010.64,
+    "end": 1015.2,
+    "fi": "Sakura Bedrocks, eli tämmöinen kaisuhumeli.",
+    "he": "Sakura Bedrocks, meaning this kind of a hug buddy.",
+    "std": "Sakura Bedrocks, eli tällainen kaisuhumeli.",
+    "words": [
+     {
+      "w": "Sakura",
+      "p": "",
+      "base": "Sakura",
+      "he": "Sakura"
+     },
+     {
+      "w": "Bedrocks",
+      "p": ",",
+      "base": "Bedrocks",
+      "he": "Bedrocks"
+     },
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": "meaning"
+     },
+     {
+      "w": "tämmöinen",
+      "p": "",
+      "base": "tämmöinen",
+      "he": "this kind of (colloquial)"
+     },
+     {
+      "w": "kaisuhumeli",
+      "p": ".",
+      "base": "kaisuhumeli",
+      "he": "hug buddy (garbled/slang)"
+     }
+    ]
+   },
+   {
+    "start": 1019.64,
+    "end": 1021.54,
+    "fi": "Tällainen setti.",
+    "he": "This kind of set.",
+    "std": "Tällainen setti.",
+    "words": [
+     {
+      "w": "Tällainen",
+      "p": "",
+      "base": "tällainen",
+      "he": "this kind of"
+     },
+     {
+      "w": "setti",
+      "p": ".",
+      "base": "setti",
+      "he": "set"
+     }
+    ]
+   },
+   {
+    "start": 1021.62,
+    "end": 1025.64,
+    "fi": "Eli täällä on Hair and Body Mist.",
+    "he": "So here is Hair and Body Mist.",
+    "std": "Eli täällä on Hair and Body Mist.",
+    "words": [
+     {
+      "w": "Eli",
+      "p": "",
+      "base": "eli",
+      "he": "meaning"
+     },
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "Hair",
+      "p": "",
+      "base": "Hair",
+      "he": "Hair"
+     },
+     {
+      "w": "and",
+      "p": "",
+      "base": "and",
+      "he": "and"
+     },
+     {
+      "w": "Body",
+      "p": "",
+      "base": "Body",
+      "he": "Body"
+     },
+     {
+      "w": "Mist",
+      "p": ".",
+      "base": "Mist",
+      "he": "Mist"
+     }
+    ]
+   },
+   {
+    "start": 1026.84,
+    "end": 1029.2,
+    "fi": "Sitten täällä on Body Cream.",
+    "he": "Then here is Body Cream.",
+    "std": "Sitten täällä on Body Cream.",
+    "words": [
+     {
+      "w": "Sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "täällä",
+      "p": "",
+      "base": "täällä",
+      "he": "here"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "Body",
+      "p": "",
+      "base": "Body",
+      "he": "Body"
+     },
+     {
+      "w": "Cream",
+      "p": ".",
+      "base": "Cream",
+      "he": "Cream"
+     }
+    ]
+   },
+   {
+    "start": 1030.56,
+    "end": 1038.38,
+    "fi": "body scrub, eli sellanen kuorintajuttu kuorintaaine, voide",
+    "he": "body scrub, meaning that kind of scrubbing thing, exfoliating product, cream",
+    "std": "body scrub, eli sellainen kuorintajuttu, kuorinta-aine, voide",
+    "words": [
+     {
+      "w": "body",
+      "p": "",
+      "base": "body",
+      "he": "body"
+     },
+     {
+      "w": "scrub",
+      "p": ",",
+      "base": "scrub",
+      "he": "scrub"
+     },
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": "meaning"
+     },
+     {
+      "w": "sellanen",
+      "p": "",
+      "base": "sellainen",
+      "he": "that kind of (colloquial)"
+     },
+     {
+      "w": "kuorintajuttu",
+      "p": "",
+      "base": "kuorintajuttu",
+      "he": "scrubbing thing"
+     },
+     {
+      "w": "kuorintaaine",
+      "p": ",",
+      "base": "kuorintaaine",
+      "he": "exfoliating product"
+     },
+     {
+      "w": "voide",
+      "p": "",
+      "base": "voide",
+      "he": "cream"
+     }
+    ]
+   },
+   {
+    "start": 1038.38,
+    "end": 1046.76,
+    "fi": "ja sitten foaming shower cream, eli sellanen vaahtoava kylpy suihkukehli",
+    "he": "and then foaming shower cream, meaning that kind of foaming bath shower [unclear word]",
+    "std": "ja sitten foaming shower cream, eli sellainen vaahtoava kylpy- suihkukehli",
+    "words": [
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "foaming",
+      "p": "",
+      "base": "foaming",
+      "he": "foaming"
+     },
+     {
+      "w": "shower",
+      "p": "",
+      "base": "shower",
+      "he": "shower"
+     },
+     {
+      "w": "cream",
+      "p": ",",
+      "base": "cream",
+      "he": "cream"
+     },
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": "meaning"
+     },
+     {
+      "w": "sellanen",
+      "p": "",
+      "base": "sellainen",
+      "he": "that kind of (colloquial)"
+     },
+     {
+      "w": "vaahtoava",
+      "p": "",
+      "base": "vaahtoava",
+      "he": "foaming"
+     },
+     {
+      "w": "kylpy",
+      "p": "",
+      "base": "kylpy",
+      "he": "bath"
+     },
+     {
+      "w": "suihkukehli",
+      "p": "",
+      "base": "suihkukehli",
+      "he": "[unclear transcription] shower [unclear]"
+     }
+    ]
+   },
+   {
+    "start": 1051.32,
+    "end": 1052.42,
+    "fi": "hienoja",
+    "he": "nice ones",
+    "std": "hienoja",
+    "words": [
+     {
+      "w": "hienoja",
+      "p": "",
+      "base": "hieno",
+      "he": "nice (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 1054.0,
+    "end": 1057.4,
+    "fi": "sellaisia, mä aloin ehkä tuoksuttaa kuudesta",
+    "he": "sort of, I started maybe smelling from six",
+    "std": "sellaisia, minä aloin ehkä tuoksuttaa kuudesta",
+    "words": [
+     {
+      "w": "sellaisia",
+      "p": ",",
+      "base": "sellainen",
+      "he": "that kind of (partitive plural, colloquial)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "aloin",
+      "p": "",
+      "base": "alkaa",
+      "he": "started (colloquial)"
+     },
+     {
+      "w": "ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "maybe"
+     },
+     {
+      "w": "tuoksuttaa",
+      "p": "",
+      "base": "tuoksuttaa",
+      "he": "to smell / to scent"
+     },
+     {
+      "w": "kuudesta",
+      "p": "",
+      "base": "kuusi",
+      "he": "six (elative)"
+     }
+    ]
+   },
+   {
+    "start": 1057.4,
+    "end": 1078.1,
+    "fi": "Mun mielestä oli tosi hyvän tuoksunen. Tää oli mun kumppanin onnemmilta ja sit mä sain myös Isaac Elliotin keikalle liput, kun ens elokuussa hänellä on se iso areenakeikka, niin sinne liput.",
+    "he": "I thought it smelled really good. This was from my partner's parents and then I also got tickets to an Isaac Elliot gig, when next August he has that big arena gig, so tickets to that.",
+    "std": "Mielestäni oli todella hyvän tuoksuinen. Tämä oli minun kumppanin vanhemmilta ja sitten minä sain myös Isaac Elliotin keikalle liput, kun ensi elokuussa hänellä on se iso areenakeikka, niin sinne liput.",
+    "words": [
+     {
+      "w": "Mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (genitive, colloquial)"
+     },
+     {
+      "w": "mielestä",
+      "p": "",
+      "base": "mieli",
+      "he": "opinion (elative + possessive suffix)"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "hyvän",
+      "p": "",
+      "base": "hyvä",
+      "he": "good (genitive)"
+     },
+     {
+      "w": "tuoksunen",
+      "p": ".",
+      "base": "tuoksunen",
+      "he": "scented (colloquial)"
+     },
+     {
+      "w": "Tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "was"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial)"
+     },
+     {
+      "w": "kumppanin",
+      "p": "",
+      "base": "kumppani",
+      "he": "partner (genitive)"
+     },
+     {
+      "w": "onnemmilta",
+      "p": "",
+      "base": "onnemmilta",
+      "he": "from parents (misheard/slang for vanhemmilta)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sit",
+      "p": "",
+      "base": "sitten",
+      "he": "then (colloquial)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "sain",
+      "p": "",
+      "base": "saada",
+      "he": "got"
+     },
+     {
+      "w": "myös",
+      "p": "",
+      "base": "myös",
+      "he": "also"
+     },
+     {
+      "w": "Isaac",
+      "p": "",
+      "base": "Isaac",
+      "he": "Isaac"
+     },
+     {
+      "w": "Elliotin",
+      "p": "",
+      "base": "Elliot",
+      "he": "Elliot (genitive)"
+     },
+     {
+      "w": "keikalle",
+      "p": "",
+      "base": "keikka",
+      "he": "gig (allative)"
+     },
+     {
+      "w": "liput",
+      "p": ",",
+      "base": "lippu",
+      "he": "tickets (plural)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "ens",
+      "p": "",
+      "base": "ensi",
+      "he": "next"
+     },
+     {
+      "w": "elokuussa",
+      "p": "",
+      "base": "elokuu",
+      "he": "August (inessive)"
+     },
+     {
+      "w": "hänellä",
+      "p": "",
+      "base": "hän",
+      "he": "he (adessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "has"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "that"
+     },
+     {
+      "w": "iso",
+      "p": "",
+      "base": "iso",
+      "he": "big"
+     },
+     {
+      "w": "areenakeikka",
+      "p": ",",
+      "base": "areenakeikka",
+      "he": "arena gig"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "sinne",
+      "p": "",
+      "base": "sinne",
+      "he": "there"
+     },
+     {
+      "w": "liput",
+      "p": ".",
+      "base": "lippu",
+      "he": "tickets (plural)"
+     }
+    ]
+   },
+   {
+    "start": 1081.48,
+    "end": 1089.82,
+    "fi": "Mä en siis yleensä kuuntele suomalaista, mutta se on varmaan silti hieno kokemus.",
+    "he": "So I don't usually listen to Finnish music, but it's probably still a cool experience.",
+    "std": "Minä en siis yleensä kuuntele suomalaista, mutta se on varmaan silti hieno kokemus.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "not (negative verb, 1st sg.)"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "so"
+     },
+     {
+      "w": "yleensä",
+      "p": "",
+      "base": "yleensä",
+      "he": "usually"
+     },
+     {
+      "w": "kuuntele",
+      "p": "",
+      "base": "kuunnella",
+      "he": "listen"
+     },
+     {
+      "w": "suomalaista",
+      "p": ",",
+      "base": "suomalainen",
+      "he": "Finnish (partitive, referring to music/stuff)"
+     },
+     {
+      "w": "mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "varmaan",
+      "p": "",
+      "base": "varmaan",
+      "he": "probably"
+     },
+     {
+      "w": "silti",
+      "p": "",
+      "base": "silti",
+      "he": "still"
+     },
+     {
+      "w": "hieno",
+      "p": "",
+      "base": "hieno",
+      "he": "cool"
+     },
+     {
+      "w": "kokemus",
+      "p": ".",
+      "base": "kokemus",
+      "he": "experience"
+     }
+    ]
+   },
+   {
+    "start": 1089.88,
+    "end": 1093.9,
+    "fi": "Mä oon ymmärtänyt, että Aisekeliatilla on tosi näyttävät keikat.",
+    "he": "I have understood that Aisekeliat has really impressive gigs.",
+    "std": "Minä olen ymmärtänyt, että Aisekeliatilla on tosi näyttävät keikat.",
+    "words": [
+     {
+      "w": "Mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "oon",
+      "p": "",
+      "base": "olla",
+      "he": "have (colloquial 1st pers. sg.)"
+     },
+     {
+      "w": "ymmärtänyt",
+      "p": ",",
+      "base": "ymmärtää",
+      "he": "understood"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "Aisekeliatilla",
+      "p": "",
+      "base": "Aisekeliat",
+      "he": "Aisekeliat (adessive)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "tosi",
+      "p": "",
+      "base": "tosi",
+      "he": "really"
+     },
+     {
+      "w": "näyttävät",
+      "p": "",
+      "base": "näyttävä",
+      "he": "impressive (plural)"
+     },
+     {
+      "w": "keikat",
+      "p": ".",
+      "base": "keikka",
+      "he": "gigs"
+     }
+    ]
+   },
+   {
+    "start": 1100.78,
+    "end": 1114.96,
+    "fi": "kun toi jasminisuihke, mitä mä suihkattelin aikasemmin, se huonetuoksu",
+    "he": "as that jasmine spray, which I was spraying earlier, that room fragrance",
+    "std": "kun tuo jasminisuihke, mitä minä suihkuttelin aikaisemmin, se huonetuoksu",
+    "words": [
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "as"
+     },
+     {
+      "w": "toi",
+      "p": "",
+      "base": "tuo",
+      "he": "that (colloquial)"
+     },
+     {
+      "w": "jasminisuihke",
+      "p": ",",
+      "base": "jasminisuihke",
+      "he": "jasmine spray"
+     },
+     {
+      "w": "mitä",
+      "p": "",
+      "base": "mikä",
+      "he": "which (partitive)"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "suihkattelin",
+      "p": "",
+      "base": "suihkuttaa",
+      "he": "was spraying (colloquial)"
+     },
+     {
+      "w": "aikasemmin",
+      "p": ",",
+      "base": "aikaisemmin",
+      "he": "earlier"
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": "that"
+     },
+     {
+      "w": "huonetuoksu",
+      "p": "",
+      "base": "huonetuoksu",
+      "he": "room fragrance"
+     }
+    ]
+   },
+   {
+    "start": 1116.48,
+    "end": 1121.22,
+    "fi": "tää voi olla sellainen kotisprei, että jos ei halua laittaa hajuvettä, niin sitten",
+    "he": "this can be like a home spray, that if you don't want to put on perfume, then",
+    "std": "tämä voi olla sellainen kotispray, että jos ei halua laittaa hajupivettä, niin sitten",
+    "words": [
+     {
+      "w": "tää",
+      "p": "",
+      "base": "tämä",
+      "he": "this (colloquial)"
+     },
+     {
+      "w": "voi",
+      "p": "",
+      "base": "voida",
+      "he": "can"
+     },
+     {
+      "w": "olla",
+      "p": "",
+      "base": "olla",
+      "he": "be"
+     },
+     {
+      "w": "sellainen",
+      "p": "",
+      "base": "sellainen",
+      "he": "such"
+     },
+     {
+      "w": "kotisprei",
+      "p": ",",
+      "base": "kotisprei",
+      "he": "home spray"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "ei",
+      "p": "",
+      "base": "ei",
+      "he": "doesn't"
+     },
+     {
+      "w": "halua",
+      "p": "",
+      "base": "haluta",
+      "he": "want"
+     },
+     {
+      "w": "laittaa",
+      "p": "",
+      "base": "laittaa",
+      "he": "put"
+     },
+     {
+      "w": "hajuvettä",
+      "p": ",",
+      "base": "hajuvesi",
+      "he": "perfume (partitive)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     }
+    ]
+   },
+   {
+    "start": 1125.12,
+    "end": 1127.08,
+    "fi": "vitsikosä voisit tätäkin tuoksuttaa",
+    "he": "joke you could smell this too",
+    "std": "vitsi, jotta sinä voisit tätäkin tuoksuttaa",
+    "words": [
+     {
+      "w": "vitsikosä",
+      "p": "",
+      "base": "vitsikäs",
+      "he": "joke you (fused/colloquial)"
+     },
+     {
+      "w": "voisit",
+      "p": "",
+      "base": "voida",
+      "he": "could (2nd pers. sg.)"
+     },
+     {
+      "w": "tätäkin",
+      "p": "",
+      "base": "tämä",
+      "he": "this (partitive + clitic)"
+     },
+     {
+      "w": "tuoksuttaa",
+      "p": "",
+      "base": "tuoksuttaa",
+      "he": "smell"
+     }
+    ]
+   },
+   {
+    "start": 1128.96,
+    "end": 1140.16,
+    "fi": "mutta et pysty saddly ehkä jonain päivänä tulee joku sellanen, että pystyy tuoksuttaa tuosta ruudun läpi sitten",
+    "he": "but you can't sadly maybe someday someone will come like that, that you can smell from this through the screen then",
+    "std": "mutta et pysty saddly ehkä jonain päivänä tulee joku sellainen, että pystyy tuoksuttamaan tuosta ruudun läpi sitten",
+    "words": [
+     {
+      "w": "mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "ei",
+      "he": "you don't (2nd pers. sg.)"
+     },
+     {
+      "w": "pysty",
+      "p": "",
+      "base": "pystyä",
+      "he": "can"
+     },
+     {
+      "w": "saddly",
+      "p": "",
+      "base": "saddly",
+      "he": "sadly"
+     },
+     {
+      "w": "ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "maybe"
+     },
+     {
+      "w": "jonain",
+      "p": "",
+      "base": "joku",
+      "he": "some (essive)"
+     },
+     {
+      "w": "päivänä",
+      "p": "",
+      "base": "päivä",
+      "he": "day (essive)"
+     },
+     {
+      "w": "tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "comes"
+     },
+     {
+      "w": "joku",
+      "p": "",
+      "base": "joku",
+      "he": "someone"
+     },
+     {
+      "w": "sellanen",
+      "p": ",",
+      "base": "sellainen",
+      "he": "such"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "pystyy",
+      "p": "",
+      "base": "pystyä",
+      "he": "one can"
+     },
+     {
+      "w": "tuoksuttaa",
+      "p": "",
+      "base": "tuoksuttaa",
+      "he": "smell"
+     },
+     {
+      "w": "tuosta",
+      "p": "",
+      "base": "tuo",
+      "he": "from this (elative)"
+     },
+     {
+      "w": "ruudun",
+      "p": "",
+      "base": "ruutu",
+      "he": "screen (genitive)"
+     },
+     {
+      "w": "läpi",
+      "p": "",
+      "base": "läpi",
+      "he": "through"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     }
+    ]
+   },
+   {
+    "start": 1141.22,
+    "end": 1143.32,
+    "fi": "nyt on rapisevaa",
+    "he": "now it's crinkly",
+    "std": "nyt on rapisevaa",
+    "words": [
+     {
+      "w": "nyt",
+      "p": "",
+      "base": "nyt",
+      "he": "now"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "rapisevaa",
+      "p": "",
+      "base": "rapiseva",
+      "he": "crinkly (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1145.14,
+    "end": 1153.96,
+    "fi": "nää on tällaset ankle and wrist painot koska mä oon taas urahtanu pilatekseen",
+    "he": "these are these ankle and wrist weights because I've gotten into pilates again",
+    "std": "nämä ovat tällaiset ankle and wrist painot, koska minä olen taas hurahtanut pilatekseen",
+    "words": [
+     {
+      "w": "nää",
+      "p": "",
+      "base": "nämä",
+      "he": "these (colloquial)"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "are"
+     },
+     {
+      "w": "tällaset",
+      "p": "",
+      "base": "tällainen",
+      "he": "such (plural)"
+     },
+     {
+      "w": "ankle",
+      "p": "",
+      "base": "ankle",
+      "he": "ankle"
+     },
+     {
+      "w": "and",
+      "p": "",
+      "base": "and",
+      "he": "and"
+     },
+     {
+      "w": "wrist",
+      "p": "",
+      "base": "wrist",
+      "he": "wrist"
+     },
+     {
+      "w": "painot",
+      "p": "",
+      "base": "paino",
+      "he": "weights"
+     },
+     {
+      "w": "koska",
+      "p": "",
+      "base": "koska",
+      "he": "because"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "oon",
+      "p": "",
+      "base": "olla",
+      "he": "have (colloquial)"
+     },
+     {
+      "w": "taas",
+      "p": "",
+      "base": "taas",
+      "he": "again"
+     },
+     {
+      "w": "urahtanu",
+      "p": "",
+      "base": "hurahtaa",
+      "he": "gotten into (colloquial)"
+     },
+     {
+      "w": "pilatekseen",
+      "p": "",
+      "base": "pilates",
+      "he": "pilates (illative)"
+     }
+    ]
+   },
+   {
+    "start": 1155.98,
+    "end": 1173.42,
+    "fi": "Ja sitten myös nää tällaset käsipainot, painaakohan nää niinku kilon vai kaks, mutta tämmöset peiket käsipainot.",
+    "he": "And then also these kinds of dumbbells, do these weigh like a kilo or two, but these kinds of pink dumbbells.",
+    "std": "Ja sitten myös nämä tällaiset käsipainot, painaakohan nämä niinkuin kilon vai kaks, mutta tämmöiset pinkit käsipainot.",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "myös",
+      "p": "",
+      "base": "myös",
+      "he": "also"
+     },
+     {
+      "w": "nää",
+      "p": "",
+      "base": "nämä",
+      "he": "these (colloquial)"
+     },
+     {
+      "w": "tällaset",
+      "p": "",
+      "base": "tällainen",
+      "he": "such (plural)"
+     },
+     {
+      "w": "käsipainot",
+      "p": ",",
+      "base": "käsipaino",
+      "he": "dumbbells"
+     },
+     {
+      "w": "painaakohan",
+      "p": "",
+      "base": "painaa",
+      "he": "weigh (+clitic)"
+     },
+     {
+      "w": "nää",
+      "p": "",
+      "base": "nämä",
+      "he": "these (colloquial)"
+     },
+     {
+      "w": "niinku",
+      "p": "",
+      "base": "niinku",
+      "he": "like"
+     },
+     {
+      "w": "kilon",
+      "p": "",
+      "base": "kilo",
+      "he": "kilo (genitive/partitive)"
+     },
+     {
+      "w": "vai",
+      "p": "",
+      "base": "vai",
+      "he": "or"
+     },
+     {
+      "w": "kaks",
+      "p": ",",
+      "base": "kaksi",
+      "he": "two"
+     },
+     {
+      "w": "mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "tämmöset",
+      "p": "",
+      "base": "tämmöinen",
+      "he": "such (colloquial plural)"
+     },
+     {
+      "w": "peiket",
+      "p": "",
+      "base": "pinkki",
+      "he": "pink (colloquial plural)"
+     },
+     {
+      "w": "käsipainot",
+      "p": ".",
+      "base": "käsipaino",
+      "he": "dumbbells"
+     }
+    ]
+   },
+   {
+    "start": 1173.42,
+    "end": 1189.2,
+    "fi": "Se on siis tällainen pötkylä, jonka tykkään tehdä kotona pilatesta, niin saa vähän lisää vaikeustosua, kun alkaa käyttää noita käsipainoja.",
+    "he": "It is so like this cylinder, which I like to do pilates at home with, so you get a bit more challenge when you start using those dumbbells.",
+    "std": "Se on siis tällainen pötkylä, jonka kanssa tykkään tehdä kotona pilatesta, niin saa vähän lisää vaikeustasoa, kun alkaa käyttää noita käsipainoja.",
+    "words": [
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "olla",
+      "he": "is"
+     },
+     {
+      "w": "siis",
+      "p": "",
+      "base": "siis",
+      "he": "so"
+     },
+     {
+      "w": "tällainen",
+      "p": "",
+      "base": "tällainen",
+      "he": "such"
+     },
+     {
+      "w": "pötkylä",
+      "p": ",",
+      "base": "pötkylä",
+      "he": "cylinder"
+     },
+     {
+      "w": "jonka",
+      "p": "",
+      "base": "joka",
+      "he": "which (genitive)"
+     },
+     {
+      "w": "tykkään",
+      "p": "",
+      "base": "tykätä",
+      "he": "like"
+     },
+     {
+      "w": "tehdä",
+      "p": "",
+      "base": "tehdä",
+      "he": "do"
+     },
+     {
+      "w": "kotona",
+      "p": "",
+      "base": "koti",
+      "he": "at home (inessive)"
+     },
+     {
+      "w": "pilatesta",
+      "p": ",",
+      "base": "pilates",
+      "he": "pilates (partitive)"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "saa",
+      "p": "",
+      "base": "saada",
+      "he": "get"
+     },
+     {
+      "w": "vähän",
+      "p": "",
+      "base": "vähän",
+      "he": "a bit"
+     },
+     {
+      "w": "lisää",
+      "p": "",
+      "base": "lisää",
+      "he": "more"
+     },
+     {
+      "w": "vaikeustosua",
+      "p": ",",
+      "base": "vaikeustaso",
+      "he": "difficulty level (partitive/ASR error)"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "alkaa",
+      "p": "",
+      "base": "alkaa",
+      "he": "start"
+     },
+     {
+      "w": "käyttää",
+      "p": "",
+      "base": "käyttää",
+      "he": "use"
+     },
+     {
+      "w": "noita",
+      "p": "",
+      "base": "tuo",
+      "he": "those (partitive plural colloquial)"
+     },
+     {
+      "w": "käsipainoja",
+      "p": ".",
+      "base": "käsipaino",
+      "he": "dumbbells (partitive)"
+     }
+    ]
+   },
+   {
+    "start": 1190.18,
+    "end": 1202.4,
+    "fi": "Sitten sain mun kumppanilta uudet Steel Seriesin pelikuulokkeet, koska niistä mun vanhoista on mennyt rikki Bluetooth receiver.",
+    "he": "Then I got new SteelSeries gaming headphones from my partner, because the Bluetooth receiver of my old ones has broken.",
+    "std": "Sitten sain mun kumppanilta uudet Steel Seriesin pelikuulokkeet, koska niistä mun vanhoista on mennyt rikki Bluetooth-vastaanotin.",
+    "words": [
+     {
+      "w": "Sitten",
+      "p": "",
+      "base": "Sitten",
+      "he": ""
+     },
+     {
+      "w": "sain",
+      "p": "",
+      "base": "sain",
+      "he": ""
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "mun",
+      "he": ""
+     },
+     {
+      "w": "kumppanilta",
+      "p": "",
+      "base": "kumppanilta",
+      "he": ""
+     },
+     {
+      "w": "uudet",
+      "p": "",
+      "base": "uudet",
+      "he": ""
+     },
+     {
+      "w": "Steel",
+      "p": "",
+      "base": "Steel",
+      "he": ""
+     },
+     {
+      "w": "Seriesin",
+      "p": "",
+      "base": "Seriesin",
+      "he": ""
+     },
+     {
+      "w": "pelikuulokkeet",
+      "p": ",",
+      "base": "pelikuulokkeet",
+      "he": ""
+     },
+     {
+      "w": "koska",
+      "p": "",
+      "base": "koska",
+      "he": ""
+     },
+     {
+      "w": "niistä",
+      "p": "",
+      "base": "niistä",
+      "he": ""
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "mun",
+      "he": ""
+     },
+     {
+      "w": "vanhoista",
+      "p": "",
+      "base": "vanhoista",
+      "he": ""
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "on",
+      "he": ""
+     },
+     {
+      "w": "mennyt",
+      "p": "",
+      "base": "mennyt",
+      "he": ""
+     },
+     {
+      "w": "rikki",
+      "p": "",
+      "base": "rikki",
+      "he": ""
+     },
+     {
+      "w": "Bluetooth",
+      "p": "",
+      "base": "Bluetooth",
+      "he": ""
+     },
+     {
+      "w": "receiver",
+      "p": ".",
+      "base": "receiver",
+      "he": ""
+     }
+    ]
+   },
+   {
+    "start": 1202.4,
+    "end": 1213.72,
+    "fi": "niin mä oon joutunut käyttämään niitä langallisina ja niistä alkaa olla myös rikkitoimisto se mikki vedetään ulos, eli se on katkenut",
+    "he": "so I've had to use them wired and also the mic of those is starting to be broken-office, it's pulled out, meaning it's broken",
+    "std": "niin minä olen joutunut käyttämään niitä langallisina ja niistä alkaa olla myös rikki se mikki, joka vedetään ulos, eli se on katkennut",
+    "words": [
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": ""
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "mä",
+      "he": ""
+     },
+     {
+      "w": "oon",
+      "p": "",
+      "base": "oon",
+      "he": ""
+     },
+     {
+      "w": "joutunut",
+      "p": "",
+      "base": "joutunut",
+      "he": ""
+     },
+     {
+      "w": "käyttämään",
+      "p": "",
+      "base": "käyttämään",
+      "he": ""
+     },
+     {
+      "w": "niitä",
+      "p": "",
+      "base": "niitä",
+      "he": ""
+     },
+     {
+      "w": "langallisina",
+      "p": "",
+      "base": "langallisina",
+      "he": ""
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": ""
+     },
+     {
+      "w": "niistä",
+      "p": "",
+      "base": "niistä",
+      "he": ""
+     },
+     {
+      "w": "alkaa",
+      "p": "",
+      "base": "alkaa",
+      "he": ""
+     },
+     {
+      "w": "olla",
+      "p": "",
+      "base": "olla",
+      "he": ""
+     },
+     {
+      "w": "myös",
+      "p": "",
+      "base": "myös",
+      "he": ""
+     },
+     {
+      "w": "rikkitoimisto",
+      "p": "",
+      "base": "rikkitoimisto",
+      "he": ""
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": ""
+     },
+     {
+      "w": "mikki",
+      "p": "",
+      "base": "mikki",
+      "he": ""
+     },
+     {
+      "w": "vedetään",
+      "p": "",
+      "base": "vedetään",
+      "he": ""
+     },
+     {
+      "w": "ulos",
+      "p": ",",
+      "base": "ulos",
+      "he": ""
+     },
+     {
+      "w": "eli",
+      "p": "",
+      "base": "eli",
+      "he": ""
+     },
+     {
+      "w": "se",
+      "p": "",
+      "base": "se",
+      "he": ""
+     },
+     {
+      "w": "on",
+      "p": "",
+      "base": "on",
+      "he": ""
+     },
+     {
+      "w": "katkenut",
+      "p": "",
+      "base": "katkenut",
+      "he": ""
+     }
+    ]
+   },
+   {
+    "start": 1214.4,
+    "end": 1216.8,
+    "fi": "niin sain sitten uudet nää",
+    "he": "so I then got these new ones",
+    "std": "niin sain sitten uudet nämä",
+    "words": [
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "sain",
+      "p": "",
+      "base": "saada",
+      "he": "got"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "uudet",
+      "p": "",
+      "base": "uusi",
+      "he": "new (plural)"
+     },
+     {
+      "w": "nää",
+      "p": "",
+      "base": "tämä",
+      "he": "these (colloquial)"
+     }
+    ]
+   },
+   {
+    "start": 1218.14,
+    "end": 1223.48,
+    "fi": "mä en ehkä tätä jaksa avata kun lähtee kova ääni",
+    "he": "I maybe won't bother opening this as a loud sound comes",
+    "std": "minä en ehkä tätä jaksa avata, kun lähtee kova ääni",
+    "words": [
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "en",
+      "p": "",
+      "base": "ei",
+      "he": "don't (1st pers. sg.)"
+     },
+     {
+      "w": "ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "maybe"
+     },
+     {
+      "w": "tätä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (partitive)"
+     },
+     {
+      "w": "jaksa",
+      "p": "",
+      "base": "jaksaa",
+      "he": "bother"
+     },
+     {
+      "w": "avata",
+      "p": "",
+      "base": "avata",
+      "he": "open"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "as"
+     },
+     {
+      "w": "lähtee",
+      "p": "",
+      "base": "lähteä",
+      "he": "comes"
+     },
+     {
+      "w": "kova",
+      "p": "",
+      "base": "kova",
+      "he": "loud"
+     },
+     {
+      "w": "ääni",
+      "p": "",
+      "base": "ääni",
+      "he": "sound"
+     }
+    ]
+   },
+   {
+    "start": 1228.98,
+    "end": 1240.8,
+    "fi": "siinä oli kaikki tämän vuoden joululahjat kiitos kun katsoit videon ja vietit tämän hetkisen minun kanssani",
+    "he": "that was all of this year's Christmas gifts, thank you for watching the video and spending this moment with me",
+    "std": "siinä oli kaikki tämän vuoden joululahjat, kiitos kun katsoit videon ja vietit tämän hetken minun kanssani",
+    "words": [
+     {
+      "w": "siinä",
+      "p": "",
+      "base": "siinä",
+      "he": "there"
+     },
+     {
+      "w": "oli",
+      "p": "",
+      "base": "olla",
+      "he": "were"
+     },
+     {
+      "w": "kaikki",
+      "p": "",
+      "base": "kaikki",
+      "he": "all"
+     },
+     {
+      "w": "tämän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive)"
+     },
+     {
+      "w": "vuoden",
+      "p": "",
+      "base": "vuosi",
+      "he": "year (genitive)"
+     },
+     {
+      "w": "joululahjat",
+      "p": "",
+      "base": "joululahja",
+      "he": "Christmas gifts"
+     },
+     {
+      "w": "kiitos",
+      "p": "",
+      "base": "kiitos",
+      "he": "thank you"
+     },
+     {
+      "w": "kun",
+      "p": "",
+      "base": "kun",
+      "he": "that"
+     },
+     {
+      "w": "katsoit",
+      "p": "",
+      "base": "katsoa",
+      "he": "watched"
+     },
+     {
+      "w": "videon",
+      "p": "",
+      "base": "video",
+      "he": "video (genitive/partitive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "vietit",
+      "p": "",
+      "base": "viettää",
+      "he": "spent"
+     },
+     {
+      "w": "tämän",
+      "p": "",
+      "base": "tämä",
+      "he": "this (genitive)"
+     },
+     {
+      "w": "hetkisen",
+      "p": "",
+      "base": "hetkinen",
+      "he": "moment (partitive)"
+     },
+     {
+      "w": "minun",
+      "p": "",
+      "base": "minä",
+      "he": "my"
+     },
+     {
+      "w": "kanssani",
+      "p": "",
+      "base": "kanssa",
+      "he": "with (+genitive suffix)"
+     }
+    ]
+   },
+   {
+    "start": 1240.8,
+    "end": 1252.66,
+    "fi": "vietit hetkisen mun kanssa mutta mä annan sun jatkaa joulunviettoa ja muista että sunnuntaina tulee",
+    "he": "you spent a moment with me, but I'll let you continue celebrating Christmas and remember that on Sunday comes",
+    "std": "vietit hetkisen minun kanssani, mutta minä annan sinun jatkaa joulunviettoa ja muista, että sunnuntaina tulee",
+    "words": [
+     {
+      "w": "vietit",
+      "p": "",
+      "base": "viettää",
+      "he": "spent"
+     },
+     {
+      "w": "hetkisen",
+      "p": "",
+      "base": "hetkinen",
+      "he": "moment (partitive)"
+     },
+     {
+      "w": "mun",
+      "p": "",
+      "base": "minä",
+      "he": "my (colloquial)"
+     },
+     {
+      "w": "kanssa",
+      "p": "",
+      "base": "kanssa",
+      "he": "with"
+     },
+     {
+      "w": "mutta",
+      "p": "",
+      "base": "mutta",
+      "he": "but"
+     },
+     {
+      "w": "mä",
+      "p": "",
+      "base": "minä",
+      "he": "I (colloquial)"
+     },
+     {
+      "w": "annan",
+      "p": "",
+      "base": "antaa",
+      "he": "let"
+     },
+     {
+      "w": "sun",
+      "p": "",
+      "base": "sinä",
+      "he": "your (colloquial)"
+     },
+     {
+      "w": "jatkaa",
+      "p": "",
+      "base": "jatkaa",
+      "he": "continue"
+     },
+     {
+      "w": "joulunviettoa",
+      "p": "",
+      "base": "joulunvietto",
+      "he": "Christmas celebration (partitive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "muista",
+      "p": "",
+      "base": "muistaa",
+      "he": "remember (imperative)"
+     },
+     {
+      "w": "että",
+      "p": "",
+      "base": "että",
+      "he": "that"
+     },
+     {
+      "w": "sunnuntaina",
+      "p": "",
+      "base": "sunnuntai",
+      "he": "Sunday (adessive)"
+     },
+     {
+      "w": "tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "comes"
+     }
+    ]
+   },
+   {
+    "start": 1252.66,
+    "end": 1256.74,
+    "fi": "Kun tulee sitten uusi video, niin nähdään ehkä sitten sen parissa.",
+    "he": "When a new video comes, then we'll maybe see each other with that then.",
+    "std": "Kun tulee sitten uusi video, niin nähdään ehkä sitten sen parissa.",
+    "words": [
+     {
+      "w": "Kun",
+      "p": "",
+      "base": "kun",
+      "he": "when"
+     },
+     {
+      "w": "tulee",
+      "p": "",
+      "base": "tulla",
+      "he": "comes"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "uusi",
+      "p": "",
+      "base": "uusi",
+      "he": "new"
+     },
+     {
+      "w": "video",
+      "p": ",",
+      "base": "video",
+      "he": "video"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "then"
+     },
+     {
+      "w": "nähdään",
+      "p": "",
+      "base": "nähdä",
+      "he": "see each other (passive)"
+     },
+     {
+      "w": "ehkä",
+      "p": "",
+      "base": "ehkä",
+      "he": "maybe"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "sen",
+      "p": "",
+      "base": "se",
+      "he": "that (genitive)"
+     },
+     {
+      "w": "parissa",
+      "p": ".",
+      "base": "parissa",
+      "he": "with / in company of"
+     }
+    ]
+   },
+   {
+    "start": 1257.6,
+    "end": 1263.98,
+    "fi": "Muista tilata kanava. Se voi olla sun joululahjo mulle, jos sä et ole vielä sitä tehnyt.",
+    "he": "Remember to subscribe to the channel. It can be your Christmas gift to me, if you haven't done it yet.",
+    "std": "Muista tilata kanava. Se voi olla sinun joululahjasi minulle, jos sinä et ole vielä sitä tehnyt.",
+    "words": [
+     {
+      "w": "Muista",
+      "p": "",
+      "base": "muistaa",
+      "he": "remember (imperative)"
+     },
+     {
+      "w": "tilata",
+      "p": "",
+      "base": "tilata",
+      "he": "subscribe"
+     },
+     {
+      "w": "kanava",
+      "p": ".",
+      "base": "kanava",
+      "he": "channel"
+     },
+     {
+      "w": "Se",
+      "p": "",
+      "base": "se",
+      "he": "it"
+     },
+     {
+      "w": "voi",
+      "p": "",
+      "base": "voida",
+      "he": "can"
+     },
+     {
+      "w": "olla",
+      "p": "",
+      "base": "olla",
+      "he": "be"
+     },
+     {
+      "w": "sun",
+      "p": "",
+      "base": "sinä",
+      "he": "your (colloquial)"
+     },
+     {
+      "w": "joululahjo",
+      "p": "",
+      "base": "joululahja",
+      "he": "Christmas gift (colloquial form)"
+     },
+     {
+      "w": "mulle",
+      "p": ",",
+      "base": "minä",
+      "he": "to me (allative)"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "sä",
+      "p": "",
+      "base": "sinä",
+      "he": "you (colloquial)"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "ei",
+      "he": "haven't (2nd pers. sg.)"
+     },
+     {
+      "w": "ole",
+      "p": "",
+      "base": "olla",
+      "he": "been"
+     },
+     {
+      "w": "vielä",
+      "p": "",
+      "base": "vielä",
+      "he": "yet"
+     },
+     {
+      "w": "sitä",
+      "p": "",
+      "base": "se",
+      "he": "it (partitive)"
+     },
+     {
+      "w": "tehnyt",
+      "p": ".",
+      "base": "tehdä",
+      "he": "done"
+     }
+    ]
+   },
+   {
+    "start": 1265.28,
+    "end": 1270.5,
+    "fi": "Ja muista laittaa ilmoitukset päälle, niin et missaa sitten tulevaisuuden videoita.",
+    "he": "And remember to turn notifications on, so you don't miss future videos then.",
+    "std": "Ja muista laittaa ilmoitukset päälle, niin et missaa sitten tulevaisuuden videoita.",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "muista",
+      "p": "",
+      "base": "muistaa",
+      "he": "remember (imperative)"
+     },
+     {
+      "w": "laittaa",
+      "p": "",
+      "base": "laittaa",
+      "he": "turn"
+     },
+     {
+      "w": "ilmoitukset",
+      "p": "",
+      "base": "ilmoitus",
+      "he": "notifications (plural)"
+     },
+     {
+      "w": "päälle",
+      "p": ",",
+      "base": "päälle",
+      "he": "on"
+     },
+     {
+      "w": "niin",
+      "p": "",
+      "base": "niin",
+      "he": "so"
+     },
+     {
+      "w": "et",
+      "p": "",
+      "base": "ei",
+      "he": "you don't (2nd pers. sg.)"
+     },
+     {
+      "w": "missaa",
+      "p": "",
+      "base": "missata",
+      "he": "miss (colloquial)"
+     },
+     {
+      "w": "sitten",
+      "p": "",
+      "base": "sitten",
+      "he": "then"
+     },
+     {
+      "w": "tulevaisuuden",
+      "p": "",
+      "base": "tulevaisuus",
+      "he": "future (genitive)"
+     },
+     {
+      "w": "videoita",
+      "p": ".",
+      "base": "video",
+      "he": "videos (partitive plural)"
+     }
+    ]
+   },
+   {
+    "start": 1271.9,
+    "end": 1277.94,
+    "fi": "Ihanaa joulua ja ihanaa päivää. Hyvää yötä, jos katsoit tätä illalla.",
+    "he": "Wonderful Christmas and wonderful day. Good night, if you watched this in the evening.",
+    "std": "Ihanaa joulua ja ihanaa päivää. Hyvää yötä, jos katsoit tätä illalla.",
+    "words": [
+     {
+      "w": "Ihanaa",
+      "p": "",
+      "base": "ihana",
+      "he": "wonderful (partitive)"
+     },
+     {
+      "w": "joulua",
+      "p": "",
+      "base": "joulu",
+      "he": "Christmas (partitive)"
+     },
+     {
+      "w": "ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "ihanaa",
+      "p": "",
+      "base": "ihana",
+      "he": "wonderful (partitive)"
+     },
+     {
+      "w": "päivää",
+      "p": ".",
+      "base": "päivä",
+      "he": "day (partitive)"
+     },
+     {
+      "w": "Hyvää",
+      "p": "",
+      "base": "hyvä",
+      "he": "good (partitive)"
+     },
+     {
+      "w": "yötä",
+      "p": ",",
+      "base": "yö",
+      "he": "night (partitive)"
+     },
+     {
+      "w": "jos",
+      "p": "",
+      "base": "jos",
+      "he": "if"
+     },
+     {
+      "w": "katsoit",
+      "p": "",
+      "base": "katsoa",
+      "he": "watched"
+     },
+     {
+      "w": "tätä",
+      "p": "",
+      "base": "tämä",
+      "he": "this (partitive)"
+     },
+     {
+      "w": "illalla",
+      "p": ".",
+      "base": "ilta",
+      "he": "in the evening (adessive)"
+     }
+    ]
+   },
+   {
+    "start": 1278.44,
+    "end": 1281.32,
+    "fi": "Ja nähdään taas seuraavassa videossa.",
+    "he": "And see you again in the next video.",
+    "std": "Ja nähdään taas seuraavassa videossa.",
+    "words": [
+     {
+      "w": "Ja",
+      "p": "",
+      "base": "ja",
+      "he": "and"
+     },
+     {
+      "w": "nähdään",
+      "p": "",
+      "base": "nähdä",
+      "he": "see each other (passive)"
+     },
+     {
+      "w": "taas",
+      "p": "",
+      "base": "taas",
+      "he": "again"
+     },
+     {
+      "w": "seuraavassa",
+      "p": "",
+      "base": "seuraava",
+      "he": "next (inessive)"
+     },
+     {
+      "w": "videossa",
+      "p": ".",
+      "base": "video",
+      "he": "video (inessive)"
+     }
+    ]
+   },
+   {
+    "start": 1282.66,
+    "end": 1283.16,
+    "fi": "Moi moi!",
+    "he": "Bye bye!",
+    "std": "Moi moi!",
+    "words": [
+     {
+      "w": "Moi",
+      "p": "",
+      "base": "moi",
+      "he": "bye"
+     },
+     {
+      "w": "moi",
+      "p": "!",
+      "base": "moi",
+      "he": "bye"
+     }
+    ]
+   }
+  ],
+  "title": "ASMR_SUOMI_joululahjojen_esittely_what_i_got_for_christmas_kuiskailua_ja_triggereit__"
  }
 ];

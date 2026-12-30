@@ -90,5 +90,15 @@ window.BOT_ABOUT = {
   "Iida toivoo DVD-levyjä ja uusia kirjoja.|Iida wishes for DVDs and new books.|Iida~Iida;wishes for~toivoa;DVDs~DVD-levy;and~ja;new~uusi;books.~kirja",
   "Aku toivoo lämpimiä saappaita ja aurinkolaseja.|Aku wishes for warm boots and sunglasses.|Aku~Aku;wishes for~toivoa;warm~lämmin;boots~saapas;and~ja;sunglasses.~aurinkolasit",
   "Julius toivoo sähkötarvikkeita ja peliohjaimia.|Julius wishes for electronics and game controllers.|Julius~Julius;wishes for~toivoa;electronics~sähkötarvike;and~ja;game controllers.~peliohjain"
+ ],
+ "ASMR_SUOMI_joululahjojen_esittely_what_i_got_for_christmas_kuiskailua_ja_triggereit__.mp3": [
+  "Videolla esitellään monta uutta kirjaa.|Many new books are presented in the video.|on the video~video;is presented~esitellä;many~monta;new~uusi;books~kirja",
+  "Hän sai lahjaksi uuden kalenterin.|She got a new calendar as a gift.|she~hän;got~saada;as a gift~lahja;new~uusi;calendar~kalenteri",
+  "Paketista löytyi pehmeä ja ihana saunatyyny.|A soft and lovely sauna pillow was found in the package.|from the package~paketti;was found~löytyä;soft~pehmeä;and~ja;lovely~ihana;sauna pillow~saunatyyny",
+  "Hän näyttää myös uudet pelikuulokkeet.|She also shows new gaming headphones.|she~hän;shows~näyttää;also~myös;new~uusi;gaming headphones~pelikuulokkeet",
+  "Video sisältää kivoja joululahjoja.|The video contains nice Christmas gifts.|video~video;contains~sisältää;nice~kiva;Christmas gifts~joululahja",
+  "Hän sai lahjaksi myös käteviä painoja.|She also received handy weights as a gift.|she~hän;got~saada;as a gift~lahja;also~myös;handy~kätevä;weights~paino",
+  "Ulkona sataa vettä videon alussa.|It is raining outside at the beginning of the video.|outside~ulkona;rains~sataa;water~vesi;of the video~video;at the beginning~alku",
+  "Hän puhuu uudesta hienosta saunakorista.|She talks about a nice new sauna basket.|she~hän;talks~puhua;new~uusi;nice~hieno;sauna basket~saunakori"
  ]
 };
